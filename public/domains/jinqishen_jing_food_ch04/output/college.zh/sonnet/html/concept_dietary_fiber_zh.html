@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>膳食纤维 | Jinqishen Jing Food Ch04</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="膳食纤维">膳食纤维</h2>
+<p><strong>定义。</strong> 膳食纤维是植物性食物中人体消化酶无法分解的碳水化合物及相关成分,如纤维素、果胶、β-葡聚糖和抗性淀粉。它不被小肠吸收,因此几乎不提供能量,却对消化、血糖和血脂都有影响。按溶解性可分为两类:</p>
+<table class="cb-table"><thead><tr><th>类型</th><th>典型来源</th><th>主要作用</th></tr></thead><tbody><tr><td>可溶性纤维</td><td>燕麦、豆类、苹果、柑橘</td><td>在水中形成凝胶,减缓糖和脂肪的吸收,可被肠道菌群发酵</td></tr><tr><td>不溶性纤维</td><td>全麦麸皮、蔬菜茎叶、坚果</td><td>增加粪便体积,加快肠道传输</td></tr></tbody></table>
+<p>成年人的推荐摄入量大致为每天 25 至 30 克(各国指南略有差异),而多数人实际摄入量明显偏低。</p>
+<p><strong>为什么精制和榨汁会损失纤维。</strong> 谷粒的麸皮和胚芽富含纤维,精制时被碾去,只剩胚乳。水果榨汁时,果肉和果皮中的纤维被滤掉,糖却留在了汁里。所以同样是含糖食物,纤维的有无会改变身体对它的反应。</p>
+<p><strong>例题。</strong> 比较一天的两种早餐搭配(数值为近似值):</p>
+<ul><li>方案 A:白面包 2 片(约 1.5 克纤维)+ 橙汁 250 毫升(约 0.5 克纤维),共约 2 克。</li><li>方案 B:全麦面包 2 片(约 5 克纤维)+ 整个橙子 1 个(约 3 克纤维),共约 8 克。</li></ul>
+<p>以每天 25 克为目标,方案 A 只完成 $\frac{2}{25} = 8\%$,方案 B 完成 $\frac{8}{25} = 32\%$。两者的能量接近,但方案 B 咀嚼更久,胃排空更慢,餐后血糖上升通常更平缓,饱腹感也更持久。</p>
+<p><strong>问题解决应用。</strong> 一位学生每天只摄入约 12 克纤维,经常便秘,想在两周内达到 25 克。请设计方案。</p>
+<ul><li>先算缺口:$25 - 12 = 13$ 克。</li><li>逐项补充:燕麦片 40 克(约 4 克)、一份豆类(约 7 克)、一个苹果带皮(约 4 克),合计约 15 克,已超过缺口。</li><li>注意节奏:纤维增加过快,常引起腹胀和排气。应每周增加约 5 克,让肠道菌群逐步适应。</li><li>同时增加饮水:纤维吸水后才能发挥软化粪便的作用,饮水不足时,大量摄入纤维反而可能加重便秘。</li></ul>
+<p><strong>要点。</strong> 纤维的摄入量可以像热量一样用克数来核算。选择整粒谷物、豆类和完整水果,是比服用纤维补充剂更可靠的办法,因为食物中的纤维常与维生素、矿物质和植物化学物质一同存在。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch4: Whole Food and Processed Food (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,205 @@
+domain: jinqishen_shen_mind_ch06
+primitives:
+  anchor_variants:
+    defines: >-
+      Contemplative and secular anchors: counting, 南无阿弥陀佛, the Jesus Prayer, or breath, feet and
+      sound (from Chapter 5).
+    labels:
+      en: Contemplative and Secular Anchors
+      zh: 数息、持咒与心念锚点
+    tier: 0
+  personal_anchor_choice:
+    defines: >-
+      Choosing your anchor: one anchor, tried and then kept for a month (from Chapter 5).
+    labels:
+      en: Choosing Your Anchor
+      zh: 选定你的锚点
+    tier: 0
+  paced_cadence_hrv:
+    defines: >-
+      Paced cadence and HRV: easy slow breathing near six breaths a minute, never forced (from
+      Chapter 3).
+    labels:
+      en: Paced Cadence and HRV
+      zh: 调息节律与心率变异性
+    tier: 0
+  still_postures:
+    defines: >-
+      Still postures (打坐, 站桩): sitting or standing quietly in comfortable alignment (from Chapter
+      4).
+    labels:
+      en: Sitting Meditation and Zhan Zhuang
+      zh: 打坐与站桩
+    tier: 0
+  three_treasures_sanbao:
+    defines: >-
+      The three treasures (三宝): essence, qi and spirit, each supporting the others (from Chapter 1).
+    labels:
+      en: 'The Three Treasures: Jing, Qi, Shen (精气神)'
+      zh: 三宝：精、气、神
+    notes:
+      zh: >-
+        简要回顾第一章即可：本章要把静坐放回饮食与动息之中。
+    tier: 0
+  meditation_safety:
+    defines: >-
+      When sitting does not suit: shorten, open the eyes, move or stop if practice brings distress;
+      some people need professional guidance (from Chapter 4).
+    labels:
+      en: When Sitting Does Not Suit
+      zh: 静坐的安全
+    tier: 0
+  when_to_seek_help:
+    defines: >-
+      When to seek help: distress lasting over two weeks, or any thought of self-harm (from Chapter
+      2).
+    labels:
+      en: When to Seek Help
+      zh: 何时寻求帮助
+    tier: 0
+  sleep_and_alertness:
+    defines: >-
+      Sleep and alertness: attention and mood rest on enough regular sleep (from Chapter 1).
+    labels:
+      en: Sleep and Alertness
+      zh: 睡眠与清醒
+    tier: 0
+  self_related_thinking:
+    defines: >-
+      Self-related thinking: much idle thought is about oneself — plans, memories, worries. Brain
+      networks active at rest, including the default mode network, take part in it, and some studies
+      find them quieter during meditation.
+    labels:
+      en: Self-Related Thinking
+      zh: 与“我”有关的念头
+    tier: 0
+concepts:
+  sense_of_self_and_boundary:
+    defines: >-
+      The sense of self and its edges: the feeling of being a separate someone is built by the brain
+      from body signals, memory and thought, and it softens at times in music, nature, love or quiet
+      sitting. Such moments are normal and need not be sought. A lasting, frightening sense of
+      unreality is different and calls for help.
+    labels:
+      en: The Sense of Self and Its Edges
+      zh: 自我感与边界
+    notes:
+      zh: >-
+        举日常例子：看海、听音乐、专心做事时的“忘我”。区分短暂舒适的忘我与持续、令人害怕的“不真实感”，后者应停练并就医。
+    composed_of:
+    - self_related_thinking
+    tier: 1
+  practice_without_grasping:
+    defines: >-
+      Neither forgetting nor forcing (勿忘勿助): Mencius's advice for cultivating oneself — keep at it,
+      do not neglect it, and do not pull the seedling to make it grow. Calm, visions or bliss are
+      not the measure of practice.
+    labels:
+      en: Neither Forgetting nor Forcing (勿忘勿助)
+      zh: 勿忘勿助
+    notes:
+      zh: >-
+        《孟子·公孙丑上》：“必有事焉而勿正，心勿忘，勿助长也。”接着就是“揠苗助长”的故事，可以讲给读者听。
+    composed_of:
+    - personal_anchor_choice
+    tier: 1
+  settling_before_sleep:
+    defines: >-
+      Settling before sleep: ten quiet minutes with dim light, no screen and an easy out-breath help
+      the day end. If sleep does not come, get up for a while and return when sleepy. Insomnia three
+      nights a week for three months deserves treatment, and cognitive behavioural therapy is the
+      usual first choice.
+    labels:
+      en: Settling Before Sleep
+      zh: 睡前安神
+    notes:
+      zh: >-
+        中医讲“心肾相交”“阳入于阴”则寐，可用一两句话介绍。睡前不宜久坐求静，越用力越清醒。长期失眠应就医，不要只靠静坐。
+    composed_of:
+    - sleep_and_alertness
+    - paced_cadence_hrv
+    tier: 1
+  mind_returns_to_food_and_breath:
+    defines: >-
+      How mind supports food and breath: a settled mind notices hunger and fullness, eats more
+      slowly, and moves without bracing, while food, sleep and movement make sitting easier. The
+      three books of this series form a loop that can be entered anywhere.
+    labels:
+      en: How Mind Supports Food and Breath
+      zh: 神对精与气的回养
+    notes:
+      zh: >-
+        一段话串起三本书：吃得从容、动得松柔、坐得安稳，互为因果。
+    composed_of:
+    - three_treasures_sanbao
+    tier: 1
+  heaven_and_human_as_one:
+    defines: >-
+      Heaven and human as one (天人合一): a long-standing Chinese view that people belong to nature and
+      to one another, understood differently by Daoists, Confucians and Buddhists. In quiet practice
+      it can also be felt, when breath and anchor, body and attention, or oneself and what is larger
+      no longer seem apart. A believer may speak of nearness to God or Buddha, a secular reader of
+      quiet belonging. It is a way of seeing and a reported experience, not a scientific finding,
+      and it cannot be produced on demand.
+    labels:
+      en: Heaven and Human as One (天人合一)
+      zh: 天人合一
+    notes:
+      zh: >-
+        《庄子·齐物论》：“天地与我并生，而万物与我为一。”张载《西铭》：“民吾同胞，物吾与也。”说明儒道取义不同：庄子重在破除分别，张载重在仁爱与责任。落到静坐，可由《老子》第十章“载营魄抱一，能无离乎”讲起，分三层：心与息相依、身与心相合、人与天地相通。有无此体验不分高低，求则失之。
+    composed_of:
+    - anchor_variants
+    - paced_cadence_hrv
+    - still_postures
+    - sense_of_self_and_boundary
+    - three_treasures_sanbao
+    tier: 2
+  practice_rhythm_and_journal:
+    defines: >-
+      Rhythm and a short journal: the same time and place most days, morning for clarity or evening
+      for settling, and one line afterwards. Look back monthly at sleep, temper and attention in
+      daily life, not at how deep a session felt.
+    labels:
+      en: Rhythm and a Short Journal
+      zh: 作息与静坐小记
+    composed_of:
+    - personal_anchor_choice
+    - settling_before_sleep
+    tier: 2
+  stillness_in_daily_life:
+    defines: >-
+      Stillness in daily life: one breath before answering, washing dishes while washing dishes,
+      listening without preparing a reply. If sitting makes us no kinder or steadier with others,
+      something is missing.
+    labels:
+      en: Stillness in Daily Life
+      zh: 日常中的静
+    notes:
+      zh: >-
+        王阳明《传习录》：“人须在事上磨，方立得住，方能静亦定，动亦定。”说明静时觉得好、遇事便不同，所以要在事上练。给出三个小场景：排队、通勤、与家人说话。
+    composed_of:
+    - heaven_and_human_as_one
+    tier: 3
+applications:
+  daily_stillness_and_unity_practice:
+    defines: >-
+      The daily stillness and anchor practice: ten to twenty minutes, morning or bedtime — loosen,
+      sit or stand, let the breath slow to an easy pace (about four seconds in and six out, or up to
+      six and six if comfortable), rest on one chosen anchor, let the anchor go for the last
+      minutes, and return slowly. It includes a five-minute version and an eight-week plan. Any
+      sense of oneness is welcome and not required. Stop and seek help if practice brings lasting
+      distress.
+    labels:
+      en: Daily Stillness and Anchor Practice
+      zh: 每日静坐与数息/持咒实践
+    notes:
+      zh: >-
+        给出完整流程：松身2分钟、调息3分钟、持锚5–10分钟、放下2分钟、出静1分钟。附数息、念佛、祷文、平常锚点四种版本的同一脚本。八周计划：由10分钟渐至20分钟。末尾写明身心持续不适应停练并求助。
+    needs:
+    - practice_without_grasping
+    - stillness_in_daily_life
+    - mind_returns_to_food_and_breath
+    - practice_rhythm_and_journal
+    - meditation_safety
+    - when_to_seek_help
+    tier: 4

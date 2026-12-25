@@ -1,0 +1,252 @@
+domain: jinqishen_qi_breath_form_ch05
+primitives:
+  thermoregulation:
+    defines: >-
+      Body temperature regulation: the brain keeps the body's core near 37°C, largely by opening or
+      narrowing the blood vessels of the skin, hands and feet.
+    labels:
+      en: Body Temperature Regulation
+      zh: 体温调节
+    tier: 0
+  autonomic_nervous_system:
+    defines: >-
+      The autonomic nervous system: involuntary control of heart, vessels and sweating, with
+      activating and calming branches (from Chapter 2).
+    labels:
+      en: The Autonomic Nervous System
+      zh: 自主神经系统
+    tier: 0
+  bohr_co2_buffering:
+    defines: >-
+      The Bohr effect and CO2 buffering: calm, unforced breathing avoids washing out carbon dioxide,
+      which overbreathing does (from Chapter 2).
+    labels:
+      en: The Bohr Effect and CO2
+      zh: 波尔效应与二氧化碳缓冲
+    tier: 0
+  baduanjin_breath_pairing:
+    defines: >-
+      Pairing breath with movement: slow movement joined to free breathing, never held (from Chapter
+      4).
+    labels:
+      en: Pull-Inhale / Stretch-Exhale Pairing
+      zh: 收吸放呼：动功调息
+    tier: 0
+  skeletal_muscle_pump:
+    defines: >-
+      The muscle pump: working calves push venous blood upward (from Chapter 3).
+    labels:
+      en: The Muscle Pump
+      zh: 骨骼肌泵
+    tier: 0
+  meridian_jingluo:
+    defines: >-
+      Meridians (经络): TCM's map of pathways; the leg channels link the feet with the trunk (from
+      Chapter 1).
+    labels:
+      en: Meridians (Jingluo, 经络)
+      zh: 经络
+    notes:
+      zh: >-
+        简要回顾第一章即可：足三阴、足三阳经都起止于足，为涌泉与泡脚的内容铺垫。
+    tier: 0
+  yin_yang:
+    defines: >-
+      Yin–yang (阴阳): paired opposites such as cool and warm, sinking and rising (from Chapter 1).
+    labels:
+      en: Yin and Yang (阴阳)
+      zh: 阴阳
+    tier: 0
+concepts:
+  peripheral_vasodilation:
+    defines: >-
+      Warm hands, open vessels: when the body is warm and at ease, small vessels in the hands and
+      feet widen and skin warms; in cold or stress they narrow. Hand and foot warmth is thus a rough
+      sign of the balance between heat and arousal, along with room temperature, clothing and recent
+      meals.
+    labels:
+      en: Warm Hands, Open Vessels
+      zh: 末梢血管舒张
+    composed_of:
+    - thermoregulation
+    - autonomic_nervous_system
+    tier: 1
+  heart_kidney_interaction:
+    defines: >-
+      Heart and Kidney in balance (心肾相交): in TCM, the Heart's fire should descend to warm the Kidney
+      and the Kidney's water rise to cool the Heart. It is an image for settling at night: activity
+      sinks, warmth goes down, the mind grows quiet.
+    labels:
+      en: Heart and Kidney in Balance (心肾相交)
+      zh: 心肾相交
+    notes:
+      zh: >-
+        以“水火既济”作比喻：火在上而能下降，水在下而能上升。心肾不交表现为心烦、难入睡、腰膝酸软。这里的心与肾是中医的功能系统。
+    composed_of:
+    - yin_yang
+    tier: 1
+  lower_dantian:
+    defines: >-
+      The lower dantian (下丹田): the region of the lower belly, below the navel, where Chinese
+      practice rests attention. It is a place to attend to, not an anatomical organ. Resting
+      attention there tends to lower the breath and steady the stance.
+    labels:
+      en: The Lower Dantian (下丹田)
+      zh: 下丹田
+    notes:
+      zh: >-
+        位置各家说法不一，通常指脐下小腹一带，不必寻找精确的点。“意守丹田”要似守非守，不用力想，不追求发热或气感。
+    composed_of:
+    - meridian_jingluo
+    tier: 1
+  yongquan_point:
+    defines: >-
+      Yongquan (涌泉, KI-1), the 'bubbling spring': the point in the hollow of the front third of the
+      sole, first on the Kidney channel. Standing evenly over it, rubbing it or soaking the feet
+      brings attention down and warms the foot; more specific effects are traditional claims.
+    labels:
+      en: The Yongquan Point (涌泉穴)
+      zh: 涌泉穴
+    notes:
+      zh: >-
+        《灵枢·本输》：“肾出于涌泉。”取穴：足底前三分之一凹陷处。睡前搓涌泉至微热是民间常用的养生法，注意足部有伤口或感觉减退者慎用。
+    composed_of:
+    - meridian_jingluo
+    tier: 1
+  stress_and_cold_hands:
+    defines: >-
+      Stress and cold hands: alarm sends blood toward the large muscles and away from the skin, so
+      hands cool before an exam or a speech. As calm returns they often warm again, which makes this
+      an easy body signal to learn to read.
+    labels:
+      en: Stress and Cold Hands
+      zh: 紧张与手脚发凉
+    composed_of:
+    - peripheral_vasodilation
+    tier: 2
+  peripheral_thermal_balance:
+    defines: >-
+      Cool head, warm feet (头凉足暖): the old Chinese ideal of a clear, cool head above warm feet,
+      similar to a European folk saying. In physiology warm feet suggest open vessels and a relaxed
+      state after gentle movement and breathing. It is a useful comfort sign, not a measure of brain
+      blood flow or proof of good circulation.
+    labels:
+      en: Cool Head, Warm Feet (头凉足暖)
+      zh: 头凉足暖
+    notes:
+      zh: >-
+        俗语“头宜凉，足宜暖”。《难经·四十七难》：“人头者，诸阳之会也。”可说明头为阳气所聚，故宜清凉；足居最下、离心最远，故宜温暖。练后手足微温、额头清爽即可，不求大汗。写明它是舒适的参考，不是体检指标。
+    composed_of:
+    - baduanjin_breath_pairing
+    - bohr_co2_buffering
+    - meridian_jingluo
+    - peripheral_vasodilation
+    tier: 2
+  leg_movement_for_warmth:
+    defines: >-
+      Warming the legs by moving them: walking, heel raises and shallow squats make heat and bring
+      more blood to the legs, the most direct remedy for feet that are cold from sitting still.
+    labels:
+      en: Warming the Legs by Moving Them
+      zh: 动腿生暖
+    composed_of:
+    - skeletal_muscle_pump
+    - peripheral_vasodilation
+    tier: 2
+  warm_foot_soak:
+    defines: >-
+      The warm foot soak (泡脚): a well-loved Chinese evening habit — feet in comfortably warm water,
+      about 38–40°C, for ten to fifteen minutes. People with diabetes, numb feet, poor leg
+      circulation or open wounds can be burned without feeling it, and should avoid it or have the
+      temperature checked by someone else.
+    labels:
+      en: The Warm Foot Soak (泡脚)
+      zh: 热水泡脚
+    notes:
+      zh: >-
+        写明水温38–40℃、时间10–15分钟、微微发热即可，不必大汗。糖尿病足、下肢动脉硬化、感觉减退、皮肤破损者不宜；饭后不宜马上泡。艾叶、生姜等只是增添温暖感，不要宣称治病。
+    composed_of:
+    - peripheral_vasodilation
+    - yongquan_point
+    tier: 2
+  warm_feet_and_sleep:
+    defines: >-
+      Warm feet and falling asleep: before sleep the body sheds heat through hands and feet, and
+      warmer feet go along with falling asleep sooner. A warm bath or shower an hour or two before
+      bed helps in pooled trials; for warming the feet alone, study results are mixed.
+    labels:
+      en: Warm Feet and Falling Asleep
+      zh: 足暖与入睡
+    notes:
+      zh: >-
+        与“心肾相交”并读，但不要说成前者证明后者。如实写：睡前一两小时洗热水澡证据较好，单独暖脚的研究结果不一致。
+    composed_of:
+    - peripheral_vasodilation
+    - thermoregulation
+    tier: 2
+  heat_above_cold_below:
+    defines: >-
+      Heat above, cold below (上热下寒): in TCM, the reverse pattern — flushed face, dry mouth and
+      restlessness above, cold feet and legs below — read as yang failing to root downward. Many
+      people recognise it from late nights and stress. It is a traditional pattern, and similar
+      signs can have medical causes.
+    labels:
+      en: Heat Above, Cold Below (上热下寒)
+      zh: 上热下寒
+    notes:
+      zh: >-
+        列常见表现：面红、口干、心烦、睡不好，而膝足发凉。说明不要一见“上火”就猛喝凉茶，寒凉过度反伤脾阳；也不要自行大补。拿不准请中医师辨证，潮热、心悸明显者应检查甲状腺等。
+    composed_of:
+    - yin_yang
+    - peripheral_thermal_balance
+    tier: 3
+  when_cold_feet_need_a_doctor:
+    defines: >-
+      When cold feet need a doctor: cold hands and feet are mostly harmless, but fingers turning
+      white or blue, one foot much colder than the other, leg pain on walking, sores that do not
+      heal, or coldness with fatigue and weight change need a medical check. A foot that is suddenly
+      cold, pale and painful is an emergency.
+    labels:
+      en: When Cold Feet Need a Doctor
+      zh: 手脚冰凉何时就医
+    composed_of:
+    - stress_and_cold_hands
+    tier: 3
+  leading_qi_down:
+    defines: >-
+      Letting qi sink (引气下行): the practice of moving attention, breath and weight downward — soft
+      shoulders, longer exhalation, attention in the belly and then the soles. In TCM it answers
+      heat above and cold below. Its plain effect is to loosen the upper body and give a busy mind
+      something quiet to feel.
+    labels:
+      en: Letting Qi Sink (引气下行)
+      zh: 引气下行
+    notes:
+      zh: >-
+        写成一个两分钟的小练习：松肩—呼气—小腹—脚底，每处停三息。强调“引”是轻轻放下，不是用意念硬推。
+    composed_of:
+    - lower_dantian
+    - yongquan_point
+    - heart_kidney_interaction
+    - heat_above_cold_below
+    tier: 4
+applications:
+  evening_warm_feet_routine:
+    defines: >-
+      An evening warm-feet routine: about twenty minutes before bed — a few heel raises and slow
+      squats, a warm foot soak or warm socks, a light rub of the soles, then two minutes of letting
+      attention sink from shoulders to feet with easy breathing, lights low and phone away. Expect
+      comfort and an easier wind-down, not a cure for insomnia.
+    labels:
+      en: An Evening Warm-Feet Routine
+      zh: 晚间暖足安神法
+    notes:
+      zh: >-
+        写成四步：动（提踵十次）、泡（十分钟）、搓（涌泉各一分钟）、沉（引气下行两分钟）。长期失眠每周三晚以上、持续三个月，应就医，认知行为疗法是首选。
+    needs:
+    - leading_qi_down
+    - leg_movement_for_warmth
+    - warm_foot_soak
+    - warm_feet_and_sleep
+    - when_cold_feet_need_a_doctor
+    tier: 5

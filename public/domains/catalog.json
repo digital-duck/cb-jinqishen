@@ -20,10 +20,178 @@
       "nutrition"
     ],
     "has_navigator": true,
-    "has_book": false,
+    "has_book": true,
     "default_level": "core",
-    "books": [],
-    "generated_concepts": []
+    "books": [
+      {
+        "target": "balanced_plate",
+        "file": "output/college.zh/sonnet/html/book_balanced_plate_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "balanced_plate",
+        "file": "output/college.en/sonnet/html/book_balanced_plate.html",
+        "model": "sonnet",
+        "language": "en"
+      }
+    ],
+    "generated_concepts": [
+      {
+        "name": "balanced_plate",
+        "label": "Balanced Plate",
+        "file": "output/college.en/sonnet/html/concept_balanced_plate.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "balanced_plate_zh",
+        "label": "Balanced Plate Zh",
+        "file": "output/college.zh/sonnet/html/concept_balanced_plate_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "carbohydrate_quality",
+        "label": "Carbohydrate Quality",
+        "file": "output/college.en/sonnet/html/concept_carbohydrate_quality.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "carbohydrate_quality_zh",
+        "label": "Carbohydrate Quality Zh",
+        "file": "output/college.zh/sonnet/html/concept_carbohydrate_quality_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "dietary_fat_quality",
+        "label": "Dietary Fat Quality",
+        "file": "output/college.en/sonnet/html/concept_dietary_fat_quality.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "dietary_fat_quality_zh",
+        "label": "Dietary Fat Quality Zh",
+        "file": "output/college.zh/sonnet/html/concept_dietary_fat_quality_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "dietary_fiber",
+        "label": "Dietary Fiber",
+        "file": "output/college.en/sonnet/html/concept_dietary_fiber.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "dietary_fiber_zh",
+        "label": "Dietary Fiber Zh",
+        "file": "output/college.zh/sonnet/html/concept_dietary_fiber_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "energy_balance",
+        "label": "Energy Balance",
+        "file": "output/college.en/sonnet/html/concept_energy_balance.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "energy_balance_zh",
+        "label": "Energy Balance Zh",
+        "file": "output/college.zh/sonnet/html/concept_energy_balance_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "essence_jing",
+        "label": "Essence Jing",
+        "file": "output/college.en/sonnet/html/concept_essence_jing.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "essence_jing_zh",
+        "label": "Essence Jing Zh",
+        "file": "output/college.zh/sonnet/html/concept_essence_jing_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "macronutrients",
+        "label": "Macronutrients",
+        "file": "output/college.en/sonnet/html/concept_macronutrients.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "macronutrients_zh",
+        "label": "Macronutrients Zh",
+        "file": "output/college.zh/sonnet/html/concept_macronutrients_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "material_exchange_model",
+        "label": "Material Exchange Model",
+        "file": "output/college.en/sonnet/html/concept_material_exchange_model.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "material_exchange_model_zh",
+        "label": "Material Exchange Model Zh",
+        "file": "output/college.zh/sonnet/html/concept_material_exchange_model_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "micronutrients_and_hydration",
+        "label": "Micronutrients And Hydration",
+        "file": "output/college.en/sonnet/html/concept_micronutrients_and_hydration.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "micronutrients_and_hydration_zh",
+        "label": "Micronutrients And Hydration Zh",
+        "file": "output/college.zh/sonnet/html/concept_micronutrients_and_hydration_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "prenatal_postnatal_qi",
+        "label": "Prenatal Postnatal Qi",
+        "file": "output/college.en/sonnet/html/concept_prenatal_postnatal_qi.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "prenatal_postnatal_qi_zh",
+        "label": "Prenatal Postnatal Qi Zh",
+        "file": "output/college.zh/sonnet/html/concept_prenatal_postnatal_qi_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "protein_across_life",
+        "label": "Protein Across Life",
+        "file": "output/college.en/sonnet/html/concept_protein_across_life.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "protein_across_life_zh",
+        "label": "Protein Across Life Zh",
+        "file": "output/college.zh/sonnet/html/concept_protein_across_life_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      }
+    ]
   },
   {
     "id": "jinqishen_jing_food_ch02",
@@ -46,10 +214,299 @@
       "nutrition"
     ],
     "has_navigator": true,
-    "has_book": false,
+    "has_book": true,
     "default_level": "core",
-    "books": [],
-    "generated_concepts": []
+    "books": [
+      {
+        "target": "eating_as_internal_exercise",
+        "file": "output/college.zh/sonnet/html/book_eating_as_internal_exercise_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "eating_as_internal_exercise",
+        "file": "output/college.en/sonnet/html/book_eating_as_internal_exercise.html",
+        "model": "sonnet",
+        "language": "en"
+      }
+    ],
+    "generated_concepts": [
+      {
+        "name": "ascending_clear_descending_turbid",
+        "label": "Ascending Clear Descending Turbid",
+        "file": "output/college.en/sonnet/html/concept_ascending_clear_descending_turbid.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "ascending_clear_descending_turbid_zh",
+        "label": "Ascending Clear Descending Turbid Zh",
+        "file": "output/college.zh/sonnet/html/concept_ascending_clear_descending_turbid_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "cardiovascular_load_of_digestion",
+        "label": "Cardiovascular Load Of Digestion",
+        "file": "output/college.en/sonnet/html/concept_cardiovascular_load_of_digestion.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "cardiovascular_load_of_digestion_zh",
+        "label": "Cardiovascular Load Of Digestion Zh",
+        "file": "output/college.zh/sonnet/html/concept_cardiovascular_load_of_digestion_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "cephalic_phase_digestion",
+        "label": "Cephalic Phase Digestion",
+        "file": "output/college.en/sonnet/html/concept_cephalic_phase_digestion.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "cephalic_phase_digestion_zh",
+        "label": "Cephalic Phase Digestion Zh",
+        "file": "output/college.zh/sonnet/html/concept_cephalic_phase_digestion_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "eating_as_internal_exercise",
+        "label": "Eating As Internal Exercise",
+        "file": "output/college.en/sonnet/html/concept_eating_as_internal_exercise.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "eating_as_internal_exercise_zh",
+        "label": "Eating As Internal Exercise Zh",
+        "file": "output/college.zh/sonnet/html/concept_eating_as_internal_exercise_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "gastrointestinal_tract",
+        "label": "Gastrointestinal Tract",
+        "file": "output/college.en/sonnet/html/concept_gastrointestinal_tract.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "gastrointestinal_tract_zh",
+        "label": "Gastrointestinal Tract Zh",
+        "file": "output/college.zh/sonnet/html/concept_gastrointestinal_tract_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "hepatic_first_pass_processing",
+        "label": "Hepatic First Pass Processing",
+        "file": "output/college.en/sonnet/html/concept_hepatic_first_pass_processing.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "hepatic_first_pass_processing_zh",
+        "label": "Hepatic First Pass Processing Zh",
+        "file": "output/college.zh/sonnet/html/concept_hepatic_first_pass_processing_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "liver_metabolic_role",
+        "label": "Liver Metabolic Role",
+        "file": "output/college.en/sonnet/html/concept_liver_metabolic_role.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "liver_metabolic_role_zh",
+        "label": "Liver Metabolic Role Zh",
+        "file": "output/college.zh/sonnet/html/concept_liver_metabolic_role_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "mastication",
+        "label": "Mastication",
+        "file": "output/college.en/sonnet/html/concept_mastication.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "mastication_zh",
+        "label": "Mastication Zh",
+        "file": "output/college.zh/sonnet/html/concept_mastication_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "peristalsis_and_motility",
+        "label": "Peristalsis And Motility",
+        "file": "output/college.en/sonnet/html/concept_peristalsis_and_motility.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "peristalsis_and_motility_zh",
+        "label": "Peristalsis And Motility Zh",
+        "file": "output/college.zh/sonnet/html/concept_peristalsis_and_motility_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "postprandial_glucose_response",
+        "label": "Postprandial Glucose Response",
+        "file": "output/college.en/sonnet/html/concept_postprandial_glucose_response.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "postprandial_glucose_response_zh",
+        "label": "Postprandial Glucose Response Zh",
+        "file": "output/college.zh/sonnet/html/concept_postprandial_glucose_response_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "postprandial_hyperemia",
+        "label": "Postprandial Hyperemia",
+        "file": "output/college.en/sonnet/html/concept_postprandial_hyperemia.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "postprandial_hyperemia_zh",
+        "label": "Postprandial Hyperemia Zh",
+        "file": "output/college.zh/sonnet/html/concept_postprandial_hyperemia_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "prenatal_postnatal_qi",
+        "label": "Prenatal Postnatal Qi",
+        "file": "output/college.en/sonnet/html/concept_prenatal_postnatal_qi.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "prenatal_postnatal_qi_zh",
+        "label": "Prenatal Postnatal Qi Zh",
+        "file": "output/college.zh/sonnet/html/concept_prenatal_postnatal_qi_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "regional_blood_flow_distribution",
+        "label": "Regional Blood Flow Distribution",
+        "file": "output/college.en/sonnet/html/concept_regional_blood_flow_distribution.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "regional_blood_flow_distribution_zh",
+        "label": "Regional Blood Flow Distribution Zh",
+        "file": "output/college.zh/sonnet/html/concept_regional_blood_flow_distribution_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "smooth_muscle",
+        "label": "Smooth Muscle",
+        "file": "output/college.en/sonnet/html/concept_smooth_muscle.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "smooth_muscle_zh",
+        "label": "Smooth Muscle Zh",
+        "file": "output/college.zh/sonnet/html/concept_smooth_muscle_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "splanchnic_circulation",
+        "label": "Splanchnic Circulation",
+        "file": "output/college.en/sonnet/html/concept_splanchnic_circulation.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "splanchnic_circulation_zh",
+        "label": "Splanchnic Circulation Zh",
+        "file": "output/college.zh/sonnet/html/concept_splanchnic_circulation_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "spleen_stomach_system",
+        "label": "Spleen Stomach System",
+        "file": "output/college.en/sonnet/html/concept_spleen_stomach_system.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "spleen_stomach_system_zh",
+        "label": "Spleen Stomach System Zh",
+        "file": "output/college.zh/sonnet/html/concept_spleen_stomach_system_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "spleen_transformation_transport",
+        "label": "Spleen Transformation Transport",
+        "file": "output/college.en/sonnet/html/concept_spleen_transformation_transport.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "spleen_transformation_transport_zh",
+        "label": "Spleen Transformation Transport Zh",
+        "file": "output/college.zh/sonnet/html/concept_spleen_transformation_transport_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "stomach_receiving_ripening",
+        "label": "Stomach Receiving Ripening",
+        "file": "output/college.en/sonnet/html/concept_stomach_receiving_ripening.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "stomach_receiving_ripening_zh",
+        "label": "Stomach Receiving Ripening Zh",
+        "file": "output/college.zh/sonnet/html/concept_stomach_receiving_ripening_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "sympathetic_parasympathetic_balance",
+        "label": "Sympathetic Parasympathetic Balance",
+        "file": "output/college.en/sonnet/html/concept_sympathetic_parasympathetic_balance.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "sympathetic_parasympathetic_balance_zh",
+        "label": "Sympathetic Parasympathetic Balance Zh",
+        "file": "output/college.zh/sonnet/html/concept_sympathetic_parasympathetic_balance_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      }
+    ],
+    "pdfs": [
+      {
+        "target": "eating_as_internal_exercise",
+        "level": "college",
+        "language": "en",
+        "model": "sonnet",
+        "file": "output/college.en/sonnet/pdf/concept_eating_as_internal_exercise.pdf"
+      }
+    ]
   },
   {
     "id": "jinqishen_jing_food_ch03",
@@ -72,10 +529,192 @@
       "nutrition"
     ],
     "has_navigator": true,
-    "has_book": false,
+    "has_book": true,
     "default_level": "core",
-    "books": [],
-    "generated_concepts": []
+    "books": [
+      {
+        "target": "attuned_eating_practice",
+        "file": "output/college.zh/sonnet/html/book_attuned_eating_practice_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "attuned_eating_practice",
+        "file": "output/college.en/sonnet/html/book_attuned_eating_practice.html",
+        "model": "sonnet",
+        "language": "en"
+      }
+    ],
+    "generated_concepts": [
+      {
+        "name": "attuned_eating_practice",
+        "label": "Attuned Eating Practice",
+        "file": "output/college.en/sonnet/html/concept_attuned_eating_practice.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "attuned_eating_practice_zh",
+        "label": "Attuned Eating Practice Zh",
+        "file": "output/college.zh/sonnet/html/concept_attuned_eating_practice_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "dietary_fiber",
+        "label": "Dietary Fiber",
+        "file": "output/college.en/sonnet/html/concept_dietary_fiber.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "dietary_fiber_zh",
+        "label": "Dietary Fiber Zh",
+        "file": "output/college.zh/sonnet/html/concept_dietary_fiber_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "emotional_eating",
+        "label": "Emotional Eating",
+        "file": "output/college.en/sonnet/html/concept_emotional_eating.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "emotional_eating_zh",
+        "label": "Emotional Eating Zh",
+        "file": "output/college.zh/sonnet/html/concept_emotional_eating_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "gastrointestinal_tract",
+        "label": "Gastrointestinal Tract",
+        "file": "output/college.en/sonnet/html/concept_gastrointestinal_tract.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "gastrointestinal_tract_zh",
+        "label": "Gastrointestinal Tract Zh",
+        "file": "output/college.zh/sonnet/html/concept_gastrointestinal_tract_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "gut_brain_axis",
+        "label": "Gut Brain Axis",
+        "file": "output/college.en/sonnet/html/concept_gut_brain_axis.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "gut_brain_axis_zh",
+        "label": "Gut Brain Axis Zh",
+        "file": "output/college.zh/sonnet/html/concept_gut_brain_axis_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "gut_microbiome",
+        "label": "Gut Microbiome",
+        "file": "output/college.en/sonnet/html/concept_gut_microbiome.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "gut_microbiome_axis",
+        "label": "Gut Microbiome Axis",
+        "file": "output/college.en/sonnet/html/concept_gut_microbiome_axis.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "gut_microbiome_axis_zh",
+        "label": "Gut Microbiome Axis Zh",
+        "file": "output/college.zh/sonnet/html/concept_gut_microbiome_axis_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "gut_microbiome_zh",
+        "label": "Gut Microbiome Zh",
+        "file": "output/college.zh/sonnet/html/concept_gut_microbiome_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "hpa_axis",
+        "label": "Hpa Axis",
+        "file": "output/college.en/sonnet/html/concept_hpa_axis.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "hpa_axis_zh",
+        "label": "Hpa Axis Zh",
+        "file": "output/college.zh/sonnet/html/concept_hpa_axis_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "mastication",
+        "label": "Mastication",
+        "file": "output/college.en/sonnet/html/concept_mastication.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "mastication_zh",
+        "label": "Mastication Zh",
+        "file": "output/college.zh/sonnet/html/concept_mastication_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "satiety_signaling",
+        "label": "Satiety Signaling",
+        "file": "output/college.en/sonnet/html/concept_satiety_signaling.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "satiety_signaling_zh",
+        "label": "Satiety Signaling Zh",
+        "file": "output/college.zh/sonnet/html/concept_satiety_signaling_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "stress_and_digestion",
+        "label": "Stress And Digestion",
+        "file": "output/college.en/sonnet/html/concept_stress_and_digestion.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "stress_and_digestion_zh",
+        "label": "Stress And Digestion Zh",
+        "file": "output/college.zh/sonnet/html/concept_stress_and_digestion_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "sympathetic_parasympathetic_balance",
+        "label": "Sympathetic Parasympathetic Balance",
+        "file": "output/college.en/sonnet/html/concept_sympathetic_parasympathetic_balance.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "sympathetic_parasympathetic_balance_zh",
+        "label": "Sympathetic Parasympathetic Balance Zh",
+        "file": "output/college.zh/sonnet/html/concept_sympathetic_parasympathetic_balance_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      }
+    ]
   },
   {
     "id": "jinqishen_jing_food_ch04",
@@ -98,10 +737,262 @@
       "nutrition"
     ],
     "has_navigator": true,
-    "has_book": false,
+    "has_book": true,
     "default_level": "core",
-    "books": [],
-    "generated_concepts": []
+    "books": [
+      {
+        "target": "whole_food_kitchen",
+        "file": "output/college.zh/sonnet/html/book_whole_food_kitchen_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "whole_food_kitchen",
+        "file": "output/college.en/sonnet/html/book_whole_food_kitchen.html",
+        "model": "sonnet",
+        "language": "en"
+      }
+    ],
+    "generated_concepts": [
+      {
+        "name": "carbohydrate_quality",
+        "label": "Carbohydrate Quality",
+        "file": "output/college.en/sonnet/html/concept_carbohydrate_quality.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "carbohydrate_quality_zh",
+        "label": "Carbohydrate Quality Zh",
+        "file": "output/college.zh/sonnet/html/concept_carbohydrate_quality_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "dampness_and_phlegm",
+        "label": "Dampness And Phlegm",
+        "file": "output/college.en/sonnet/html/concept_dampness_and_phlegm.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "dampness_and_phlegm_zh",
+        "label": "Dampness And Phlegm Zh",
+        "file": "output/college.zh/sonnet/html/concept_dampness_and_phlegm_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "dietary_fat_quality",
+        "label": "Dietary Fat Quality",
+        "file": "output/college.en/sonnet/html/concept_dietary_fat_quality.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "dietary_fat_quality_zh",
+        "label": "Dietary Fat Quality Zh",
+        "file": "output/college.zh/sonnet/html/concept_dietary_fat_quality_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "dietary_fiber",
+        "label": "Dietary Fiber",
+        "file": "output/college.en/sonnet/html/concept_dietary_fiber.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "dietary_fiber_zh",
+        "label": "Dietary Fiber Zh",
+        "file": "output/college.zh/sonnet/html/concept_dietary_fiber_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "five_grains_wugu_weiyang",
+        "label": "Five Grains Wugu Weiyang",
+        "file": "output/college.en/sonnet/html/concept_five_grains_wugu_weiyang.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "five_grains_wugu_weiyang_zh",
+        "label": "Five Grains Wugu Weiyang Zh",
+        "file": "output/college.zh/sonnet/html/concept_five_grains_wugu_weiyang_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "food_label_reading",
+        "label": "Food Label Reading",
+        "file": "output/college.en/sonnet/html/concept_food_label_reading.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "food_label_reading_zh",
+        "label": "Food Label Reading Zh",
+        "file": "output/college.zh/sonnet/html/concept_food_label_reading_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "food_matrix",
+        "label": "Food Matrix",
+        "file": "output/college.en/sonnet/html/concept_food_matrix.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "food_matrix_zh",
+        "label": "Food Matrix Zh",
+        "file": "output/college.zh/sonnet/html/concept_food_matrix_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "food_processing_spectrum",
+        "label": "Food Processing Spectrum",
+        "file": "output/college.en/sonnet/html/concept_food_processing_spectrum.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "food_processing_spectrum_zh",
+        "label": "Food Processing Spectrum Zh",
+        "file": "output/college.zh/sonnet/html/concept_food_processing_spectrum_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "junk_load",
+        "label": "Junk Load",
+        "file": "output/college.en/sonnet/html/concept_junk_load.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "junk_load_zh",
+        "label": "Junk Load Zh",
+        "file": "output/college.zh/sonnet/html/concept_junk_load_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "macronutrients",
+        "label": "Macronutrients",
+        "file": "output/college.en/sonnet/html/concept_macronutrients.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "macronutrients_zh",
+        "label": "Macronutrients Zh",
+        "file": "output/college.zh/sonnet/html/concept_macronutrients_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "micronutrients_and_hydration",
+        "label": "Micronutrients And Hydration",
+        "file": "output/college.en/sonnet/html/concept_micronutrients_and_hydration.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "micronutrients_and_hydration_zh",
+        "label": "Micronutrients And Hydration Zh",
+        "file": "output/college.zh/sonnet/html/concept_micronutrients_and_hydration_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "rich_greasy_foods_feigan_houwei",
+        "label": "Rich Greasy Foods Feigan Houwei",
+        "file": "output/college.en/sonnet/html/concept_rich_greasy_foods_feigan_houwei.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "rich_greasy_foods_feigan_houwei_zh",
+        "label": "Rich Greasy Foods Feigan Houwei Zh",
+        "file": "output/college.zh/sonnet/html/concept_rich_greasy_foods_feigan_houwei_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "satiety_signaling",
+        "label": "Satiety Signaling",
+        "file": "output/college.en/sonnet/html/concept_satiety_signaling.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "satiety_signaling_zh",
+        "label": "Satiety Signaling Zh",
+        "file": "output/college.zh/sonnet/html/concept_satiety_signaling_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "spleen_transformation_transport",
+        "label": "Spleen Transformation Transport",
+        "file": "output/college.en/sonnet/html/concept_spleen_transformation_transport.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "spleen_transformation_transport_zh",
+        "label": "Spleen Transformation Transport Zh",
+        "file": "output/college.zh/sonnet/html/concept_spleen_transformation_transport_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "traditional_food_processing",
+        "label": "Traditional Food Processing",
+        "file": "output/college.en/sonnet/html/concept_traditional_food_processing.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "traditional_food_processing_zh",
+        "label": "Traditional Food Processing Zh",
+        "file": "output/college.zh/sonnet/html/concept_traditional_food_processing_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "whole_food_kitchen",
+        "label": "Whole Food Kitchen",
+        "file": "output/college.en/sonnet/html/concept_whole_food_kitchen.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "whole_food_kitchen_zh",
+        "label": "Whole Food Kitchen Zh",
+        "file": "output/college.zh/sonnet/html/concept_whole_food_kitchen_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "whole_vs_ultra_processed_food",
+        "label": "Whole Vs Ultra Processed Food",
+        "file": "output/college.en/sonnet/html/concept_whole_vs_ultra_processed_food.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "whole_vs_ultra_processed_food_zh",
+        "label": "Whole Vs Ultra Processed Food Zh",
+        "file": "output/college.zh/sonnet/html/concept_whole_vs_ultra_processed_food_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      }
+    ]
   },
   {
     "id": "jinqishen_jing_food_ch05",
@@ -124,10 +1015,318 @@
       "nutrition"
     ],
     "has_navigator": true,
-    "has_book": false,
+    "has_book": true,
     "default_level": "core",
-    "books": [],
-    "generated_concepts": []
+    "books": [
+      {
+        "target": "five_phase_meal_design",
+        "file": "output/college.zh/sonnet/html/book_five_phase_meal_design_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "five_phase_meal_design",
+        "file": "output/college.en/sonnet/html/book_five_phase_meal_design.html",
+        "model": "sonnet",
+        "language": "en"
+      }
+    ],
+    "generated_concepts": [
+      {
+        "name": "balanced_plate",
+        "label": "Balanced Plate",
+        "file": "output/college.en/sonnet/html/concept_balanced_plate.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "balanced_plate_zh",
+        "label": "Balanced Plate Zh",
+        "file": "output/college.zh/sonnet/html/concept_balanced_plate_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "constitution_based_eating",
+        "label": "Constitution Based Eating",
+        "file": "output/college.en/sonnet/html/concept_constitution_based_eating.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "constitution_based_eating_zh",
+        "label": "Constitution Based Eating Zh",
+        "file": "output/college.zh/sonnet/html/concept_constitution_based_eating_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "daily_nourishing_shiyang",
+        "label": "Daily Nourishing Shiyang",
+        "file": "output/college.en/sonnet/html/concept_daily_nourishing_shiyang.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "daily_nourishing_shiyang_zh",
+        "label": "Daily Nourishing Shiyang Zh",
+        "file": "output/college.zh/sonnet/html/concept_daily_nourishing_shiyang_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "dampness_and_phlegm",
+        "label": "Dampness And Phlegm",
+        "file": "output/college.en/sonnet/html/concept_dampness_and_phlegm.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "dampness_and_phlegm_zh",
+        "label": "Dampness And Phlegm Zh",
+        "file": "output/college.zh/sonnet/html/concept_dampness_and_phlegm_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "five_colors_foods",
+        "label": "Five Colors Foods",
+        "file": "output/college.en/sonnet/html/concept_five_colors_foods.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "five_colors_foods_zh",
+        "label": "Five Colors Foods Zh",
+        "file": "output/college.zh/sonnet/html/concept_five_colors_foods_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "five_flavors_wuwei",
+        "label": "Five Flavors Wuwei",
+        "file": "output/college.en/sonnet/html/concept_five_flavors_wuwei.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "five_flavors_wuwei_zh",
+        "label": "Five Flavors Wuwei Zh",
+        "file": "output/college.zh/sonnet/html/concept_five_flavors_wuwei_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "five_grains_wugu_weiyang",
+        "label": "Five Grains Wugu Weiyang",
+        "file": "output/college.en/sonnet/html/concept_five_grains_wugu_weiyang.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "five_grains_wugu_weiyang_zh",
+        "label": "Five Grains Wugu Weiyang Zh",
+        "file": "output/college.zh/sonnet/html/concept_five_grains_wugu_weiyang_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "five_phase_correspondences",
+        "label": "Five Phase Correspondences",
+        "file": "output/college.en/sonnet/html/concept_five_phase_correspondences.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "five_phase_correspondences_zh",
+        "label": "Five Phase Correspondences Zh",
+        "file": "output/college.zh/sonnet/html/concept_five_phase_correspondences_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "five_phase_meal_design",
+        "label": "Five Phase Meal Design",
+        "file": "output/college.en/sonnet/html/concept_five_phase_meal_design.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "five_phase_meal_design_zh",
+        "label": "Five Phase Meal Design Zh",
+        "file": "output/college.zh/sonnet/html/concept_five_phase_meal_design_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "food_and_drug_two_views",
+        "label": "Food And Drug Two Views",
+        "file": "output/college.en/sonnet/html/concept_food_and_drug_two_views.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "food_and_drug_two_views_zh",
+        "label": "Food And Drug Two Views Zh",
+        "file": "output/college.zh/sonnet/html/concept_food_and_drug_two_views_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "food_medicine_continuum_yaoshi_tongyuan",
+        "label": "Food Medicine Continuum Yaoshi Tongyuan",
+        "file": "output/college.en/sonnet/html/concept_food_medicine_continuum_yaoshi_tongyuan.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "food_medicine_continuum_yaoshi_tongyuan_zh",
+        "label": "Food Medicine Continuum Yaoshi Tongyuan Zh",
+        "file": "output/college.zh/sonnet/html/concept_food_medicine_continuum_yaoshi_tongyuan_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "food_therapy_shiliao",
+        "label": "Food Therapy Shiliao",
+        "file": "output/college.en/sonnet/html/concept_food_therapy_shiliao.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "food_therapy_shiliao_zh",
+        "label": "Food Therapy Shiliao Zh",
+        "file": "output/college.zh/sonnet/html/concept_food_therapy_shiliao_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "food_tonifying_shibu",
+        "label": "Food Tonifying Shibu",
+        "file": "output/college.en/sonnet/html/concept_food_tonifying_shibu.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "food_tonifying_shibu_zh",
+        "label": "Food Tonifying Shibu Zh",
+        "file": "output/college.zh/sonnet/html/concept_food_tonifying_shibu_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "four_natures_siqi",
+        "label": "Four Natures Siqi",
+        "file": "output/college.en/sonnet/html/concept_four_natures_siqi.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "four_natures_siqi_zh",
+        "label": "Four Natures Siqi Zh",
+        "file": "output/college.zh/sonnet/html/concept_four_natures_siqi_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "medicinal_congee_and_soups",
+        "label": "Medicinal Congee And Soups",
+        "file": "output/college.en/sonnet/html/concept_medicinal_congee_and_soups.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "medicinal_congee_and_soups_zh",
+        "label": "Medicinal Congee And Soups Zh",
+        "file": "output/college.zh/sonnet/html/concept_medicinal_congee_and_soups_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "prenatal_postnatal_qi",
+        "label": "Prenatal Postnatal Qi",
+        "file": "output/college.en/sonnet/html/concept_prenatal_postnatal_qi.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "prenatal_postnatal_qi_zh",
+        "label": "Prenatal Postnatal Qi Zh",
+        "file": "output/college.zh/sonnet/html/concept_prenatal_postnatal_qi_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "seasonal_eating",
+        "label": "Seasonal Eating",
+        "file": "output/college.en/sonnet/html/concept_seasonal_eating.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "seasonal_eating_zh",
+        "label": "Seasonal Eating Zh",
+        "file": "output/college.zh/sonnet/html/concept_seasonal_eating_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "spleen_transformation_transport",
+        "label": "Spleen Transformation Transport",
+        "file": "output/college.en/sonnet/html/concept_spleen_transformation_transport.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "spleen_transformation_transport_zh",
+        "label": "Spleen Transformation Transport Zh",
+        "file": "output/college.zh/sonnet/html/concept_spleen_transformation_transport_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "warm_cooked_food_principle",
+        "label": "Warm Cooked Food Principle",
+        "file": "output/college.en/sonnet/html/concept_warm_cooked_food_principle.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "warm_cooked_food_principle_zh",
+        "label": "Warm Cooked Food Principle Zh",
+        "file": "output/college.zh/sonnet/html/concept_warm_cooked_food_principle_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "whole_vs_ultra_processed_food",
+        "label": "Whole Vs Ultra Processed Food",
+        "file": "output/college.en/sonnet/html/concept_whole_vs_ultra_processed_food.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "whole_vs_ultra_processed_food_zh",
+        "label": "Whole Vs Ultra Processed Food Zh",
+        "file": "output/college.zh/sonnet/html/concept_whole_vs_ultra_processed_food_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "yin_yang",
+        "label": "Yin Yang",
+        "file": "output/college.en/sonnet/html/concept_yin_yang.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "yin_yang_zh",
+        "label": "Yin Yang Zh",
+        "file": "output/college.zh/sonnet/html/concept_yin_yang_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      }
+    ]
   },
   {
     "id": "jinqishen_jing_food_ch06",
@@ -148,6 +1347,697 @@
     "tags": [
       "health",
       "nutrition"
+    ],
+    "has_navigator": true,
+    "has_book": true,
+    "default_level": "core",
+    "books": [
+      {
+        "target": "daily_mindful_meal_plan",
+        "file": "output/college.zh/sonnet/html/book_daily_mindful_meal_plan_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "target": "daily_mindful_meal_plan",
+        "file": "output/college.en/sonnet/html/book_daily_mindful_meal_plan.html",
+        "model": "sonnet",
+        "language": "en"
+      }
+    ],
+    "generated_concepts": [
+      {
+        "name": "balanced_plate",
+        "label": "Balanced Plate",
+        "file": "output/college.en/sonnet/html/concept_balanced_plate.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "balanced_plate_zh",
+        "label": "Balanced Plate Zh",
+        "file": "output/college.zh/sonnet/html/concept_balanced_plate_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "cephalic_phase_digestion",
+        "label": "Cephalic Phase Digestion",
+        "file": "output/college.en/sonnet/html/concept_cephalic_phase_digestion.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "cephalic_phase_digestion_zh",
+        "label": "Cephalic Phase Digestion Zh",
+        "file": "output/college.zh/sonnet/html/concept_cephalic_phase_digestion_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "circadian_clock",
+        "label": "Circadian Clock",
+        "file": "output/college.en/sonnet/html/concept_circadian_clock.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "circadian_clock_zh",
+        "label": "Circadian Clock Zh",
+        "file": "output/college.zh/sonnet/html/concept_circadian_clock_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "daily_mindful_meal_plan",
+        "label": "Daily Mindful Meal Plan",
+        "file": "output/college.en/sonnet/html/concept_daily_mindful_meal_plan.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "daily_mindful_meal_plan_zh",
+        "label": "Daily Mindful Meal Plan Zh",
+        "file": "output/college.zh/sonnet/html/concept_daily_mindful_meal_plan_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "digestive_load_pacing",
+        "label": "Digestive Load Pacing",
+        "file": "output/college.en/sonnet/html/concept_digestive_load_pacing.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "digestive_load_pacing_zh",
+        "label": "Digestive Load Pacing Zh",
+        "file": "output/college.zh/sonnet/html/concept_digestive_load_pacing_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "digestive_overtraining",
+        "label": "Digestive Overtraining",
+        "file": "output/college.en/sonnet/html/concept_digestive_overtraining.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "digestive_overtraining_zh",
+        "label": "Digestive Overtraining Zh",
+        "file": "output/college.zh/sonnet/html/concept_digestive_overtraining_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "digestive_warm_up",
+        "label": "Digestive Warm Up",
+        "file": "output/college.en/sonnet/html/concept_digestive_warm_up.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "digestive_warm_up_zh",
+        "label": "Digestive Warm Up Zh",
+        "file": "output/college.zh/sonnet/html/concept_digestive_warm_up_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "eating_as_internal_exercise",
+        "label": "Eating As Internal Exercise",
+        "file": "output/college.en/sonnet/html/concept_eating_as_internal_exercise.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "eating_as_internal_exercise_zh",
+        "label": "Eating As Internal Exercise Zh",
+        "file": "output/college.zh/sonnet/html/concept_eating_as_internal_exercise_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "five_phase_meal_design",
+        "label": "Five Phase Meal Design",
+        "file": "output/college.en/sonnet/html/concept_five_phase_meal_design.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "five_phase_meal_design_zh",
+        "label": "Five Phase Meal Design Zh",
+        "file": "output/college.zh/sonnet/html/concept_five_phase_meal_design_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "gut_microbiome_axis",
+        "label": "Gut Microbiome Axis",
+        "file": "output/college.en/sonnet/html/concept_gut_microbiome_axis.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "gut_microbiome_axis_zh",
+        "label": "Gut Microbiome Axis Zh",
+        "file": "output/college.zh/sonnet/html/concept_gut_microbiome_axis_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "mastication",
+        "label": "Mastication",
+        "file": "output/college.en/sonnet/html/concept_mastication.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "mastication_zh",
+        "label": "Mastication Zh",
+        "file": "output/college.zh/sonnet/html/concept_mastication_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "material_exchange_model",
+        "label": "Material Exchange Model",
+        "file": "output/college.en/sonnet/html/concept_material_exchange_model.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "material_exchange_model_zh",
+        "label": "Material Exchange Model Zh",
+        "file": "output/college.zh/sonnet/html/concept_material_exchange_model_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "meal_timing_chrononutrition",
+        "label": "Meal Timing Chrononutrition",
+        "file": "output/college.en/sonnet/html/concept_meal_timing_chrononutrition.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "meal_timing_chrononutrition_zh",
+        "label": "Meal Timing Chrononutrition Zh",
+        "file": "output/college.zh/sonnet/html/concept_meal_timing_chrononutrition_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "mindful_meal_protocol",
+        "label": "Mindful Meal Protocol",
+        "file": "output/college.en/sonnet/html/concept_mindful_meal_protocol.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "mindful_meal_protocol_zh",
+        "label": "Mindful Meal Protocol Zh",
+        "file": "output/college.zh/sonnet/html/concept_mindful_meal_protocol_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "post_meal_gentle_movement",
+        "label": "Post Meal Gentle Movement",
+        "file": "output/college.en/sonnet/html/concept_post_meal_gentle_movement.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "post_meal_gentle_movement_zh",
+        "label": "Post Meal Gentle Movement Zh",
+        "file": "output/college.zh/sonnet/html/concept_post_meal_gentle_movement_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "postprandial_glucose_response",
+        "label": "Postprandial Glucose Response",
+        "file": "output/college.en/sonnet/html/concept_postprandial_glucose_response.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "postprandial_glucose_response_zh",
+        "label": "Postprandial Glucose Response Zh",
+        "file": "output/college.zh/sonnet/html/concept_postprandial_glucose_response_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "satiety_signaling",
+        "label": "Satiety Signaling",
+        "file": "output/college.en/sonnet/html/concept_satiety_signaling.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "satiety_signaling_zh",
+        "label": "Satiety Signaling Zh",
+        "file": "output/college.zh/sonnet/html/concept_satiety_signaling_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "spleen_stomach_system",
+        "label": "Spleen Stomach System",
+        "file": "output/college.en/sonnet/html/concept_spleen_stomach_system.html",
+        "model": "sonnet",
+        "language": "en"
+      },
+      {
+        "name": "spleen_stomach_system_zh",
+        "label": "Spleen Stomach System Zh",
+        "file": "output/college.zh/sonnet/html/concept_spleen_stomach_system_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      }
+    ]
+  },
+  {
+    "id": "jinqishen_qi_breath_form_ch01",
+    "name": "Breath Ch1: What Is Qi?",
+    "description": "Qi as a name for breath, warmth, movement and vitality: where it comes from, how it moves, and how the old word and modern physiology describe the same body.",
+    "i18n": {
+      "zh": {
+        "name": "息与形 第一章：什么是气",
+        "description": "把“气”理解为呼吸、温煦、运行与活力：从哪里来，怎样升降出入，古语与现代生理如何各自描述同一个身体。"
+      }
+    },
+    "capstone": "daily_qi_check",
+    "nodes": 15,
+    "edges": 21,
+    "primitives": 6,
+    "concepts": 8,
+    "applications": 1,
+    "tags": [
+      "health",
+      "qigong"
+    ],
+    "has_navigator": true,
+    "has_book": true,
+    "default_level": "core",
+    "books": [
+      {
+        "target": "daily_qi_check",
+        "file": "output/college.zh/sonnet/html/book_daily_qi_check_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      }
+    ],
+    "generated_concepts": [
+      {
+        "name": "alchemical_distillation_metaphor_zh",
+        "label": "Alchemical Distillation Metaphor Zh",
+        "file": "output/college.zh/sonnet/html/concept_alchemical_distillation_metaphor_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "daily_qi_check_zh",
+        "label": "Daily Qi Check Zh",
+        "file": "output/college.zh/sonnet/html/concept_daily_qi_check_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "emotions_move_qi_zh",
+        "label": "Emotions Move Qi Zh",
+        "file": "output/college.zh/sonnet/html/concept_emotions_move_qi_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "essence_jing_zh",
+        "label": "Essence Jing Zh",
+        "file": "output/college.zh/sonnet/html/concept_essence_jing_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "functions_of_qi_zh",
+        "label": "Functions Of Qi Zh",
+        "file": "output/college.zh/sonnet/html/concept_functions_of_qi_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "meridian_jingluo_zh",
+        "label": "Meridian Jingluo Zh",
+        "file": "output/college.zh/sonnet/html/concept_meridian_jingluo_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "movement_of_qi_qiji_zh",
+        "label": "Movement Of Qi Qiji Zh",
+        "file": "output/college.zh/sonnet/html/concept_movement_of_qi_qiji_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "prenatal_postnatal_foundations_zh",
+        "label": "Prenatal Postnatal Foundations Zh",
+        "file": "output/college.zh/sonnet/html/concept_prenatal_postnatal_foundations_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "qi_stagnation_and_deficiency_zh",
+        "label": "Qi Stagnation And Deficiency Zh",
+        "file": "output/college.zh/sonnet/html/concept_qi_stagnation_and_deficiency_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "qi_two_views_zh",
+        "label": "Qi Two Views Zh",
+        "file": "output/college.zh/sonnet/html/concept_qi_two_views_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "qi_zh",
+        "label": "Qi Zh",
+        "file": "output/college.zh/sonnet/html/concept_qi_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "respiration_mechanics_zh",
+        "label": "Respiration Mechanics Zh",
+        "file": "output/college.zh/sonnet/html/concept_respiration_mechanics_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "sources_and_kinds_of_qi_zh",
+        "label": "Sources And Kinds Of Qi Zh",
+        "file": "output/college.zh/sonnet/html/concept_sources_and_kinds_of_qi_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "three_treasures_sanbao_zh",
+        "label": "Three Treasures Sanbao Zh",
+        "file": "output/college.zh/sonnet/html/concept_three_treasures_sanbao_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      },
+      {
+        "name": "yin_yang_zh",
+        "label": "Yin Yang Zh",
+        "file": "output/college.zh/sonnet/html/concept_yin_yang_zh.html",
+        "model": "sonnet",
+        "language": "zh"
+      }
+    ]
+  },
+  {
+    "id": "jinqishen_qi_breath_form_ch02",
+    "name": "Breath Ch2: The Breath",
+    "description": "How breathing works, why more air is not better, and how a slow, unforced breath links body and mind.",
+    "i18n": {
+      "zh": {
+        "name": "息与形 第二章：呼吸",
+        "description": "呼吸如何进行，为什么不是吸得越多越好，自然缓慢的呼吸怎样连接身心。"
+      }
+    },
+    "capstone": "unforced_breath_practice",
+    "nodes": 16,
+    "edges": 24,
+    "primitives": 4,
+    "concepts": 11,
+    "applications": 1,
+    "tags": [
+      "health",
+      "qigong"
+    ],
+    "has_navigator": true,
+    "has_book": false,
+    "default_level": "core",
+    "books": [],
+    "generated_concepts": []
+  },
+  {
+    "id": "jinqishen_qi_breath_form_ch03",
+    "name": "Breath Ch3: The Body in Motion",
+    "description": "Stance, spine, fascia and the muscle pump beside the meridian map, leading to a five-minute warm-up.",
+    "i18n": {
+      "zh": {
+        "name": "息与形 第三章：形体与舒展",
+        "description": "站姿、脊柱、筋膜与肌肉泵，对照经络这张传统地图，落到五分钟舒筋热身。"
+      }
+    },
+    "capstone": "joint_and_fascia_warm_up",
+    "nodes": 19,
+    "edges": 25,
+    "primitives": 6,
+    "concepts": 12,
+    "applications": 1,
+    "tags": [
+      "health",
+      "qigong"
+    ],
+    "has_navigator": true,
+    "has_book": false,
+    "default_level": "core",
+    "books": [],
+    "generated_concepts": []
+  },
+  {
+    "id": "jinqishen_qi_breath_form_ch04",
+    "name": "Breath Ch4: Daoyin and Baduanjin",
+    "description": "The eight forms of Baduanjin one by one, and how together they exercise the five organs, with breath pairing, safety and a proper close.",
+    "i18n": {
+      "zh": {
+        "name": "息与形 第四章：导引与八段锦",
+        "description": "逐式学习八段锦，看八式如何锻炼五脏，配合呼吸、安全要点与收功。"
+      }
+    },
+    "capstone": "baduanjin_full_set",
+    "nodes": 24,
+    "edges": 42,
+    "primitives": 9,
+    "concepts": 14,
+    "applications": 1,
+    "tags": [
+      "health",
+      "qigong"
+    ],
+    "has_navigator": true,
+    "has_book": false,
+    "default_level": "core",
+    "books": [],
+    "generated_concepts": []
+  },
+  {
+    "id": "jinqishen_qi_breath_form_ch05",
+    "name": "Breath Ch5: Cool Head, Warm Feet",
+    "description": "Why hands and feet turn cold or warm, what TCM says about heat above and cold below, and an evening routine.",
+    "i18n": {
+      "zh": {
+        "name": "息与形 第五章：头凉足暖",
+        "description": "手脚为何或凉或暖，中医怎样看上热下寒与心肾相交，以及一套晚间暖足安神法。"
+      }
+    },
+    "capstone": "evening_warm_feet_routine",
+    "nodes": 20,
+    "edges": 28,
+    "primitives": 7,
+    "concepts": 12,
+    "applications": 1,
+    "tags": [
+      "health",
+      "qigong"
+    ],
+    "has_navigator": true,
+    "has_book": false,
+    "default_level": "core",
+    "books": [],
+    "generated_concepts": []
+  },
+  {
+    "id": "jinqishen_qi_breath_form_ch06",
+    "name": "Breath Ch6: Daily Practice",
+    "description": "What the research supports, how much to practise and how to keep it up, joined into a 10–15 minute daily routine.",
+    "i18n": {
+      "zh": {
+        "name": "息与形 第六章：每日练习",
+        "description": "研究支持什么、练多少、怎样坚持，合成每日十到十五分钟的八段锦与调息方案。"
+      }
+    },
+    "capstone": "daily_baduanjin_and_breath_practice",
+    "nodes": 21,
+    "edges": 27,
+    "primitives": 12,
+    "concepts": 8,
+    "applications": 1,
+    "tags": [
+      "health",
+      "qigong"
+    ],
+    "has_navigator": true,
+    "has_book": false,
+    "default_level": "core",
+    "books": [],
+    "generated_concepts": []
+  },
+  {
+    "id": "jinqishen_shen_mind_ch01",
+    "name": "Mind Ch1: What Is Shen?",
+    "description": "Shen as awareness and presence: the Heart that houses it in TCM, the brain in neuroscience, and body and mind as one.",
+    "i18n": {
+      "zh": {
+        "name": "心神 第一章：什么是神",
+        "description": "神是觉知与神采：中医的“心主神明”、现代的脑科学，以及形神合一。"
+      }
+    },
+    "capstone": "shen_self_check",
+    "nodes": 14,
+    "edges": 18,
+    "primitives": 5,
+    "concepts": 8,
+    "applications": 1,
+    "tags": [
+      "health",
+      "meditation"
+    ],
+    "has_navigator": true,
+    "has_book": false,
+    "default_level": "core",
+    "books": [],
+    "generated_concepts": []
+  },
+  {
+    "id": "jinqishen_shen_mind_ch02",
+    "name": "Mind Ch2: Emotion and the Restless Mind",
+    "description": "Stress, the seven emotions and the monkey mind, how to settle strong feelings, and when to seek help.",
+    "i18n": {
+      "zh": {
+        "name": "心神 第二章：情志与散乱的心",
+        "description": "压力、七情与心猿意马，怎样安定强烈的情绪，何时应寻求帮助。"
+      }
+    },
+    "capstone": "emotion_settling_practice",
+    "nodes": 16,
+    "edges": 21,
+    "primitives": 5,
+    "concepts": 10,
+    "applications": 1,
+    "tags": [
+      "health",
+      "meditation"
+    ],
+    "has_navigator": true,
+    "has_book": false,
+    "default_level": "core",
+    "books": [],
+    "generated_concepts": []
+  },
+  {
+    "id": "jinqishen_shen_mind_ch03",
+    "name": "Mind Ch3: Breath and Heart",
+    "description": "The character 息, how the heart follows the breath, and ten minutes of easy paced breathing.",
+    "i18n": {
+      "zh": {
+        "name": "心神 第三章：息，自心相依",
+        "description": "从“息”字读起，看心跳如何随呼吸而动，学习十分钟调息静坐。"
+      }
+    },
+    "capstone": "paced_breath_sitting",
+    "nodes": 17,
+    "edges": 26,
+    "primitives": 6,
+    "concepts": 10,
+    "applications": 1,
+    "tags": [
+      "health",
+      "meditation"
+    ],
+    "has_navigator": true,
+    "has_book": false,
+    "default_level": "core",
+    "books": [],
+    "generated_concepts": []
+  },
+  {
+    "id": "jinqishen_shen_mind_ch04",
+    "name": "Mind Ch4: Stillness",
+    "description": "Sitting and standing quietly: posture, drowsiness and distraction, what the classics say, and when it does not suit.",
+    "i18n": {
+      "zh": {
+        "name": "心神 第四章：静坐与站桩",
+        "description": "打坐与站桩：身姿、昏沉与散乱、经典中的“静”，以及不宜静坐的情形。"
+      }
+    },
+    "capstone": "stillness_session",
+    "nodes": 17,
+    "edges": 24,
+    "primitives": 5,
+    "concepts": 11,
+    "applications": 1,
+    "tags": [
+      "health",
+      "meditation"
+    ],
+    "has_navigator": true,
+    "has_book": false,
+    "default_level": "core",
+    "books": [],
+    "generated_concepts": []
+  },
+  {
+    "id": "jinqishen_shen_mind_ch05",
+    "name": "Mind Ch5: Anchors for the Mind",
+    "description": "Counting breaths, reciting the Buddha's name, the Jesus Prayer and plain secular anchors, side by side and with respect.",
+    "i18n": {
+      "zh": {
+        "name": "心神 第五章：心念的锚点",
+        "description": "数息、念佛、耶稣祷文与平常锚点，并列介绍，各予尊重，选一个适合自己的。"
+      }
+    },
+    "capstone": "personal_anchor_choice",
+    "nodes": 17,
+    "edges": 22,
+    "primitives": 6,
+    "concepts": 10,
+    "applications": 1,
+    "tags": [
+      "health",
+      "meditation"
+    ],
+    "has_navigator": true,
+    "has_book": false,
+    "default_level": "core",
+    "books": [],
+    "generated_concepts": []
+  },
+  {
+    "id": "jinqishen_shen_mind_ch06",
+    "name": "Mind Ch6: Heaven and Human as One",
+    "description": "The old idea of heaven and human as one, stillness in daily life, and a 10–20 minute daily practice.",
+    "i18n": {
+      "zh": {
+        "name": "心神 第六章：天人合一",
+        "description": "从“天人合一”的传统看静中的体悟，将静带入日常，形成每日十到二十分钟的静坐练习。"
+      }
+    },
+    "capstone": "daily_stillness_and_unity_practice",
+    "nodes": 17,
+    "edges": 19,
+    "primitives": 9,
+    "concepts": 7,
+    "applications": 1,
+    "tags": [
+      "health",
+      "meditation"
     ],
     "has_navigator": true,
     "has_book": false,

@@ -71,5 +71,89 @@ domains:
     description:
       en: 'When and how to eat: meal timing, a calm start, stopping before full and a walk after, joined into one daily plan.'
       zh: 什么时候吃、怎么吃：进餐时间、从容开始、七分饱、饭后缓行，合成每日饮食与培元方案。
+  jinqishen_qi_breath_form_ch01:
+    name:
+      en: 'Breath Ch1: What Is Qi?'
+      zh: 息与形 第一章：什么是气
+    description:
+      en: 'Qi as a name for breath, warmth, movement and vitality: where it comes from, how it moves, and how the old word and modern physiology describe the same body.'
+      zh: 把“气”理解为呼吸、温煦、运行与活力：从哪里来，怎样升降出入，古语与现代生理如何各自描述同一个身体。
+  jinqishen_qi_breath_form_ch02:
+    name:
+      en: 'Breath Ch2: The Breath'
+      zh: 息与形 第二章：呼吸
+    description:
+      en: How breathing works, why more air is not better, and how a slow, unforced breath links body and mind.
+      zh: 呼吸如何进行，为什么不是吸得越多越好，自然缓慢的呼吸怎样连接身心。
+  jinqishen_qi_breath_form_ch03:
+    name:
+      en: 'Breath Ch3: The Body in Motion'
+      zh: 息与形 第三章：形体与舒展
+    description:
+      en: Stance, spine, fascia and the muscle pump beside the meridian map, leading to a five-minute warm-up.
+      zh: 站姿、脊柱、筋膜与肌肉泵，对照经络这张传统地图，落到五分钟舒筋热身。
+  jinqishen_qi_breath_form_ch04:
+    name:
+      en: 'Breath Ch4: Daoyin and Baduanjin'
+      zh: 息与形 第四章：导引与八段锦
+    description:
+      en: The eight forms of Baduanjin one by one, and how together they exercise the five organs, with breath pairing, safety and a proper close.
+      zh: 逐式学习八段锦，看八式如何锻炼五脏，配合呼吸、安全要点与收功。
+  jinqishen_qi_breath_form_ch05:
+    name:
+      en: 'Breath Ch5: Cool Head, Warm Feet'
+      zh: 息与形 第五章：头凉足暖
+    description:
+      en: Why hands and feet turn cold or warm, what TCM says about heat above and cold below, and an evening routine.
+      zh: 手脚为何或凉或暖，中医怎样看上热下寒与心肾相交，以及一套晚间暖足安神法。
+  jinqishen_qi_breath_form_ch06:
+    name:
+      en: 'Breath Ch6: Daily Practice'
+      zh: 息与形 第六章：每日练习
+    description:
+      en: What the research supports, how much to practise and how to keep it up, joined into a 10–15 minute daily routine.
+      zh: 研究支持什么、练多少、怎样坚持，合成每日十到十五分钟的八段锦与调息方案。
+  jinqishen_shen_mind_ch01:
+    name:
+      en: 'Mind Ch1: What Is Shen?'
+      zh: 心神 第一章：什么是神
+    description:
+      en: 'Shen as awareness and presence: the Heart that houses it in TCM, the brain in neuroscience, and body and mind as one.'
+      zh: 神是觉知与神采：中医的“心主神明”、现代的脑科学，以及形神合一。
+  jinqishen_shen_mind_ch02:
+    name:
+      en: 'Mind Ch2: Emotion and the Restless Mind'
+      zh: 心神 第二章：情志与散乱的心
+    description:
+      en: Stress, the seven emotions and the monkey mind, how to settle strong feelings, and when to seek help.
+      zh: 压力、七情与心猿意马，怎样安定强烈的情绪，何时应寻求帮助。
+  jinqishen_shen_mind_ch03:
+    name:
+      en: 'Mind Ch3: Breath and Heart'
+      zh: 心神 第三章：息，自心相依
+    description:
+      en: The character 息, how the heart follows the breath, and ten minutes of easy paced breathing.
+      zh: 从“息”字读起，看心跳如何随呼吸而动，学习十分钟调息静坐。
+  jinqishen_shen_mind_ch04:
+    name:
+      en: 'Mind Ch4: Stillness'
+      zh: 心神 第四章：静坐与站桩
+    description:
+      en: 'Sitting and standing quietly: posture, drowsiness and distraction, what the classics say, and when it does not suit.'
+      zh: 打坐与站桩：身姿、昏沉与散乱、经典中的“静”，以及不宜静坐的情形。
+  jinqishen_shen_mind_ch05:
+    name:
+      en: 'Mind Ch5: Anchors for the Mind'
+      zh: 心神 第五章：心念的锚点
+    description:
+      en: Counting breaths, reciting the Buddha's name, the Jesus Prayer and plain secular anchors, side by side and with respect.
+      zh: 数息、念佛、耶稣祷文与平常锚点，并列介绍，各予尊重，选一个适合自己的。
+  jinqishen_shen_mind_ch06:
+    name:
+      en: 'Mind Ch6: Heaven and Human as One'
+      zh: 心神 第六章：天人合一
+    description:
+      en: The old idea of heaven and human as one, stillness in daily life, and a 10–20 minute daily practice.
+      zh: 从“天人合一”的传统看静中的体悟，将静带入日常，形成每日十到二十分钟的静坐练习。
 
 concepts: {}

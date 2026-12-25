@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>餐后血糖反应 | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="餐后血糖反应">餐后血糖反应</h2>
+<p><strong>定义。</strong> 餐后血糖反应是指进食后血液葡萄糖浓度随时间先升后降的变化过程。健康人进食含碳水化合物的食物后,血糖通常在 30–60 分钟达到峰值,随后在 2–3 小时内回落至接近空腹水平。血糖上升本身是正常现象,不代表异常。</p>
+<p>反应的大小和形状取决于四类因素:</p>
+<ul><li><strong>餐食成分:</strong> 精制碳水化合物(白米饭、含糖饮料)吸收快,峰值高;蛋白质、脂肪和膳食纤维会减慢吸收,使曲线更平缓。</li><li><strong>胃排空速度:</strong> 食物离开胃进入小肠的速度越快,葡萄糖进入血液越快。液体餐比固体餐排空更快。</li><li><strong>肌肉活动:</strong> 肌肉收缩时,即使胰岛素作用较弱,也能摄取血液中的葡萄糖。餐后散步 10–15 分钟通常能降低峰值。</li><li><strong>个体差异:</strong> 胰岛素敏感性、睡眠、压力、肠道菌群以及遗传背景,都会使不同的人对同一餐产生不同的反应。</li></ul>
+<p><strong>常用判断标准。</strong> 临床上常以餐后 2 小时血糖为参考,健康人通常低于 7.8 mmol/L(140 mg/dL)。餐后 2 小时在 7.8–11.0 mmol/L 属于糖耐量受损范围,达到或超过 11.1 mmol/L(200 mg/dL)则符合糖尿病的诊断标准之一(还需结合其他检查确认)。</p>
+<p><strong>例题。</strong> 小李用血糖仪记录了同一份 50 g 碳水化合物在两种吃法下的反应:</p>
+<table class="cb-table"><thead><tr><th>时间点</th><th>只吃白米饭(mmol/L)</th><th>米饭配蔬菜和鸡蛋,饭后散步(mmol/L)</th></tr></thead><tbody><tr><td>空腹</td><td>5.0</td><td>5.0</td></tr><tr><td>30 分钟</td><td>8.6</td><td>7.2</td></tr><tr><td>60 分钟</td><td>9.8</td><td>7.6</td></tr><tr><td>120 分钟</td><td>7.4</td><td>5.8</td></tr></tbody></table>
+<p>比较两列:第一种吃法的峰值上升了 $9.8-5.0=4.8$ mmol/L,第二种只上升了 $7.6-5.0=2.6$ mmol/L。两种吃法的 2 小时值都低于 7.8 mmol/L,但第一种已经接近上限。碳水化合物总量相同,说明搭配和活动方式能明显改变曲线。</p>
+<p><strong>应用:怎样利用这个概念。</strong></p>
+<ul><li><strong>一次高值不必惊慌。</strong> 大餐后短暂升到 9–10 mmol/L,若 2–3 小时内回落,通常属于正常波动。</li><li><strong>看重复出现的模式。</strong> 如果在不同日子、不同餐食之后,2 小时血糖反复高于 7.8 mmol/L,或者长时间无法回到空腹水平,应当去医院检查,例如空腹血糖、糖化血红蛋白或口服葡萄糖耐量试验。自测血糖仪只适合做初步观察,不能替代诊断。</li><li><strong>用实验改进饮食。</strong> 每次只改变一个因素(例如先吃蔬菜和蛋白质、再吃主食,或餐后步行),在相同时间点测量,比较结果。因为个体差异很大,你自己的数据比通用的食物排行榜更有参考价值。</li></ul>
+<p><strong>小结。</strong> 餐后血糖升高是正常的生理过程;需要警惕的是持续偏高、迟迟不回落。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

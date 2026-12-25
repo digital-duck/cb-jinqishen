@@ -1,0 +1,251 @@
+domain: jinqishen_qi_breath_form_ch06
+primitives:
+  alchemical_distillation_metaphor:
+    defines: >-
+      From grain to spirit: this book's metaphor of slow refinement by gentle, steady heat (from
+      Chapter 1).
+    labels:
+      en: From Grain to Spirit (Alchemy Metaphor)
+      zh: 从五谷到“神”：炼丹与酿酒的比喻
+    notes:
+      zh: >-
+        简要回顾第一章即可：重点取“火候”二字，为本章“用力适度”铺垫。
+    tier: 0
+  daily_qi_check:
+    defines: >-
+      A daily qi check: one minute noticing breath, warmth, energy, mood and stuck places (from
+      Chapter 1).
+    labels:
+      en: A Daily Qi Check
+      zh: 每日察气
+    tier: 0
+  unforced_breath_practice:
+    defines: >-
+      Unforced breath practice: a few minutes of easy breathing with a slightly longer exhalation
+      (from Chapter 2).
+    labels:
+      en: Unforced Breath Practice
+      zh: 自然调息练习
+    tier: 0
+  bohr_co2_buffering:
+    defines: >-
+      The Bohr effect and CO2 buffering: the reason to avoid overbreathing; calm breathing does not
+      add oxygen (from Chapter 2).
+    labels:
+      en: The Bohr Effect and CO2
+      zh: 波尔效应与二氧化碳缓冲
+    tier: 0
+  joint_and_fascia_warm_up:
+    defines: >-
+      A five-minute opening warm-up: joints, chest, gentle turns and easy half-squats (from Chapter
+      3).
+    labels:
+      en: A Five-Minute Opening Warm-Up
+      zh: 五分钟舒筋热身
+    tier: 0
+  baduanjin_full_set:
+    defines: >-
+      The full Baduanjin set: the eight forms linked, with a quiet start and a proper close (from
+      Chapter 4).
+    labels:
+      en: The Full Baduanjin Set
+      zh: 全套八段锦
+    tier: 0
+  baduanjin_breath_pairing:
+    defines: >-
+      Pairing breath with movement: inhale on gathering and exhale on stretching, or another
+      consistent pairing, never holding the breath (from Chapter 4).
+    labels:
+      en: Pull-Inhale / Stretch-Exhale Pairing
+      zh: 收吸放呼：动功调息
+    tier: 0
+  three_regulations:
+    defines: >-
+      The three regulations (三调): posture, breath and mind attended to together (from Chapter 4).
+    labels:
+      en: The Three Regulations (三调)
+      zh: 三调：调身、调息、调心
+    notes:
+      zh: >-
+        简要回顾第四章即可：先调身，再调息，后调心。
+    tier: 0
+  movement_safety:
+    defines: >-
+      Safe movement: pain-free range, free breathing, support nearby, and knowing when to stop or
+      ask a doctor (from Chapter 4).
+    labels:
+      en: Safe Movement
+      zh: 安全练习
+    tier: 0
+  peripheral_thermal_balance:
+    defines: >-
+      Cool head, warm feet (头凉足暖): a comfort sign of relaxed, open circulation after practice (from
+      Chapter 5).
+    labels:
+      en: Cool Head, Warm Feet (头凉足暖)
+      zh: 头凉足暖
+    tier: 0
+  evidence_quality:
+    defines: >-
+      Judging evidence: small trials, trials without blinding and trials that compare practice with
+      doing nothing tend to overstate benefit; reviews that pool many trials are only as good as the
+      trials in them.
+    labels:
+      en: Judging Evidence
+      zh: 证据质量的判断
+    tier: 0
+  baduanjin_exercises_five_organs:
+    defines: >-
+      Eight forms, five organs (八段锦练五脏): Baduanjin exercises the organs from the outside through
+      movement and breath, as eating exercises them from the inside; the form-to-organ matching is
+      TCM teaching (from Chapter 4).
+    labels:
+      en: "Eight Forms, Five Organs (八段锦练五脏)"
+      zh: 八段锦练五脏
+    notes:
+      zh: >-
+        简要回顾第四章即可：八式练五脏，与饮食一外一内。
+    tier: 0
+concepts:
+  baduanjin_evidence_base:
+    defines: >-
+      What research says about Baduanjin: pooled trials report better balance, sleep quality and
+      quality of life and lower blood pressure, mostly in middle-aged and older adults. Many trials
+      are small or at risk of bias, and a 2020 review rated the blood pressure evidence as low
+      certainty. It is a sound form of gentle exercise; effects on named organs are not established,
+      and medicines should not be stopped because of it.
+    labels:
+      en: What Research Says About Baduanjin
+      zh: 八段锦的研究证据
+    notes:
+      zh: >-
+        如实分三层写：较有把握（平衡、体能等温和运动的共同益处）；有迹象但证据质量偏低（睡眠、血压）；尚属传统说法（某式专治某脏）。提醒降压药不可自行停用。
+    composed_of:
+    - evidence_quality
+    - baduanjin_full_set
+    tier: 1
+  practice_dose_and_progression:
+    defines: >-
+      How much, how often: ten to fifteen minutes on most days beats an hour once a week. Begin with
+      a few forms and add slowly; a light warmth is enough. This is light to moderate activity, so
+      brisk walking and some strength work still have their place.
+    labels:
+      en: How Much, How Often
+      zh: 练多少，练多久
+    notes:
+      zh: >-
+        以“微微出汗、神清气爽”为度，孙思邈《千金要方》一类养生书也主张常小劳而不过度；引用时只作转述，不加引号。说明八段锦强度偏低，仍需配合快走与力量练习。
+    composed_of:
+    - baduanjin_full_set
+    - movement_safety
+    tier: 1
+  effortless_effort:
+    defines: >-
+      Effortless effort (松静自然): enough attention to stay present and little enough force to stay
+      loose — the 'gentle heat' of the grain-to-spirit image. Chasing sensations of qi, or pushing
+      harder to feel more, spoils it.
+    labels:
+      en: Effortless Effort (松静自然)
+      zh: 松静自然与火候
+    notes:
+      zh: >-
+        “火候”过则焦，不及则生。讲三种常见偏差：用力过猛、追求气感、心不在焉。有无气感因人而异，不是功夫高低的标志。
+    composed_of:
+    - three_regulations
+    - alchemical_distillation_metaphor
+    tier: 1
+  adapting_the_practice:
+    defines: >-
+      Adapting the practice: seated, smaller or shorter versions for older or unwell readers, more
+      repetitions or lower stances for fit ones. In TCM terms, those who are weak do less and rest
+      more, and those who feel stuck move more.
+    labels:
+      en: Adapting the Practice
+      zh: 因人调整
+    notes:
+      zh: >-
+        给出三个版本：标准、椅上、忙日两分钟。与第一章“气滞宜动、气虚宜养”呼应。
+    composed_of:
+    - movement_safety
+    - joint_and_fascia_warm_up
+    tier: 1
+  practice_log:
+    defines: >-
+      A simple practice log: a line a day on minutes practised, warmth of hands and feet, sleep and
+      mood, read over once a month. It shows slow change and flags trouble early; it is not a score.
+    labels:
+      en: A Simple Practice Log
+      zh: 练功小记
+    composed_of:
+    - daily_qi_check
+    - peripheral_thermal_balance
+    tier: 1
+  from_movement_to_stillness:
+    defines: >-
+      From movement to stillness (由动入静): after moving, body and breath are readier to be quiet, so a
+      minute or two of standing or sitting still follows naturally. It is the doorway to this
+      series' Mind book.
+    labels:
+      en: From Movement to Stillness (由动入静)
+      zh: 由动入静
+    notes:
+      zh: >-
+        说明传统练法多先动后静。这里只留一两分钟静立，更深的静坐放在《心神》一书。
+    composed_of:
+    - three_regulations
+    - unforced_breath_practice
+    tier: 1
+  time_of_day_and_season:
+    defines: >-
+      Time of day and season: mornings suit livelier forms and evenings slower ones; TCM adds more
+      movement in spring and summer and more storing in winter. The best time is the one that can be
+      kept. Avoid practice right after a full meal, in severe weather or in polluted air.
+    labels:
+      en: Time of Day and Season
+      zh: 四时与早晚
+    notes:
+      zh: >-
+        《素问·四气调神大论》“春夏养阳，秋冬养阴”可作背景。冬季不必摸黑早起，待日出后再练；雾霾、严寒时改在室内。
+    composed_of:
+    - daily_qi_check
+    - practice_dose_and_progression
+    tier: 2
+  habit_anchoring:
+    defines: >-
+      Making it a habit: tie the practice to something already done daily, keep a two-minute version
+      for bad days, and start again without guilt after a gap.
+    labels:
+      en: Making It a Habit
+      zh: 养成习惯
+    composed_of:
+    - practice_dose_and_progression
+    tier: 2
+applications:
+  daily_baduanjin_and_breath_practice:
+    defines: >-
+      The daily Baduanjin and breath routine: ten to fifteen minutes that can be repeated every day
+      — a one-minute check, a short warm-up, the eight forms with breath and movement joined, two
+      minutes of unforced breathing, and a quiet close with cool head and warm feet. It includes a
+      seated version, a two-minute version and a four-week start. See a doctor before starting with
+      heart or lung disease, uncontrolled blood pressure or recent surgery, and stop for chest pain,
+      faintness or unusual breathlessness.
+    labels:
+      en: Daily Baduanjin and Breath Routine
+      zh: 每日八段锦与调息方案
+    notes:
+      zh: >-
+        给出可照做的时间表：察气1分钟、热身2分钟、八段锦8–10分钟、调息2分钟、收功1分钟。附椅上版与两分钟版。末尾用一段话把“精、气、神”连起来：饮食供其料，动息行其气，静坐养其神。
+    needs:
+    - alchemical_distillation_metaphor
+    - baduanjin_exercises_five_organs
+    - baduanjin_breath_pairing
+    - bohr_co2_buffering
+    - peripheral_thermal_balance
+    - baduanjin_evidence_base
+    - effortless_effort
+    - time_of_day_and_season
+    - habit_anchoring
+    - adapting_the_practice
+    - practice_log
+    - from_movement_to_stillness
+    tier: 3

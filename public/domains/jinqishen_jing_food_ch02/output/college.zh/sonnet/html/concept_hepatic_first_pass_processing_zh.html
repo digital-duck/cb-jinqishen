@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>肝脏首过代谢 | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="肝脏首过代谢">肝脏首过代谢</h2>
+<p><strong>定义。</strong> 肠道吸收的大多数水溶性营养物质不会直接进入体循环,而是先经肠系膜静脉汇入门静脉,进入肝脏,之后才由肝静脉进入全身血液。这一"先过肝脏"的过程称为肝脏首过代谢(又称首过效应)。肝脏在此处理葡萄糖、氨基酸等营养物质,同时也处理随食物吸收的药物和毒素。大部分膳食脂肪走另一条路:脂肪在小肠上皮细胞内被包装成乳糜微粒,进入淋巴管,经胸导管汇入锁骨下静脉,绕过门静脉,较晚才到达肝脏。</p>
+<p><strong>肝脏做什么。</strong></p>
+<table class="cb-table"><thead><tr><th>营养物质</th><th>吸收后的路径</th><th>肝脏首过时的处理</th></tr></thead><tbody><tr><td>葡萄糖</td><td>门静脉</td><td>部分合成糖原储存,其余进入血液</td></tr><tr><td>氨基酸</td><td>门静脉</td><td>合成血浆蛋白,部分分解并生成尿素,其余释放入血</td></tr><tr><td>长链脂肪</td><td>淋巴(乳糜微粒)</td><td>绕过首过,先进入体循环</td></tr></tbody></table>
+<p><strong>例题。</strong> 一位成年人进食后,门静脉每分钟约有 1.0 L 血液流入肝脏。假设某餐后门静脉血糖为 9 mmol/L,肝静脉血糖降至 7 mmol/L。肝脏每分钟从血液中留下多少葡萄糖?</p>
+<p>血糖浓度差为 $9-7=2\ \text{mmol/L}$,所以每分钟留下:</p>
+$$1.0\ \text{L/min}\times 2\ \text{mmol/L}=2\ \text{mmol/min}$$
+<p>葡萄糖的摩尔质量约为 180 g/mol,因此约为 $2\times 10^{-3}\times 180=0.36$ g/min,每小时约 21.6 g。这部分主要用于合成糖原。如果肝脏没有这一步,餐后血糖峰值会更高。(实际数值因人、因餐而异,这里仅用于演示计算方法。)</p>
+<p><strong>问题解决:首过效应与药物剂量。</strong> 有些口服药物经肝脏首过代谢后,只有一部分以原形进入体循环。这个比例称为生物利用度 $F$。若口服 $D$ 克药物,实际到达体循环的量为:</p>
+$$\text{到达体循环的量}=F\times D$$
+<p>例如硝酸甘油口服后,大部分在肝脏被代谢,$F$ 很低,因此心绞痛发作时改为舌下含服,药物经口腔黏膜吸收,直接进入体循环,绕过门静脉。又如某药口服 $F=0.2$,若要使进入体循环的量达到 10 mg,需要口服 $D=\dfrac{10}{0.2}=50$ mg。</p>
+<p><strong>要点回顾。</strong></p>
+<ul><li>水溶性营养物质经门静脉先过肝脏;大部分脂肪经淋巴绕过首过。</li><li>肝脏先储存、加工,再把营养物质分配给全身,起到"缓冲站"的作用。</li><li>估算肝脏处理量用"流量×浓度差";估算口服药物剂量用生物利用度。</li></ul>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

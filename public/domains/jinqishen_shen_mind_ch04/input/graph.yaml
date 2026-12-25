@@ -1,0 +1,222 @@
+domain: jinqishen_shen_mind_ch04
+primitives:
+  spirit_shen:
+    defines: >-
+      Spirit (神): awareness and mental vitality (from Chapter 1).
+    labels:
+      en: Spirit (Shen, 神)
+      zh: 神
+    tier: 0
+  paced_cadence_hrv:
+    defines: >-
+      Paced cadence and HRV: easy slow breathing near six breaths a minute (from Chapter 3).
+    labels:
+      en: Paced Cadence and HRV
+      zh: 调息节律与心率变异性
+    tier: 0
+  four_breath_qualities:
+    defines: >-
+      Four qualities of breath: audible, catching, coarse, and soft and continuous (from Chapter 3).
+    labels:
+      en: Four Qualities of Breath (风喘气息)
+      zh: 调息四相：风、喘、气、息
+    notes:
+      zh: >-
+        简要回顾第三章即可：静坐时只需知道自己此刻是哪一相，不必强调成“息相”。
+    tier: 0
+  three_regulations:
+    defines: >-
+      The three regulations (三调): settling posture (调身), breath (调息) and mind (调心), in that order.
+    labels:
+      en: The Three Regulations (三调)
+      zh: 三调：调身、调息、调心
+    notes:
+      zh: >-
+        智顗《童蒙止观》讲调身、调息、调心，入静时由粗至细，出静时由细至粗。
+    tier: 0
+  postural_alignment:
+    defines: >-
+      Balanced posture: head over spine over pelvis, so that bones carry the weight and muscles do
+      little.
+    labels:
+      en: Balanced Posture
+      zh: 身体中正
+    tier: 0
+concepts:
+  still_postures:
+    defines: >-
+      Still postures (打坐, 站桩): sitting and standing quietly in an aligned, comfortable position.
+      With little to do, small tensions and habitual thoughts become easier to notice, and many
+      people find they settle. Stillness does not empty the mind.
+    labels:
+      en: Sitting Meditation and Zhan Zhuang
+      zh: 打坐与站桩
+    notes:
+      zh: >-
+        说明静的好处在于“看得见”：平时忙，念头多而不知；坐下来才发现念头多，这是正常的，不是越坐越乱。
+    composed_of:
+    - paced_cadence_hrv
+    - spirit_shen
+    - postural_alignment
+    tier: 1
+  relaxed_alertness:
+    defines: >-
+      Relaxed and awake (松静): the state between straining and drowsing, with body loose and mind
+      clear. Adjust in small steps: sit taller when dull, soften and breathe out when tense.
+    labels:
+      en: Relaxed and Awake (松静)
+      zh: 松而不懈，静而不昏
+    notes:
+      zh: >-
+        借“弦”的比喻：太紧则断，太松则无声（作一般比喻，不必标出处）。
+    composed_of:
+    - three_regulations
+    - postural_alignment
+    tier: 1
+  stillness_in_the_classics:
+    defines: >-
+      Stillness in the classics (虚静): Laozi speaks of reaching emptiness and keeping still, and
+      Zhuangzi of the 'fasting of the mind' (心斋) and 'sitting and forgetting' (坐忘). They describe
+      letting go of clinging and cleverness. They are philosophy to live with, not technical
+      manuals.
+    labels:
+      en: Stillness in the Classics (虚静)
+      zh: 经典中的“静”
+    notes:
+      zh: >-
+        《老子》第十六章：“致虚极，守静笃。”《庄子·人间世》：“唯道集虚。虚者，心斋也。”《庄子·大宗师》：“堕肢体，黜聪明，离形去知，同于大通，此谓坐忘。”每句用白话讲一遍。“堕肢体”是忘却形体，不是损伤身体。
+    composed_of:
+    - spirit_shen
+    tier: 1
+  sitting_meditation_dazuo:
+    defines: >-
+      How to sit (打坐): hips a little higher than knees, spine upright without strain, hands resting,
+      eyes closed or half open. Crossed legs are optional and a chair is just as good. Change
+      position when a leg goes numb or a knee hurts.
+    labels:
+      en: How to Sit (打坐)
+      zh: 打坐
+    notes:
+      zh: >-
+        依次讲：坐垫、脊柱、双手、下颌、舌抵上腭、眼。双盘、单盘、散盘、坐椅均可，效果不由腿决定。腿麻就慢慢换腿，不必忍痛。
+    composed_of:
+    - still_postures
+    tier: 2
+  standing_zhan_zhuang:
+    defines: >-
+      Standing like a tree (站桩): feet hip-width, knees soft, arms rounded as if holding a ball, for
+      a few minutes. It suits people who grow sleepy or restless sitting. Today's health form was
+      spread in the 20th century from martial arts. Legs may tremble; stop if dizzy, and do not lock
+      the knees.
+    labels:
+      en: Standing Like a Tree (站桩)
+      zh: 站桩
+    notes:
+      zh: >-
+        说明今天流行的养生桩与近代意拳王芗斋的传授关系很大。初学两三分钟即可，逐渐加至十分钟。膝不过脚尖，高架为宜。有直立性低血压、静脉曲张严重者改为坐式。
+    composed_of:
+    - still_postures
+    tier: 2
+  lying_and_chair_options:
+    defines: >-
+      Chair, lying and walking options: stillness of mind does not require a special pose. Lying
+      suits illness and bedtime, slow walking suits the restless, and a chair suits the office.
+    labels:
+      en: Chair, Lying and Walking Options
+      zh: 坐椅、卧式与行走
+    composed_of:
+    - still_postures
+    tier: 2
+  knowing_where_to_stop:
+    defines: >-
+      Knowing where to stop (知止): the Great Learning traces a sequence from knowing where to rest,
+      to steadiness, stillness, ease, reflection and attainment. Confucians too made quiet sitting a
+      preparation for acting well.
+    labels:
+      en: Knowing Where to Stop (知止)
+      zh: 知止而后有定
+    notes:
+      zh: >-
+        《礼记·大学》：“知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。”说明静坐并非佛道专有，宋明儒者也讲静坐；静是为了更好地做事。
+    composed_of:
+    - stillness_in_the_classics
+    tier: 2
+  movement_before_stillness:
+    defines: >-
+      Movement before stillness (先动后静): a few minutes of stretching, walking or Baduanjin make
+      sitting easier, and long sitting should be broken with movement. The two are partners.
+    labels:
+      en: Movement Before Stillness (先动后静)
+      zh: 先动后静
+    composed_of:
+    - three_regulations
+    - still_postures
+    tier: 2
+  dullness_and_scattering:
+    defines: >-
+      Drowsiness and scattering (昏沉, 散乱): the two usual troubles of sitting. For drowsiness, open
+      the eyes, sit up, stand, or go and sleep. For scattering, return to something simple such as
+      the breath. Both are part of the practice and no sign of failure.
+    labels:
+      en: Drowsiness and Scattering (昏沉与散乱)
+      zh: 昏沉与散乱
+    notes:
+      zh: >-
+        对治：昏沉则睁眼、挺身、起立，真困就去睡；散乱则把心放低，数息或觉察脚底。《孟子·告子上》：“学问之道无他，求其放心而已矣。”可借来讲把走失的心找回来（“放心”即走失的心）。
+    composed_of:
+    - relaxed_alertness
+    - sitting_meditation_dazuo
+    tier: 3
+  entering_and_leaving_stillness:
+    defines: >-
+      Entering and leaving stillness: begin with body, then breath, then attention, and end in the
+      reverse order — widen attention, deepen the breath, move fingers and toes, rub hands and face,
+      and rise slowly.
+    labels:
+      en: Entering and Leaving Stillness
+      zh: 入静与出静
+    notes:
+      zh: >-
+        出静五步：放宽心、深一口气、动手指脚趾、搓手浴面、慢慢起身。被惊扰时也不必害怕，“走火入魔”多是小说渲染，缓一缓即可；若持续不适则停练并求助。
+    composed_of:
+    - sitting_meditation_dazuo
+    - four_breath_qualities
+    tier: 3
+  meditation_safety:
+    defines: >-
+      When sitting does not suit: most people find meditation harmless, but some meet anxiety, low
+      mood, troubling memories or a feeling of unreality; one review of studies put such reports at
+      about 8 percent, with wide variation. Shorten, open the eyes, move, or stop. People with
+      psychosis, bipolar disorder, severe depression or recent trauma should practise only with
+      professional guidance.
+    labels:
+      en: When Sitting Does Not Suit
+      zh: 静坐的安全
+    notes:
+      zh: >-
+        写明2020年一项系统综述的合并比例约为8%，各研究差异很大。有精神病性障碍、双相障碍、重度抑郁或近期创伤者，须在专业人员指导下进行。不舒服就停，不是意志薄弱。长时间闭关不适合自学者。
+    composed_of:
+    - sitting_meditation_dazuo
+    tier: 3
+applications:
+  stillness_session:
+    defines: >-
+      Your first quiet session: loosen up for a minute or two, choose sitting, standing or a chair,
+      settle body then breath, stay five minutes doing nothing special, and leave slowly. Add a
+      minute or two each week if it goes well. Whether a session felt calm matters less than having
+      sat.
+    labels:
+      en: Your First Quiet Session
+      zh: 第一次静坐或站桩
+    notes:
+      zh: >-
+        给出五分钟脚本，可直接照读：松、坐、息、住、起。四周进度：5、7、9、10分钟。
+    needs:
+    - standing_zhan_zhuang
+    - lying_and_chair_options
+    - knowing_where_to_stop
+    - dullness_and_scattering
+    - movement_before_stillness
+    - entering_and_leaving_stillness
+    - meditation_safety
+    tier: 4

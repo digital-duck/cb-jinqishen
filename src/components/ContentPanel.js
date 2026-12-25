@@ -21,6 +21,8 @@ const MODELS = [
   { value: 'sonnet', label: 'sonnet (Claude)' },
   { value: 'haiku', label: 'haiku (Claude)' },
   { value: 'opus', label: 'opus (Claude)' },
+  { value: 'sonnet-5-6', label: 'sonnet 5.6 (Claude)' },
+  { value: 'opus-5-6', label: 'opus 5.6 (Claude)' },
 ]
 
 function makeSelect(options, current, cls, titleKey) {

@@ -1,0 +1,329 @@
+domain: jinqishen_qi_breath_form_ch04
+primitives:
+  daoyin_tradition:
+    defines: >-
+      Daoyin (导引): the ancient Chinese tradition of guided stretching, movement and breathing for
+      health, known from the Zhuangzi and from the Mawangdui silk chart of the 2nd century BCE.
+      Baduanjin is one of its descendants.
+    labels:
+      en: The Daoyin Tradition (导引)
+      zh: 导引传统
+    notes:
+      zh: >-
+        《庄子·刻意》以“吹呴呼吸，吐故纳新，熊经鸟申”称“道引之士”；《素问·异法方宜论》：“其治宜导引按跷。”可提长沙马王堆汉墓出土的《导引图》与华佗五禽戏。
+    tier: 0
+  respiration_mechanics:
+    defines: >-
+      Breathing mechanics: how diaphragm and ribs move air (from Chapter 1). Raising and opening the
+      arms tends to lift the ribs, and lowering them lets the ribs settle.
+    labels:
+      en: Breathing Mechanics
+      zh: 呼吸力学
+    tier: 0
+  fascia:
+    defines: >-
+      Fascia: the connective tissue that links and passes tension through the body (from Chapter 3).
+    labels:
+      en: Fascia
+      zh: 筋膜
+    tier: 0
+  stretch_reflex_and_release:
+    defines: >-
+      The stretch reflex and letting go: slow movement and an easy exhalation let a stretched muscle
+      ease (from Chapter 3).
+    labels:
+      en: The Stretch Reflex and Letting Go
+      zh: 牵张反射与放松
+    tier: 0
+  tension_relaxation_cycling:
+    defines: >-
+      Tension and release (松紧): a brief firm moment followed by full softening (from Chapter 3).
+    labels:
+      en: Tension and Release (松紧)
+      zh: 松紧交替
+    tier: 0
+  thoracic_mobility:
+    defines: >-
+      Rib-cage and upper-back mobility: how freely the upper spine and ribs move (from Chapter 3).
+    labels:
+      en: Rib-Cage and Upper-Back Mobility
+      zh: 胸椎与胸廓灵活性
+    tier: 0
+  squat_and_horse_stance:
+    defines: >-
+      Squat and horse stance (马步): sinking with hips, knees and ankles together, as low as is
+      comfortable (from Chapter 3).
+    labels:
+      en: Squat and Horse Stance (马步)
+      zh: 深蹲与马步
+    tier: 0
+  skeletal_muscle_pump:
+    defines: >-
+      The muscle pump: working calves and thighs push venous blood upward (from Chapter 3).
+    labels:
+      en: The Muscle Pump
+      zh: 骨骼肌泵
+    tier: 0
+  meridian_jingluo:
+    defines: >-
+      Meridians (经络): TCM's traditional map of pathways, used here for where each form is said to
+      act (from Chapter 1).
+    labels:
+      en: Meridians (Jingluo, 经络)
+      zh: 经络
+    notes:
+      zh: >-
+        简要回顾第一章即可：本章每一式名称里的脏腑，都是经络脏腑学说中的功能概念。
+    tier: 0
+concepts:
+  baduanjin_overview:
+    defines: >-
+      Baduanjin (八段锦), the 'eight pieces of brocade': eight gentle standing movements, usually done
+      in ten to fifteen minutes. The name is recorded in the Song dynasty, sets under it have
+      varied, and a standard version was issued in China in 2003 as a Health Qigong routine. The
+      organ named in each form's title reflects TCM theory, not proven organ treatment.
+    labels:
+      en: Baduanjin at a Glance (八段锦)
+      zh: 八段锦概览
+    notes:
+      zh: >-
+        南宋洪迈《夷坚志》乙志已有“嘘吸按摩，行所谓八段锦者”的记载。说明历代有坐式、立式多种，今天通行的是国家体育总局2003年编定的健身气功立式八段锦。“锦”喻其精美连贯。
+    composed_of:
+    - daoyin_tradition
+    tier: 1
+  three_regulations:
+    defines: >-
+      The three regulations (三调): posture (调身), breath (调息) and mind (调心) attended to together,
+      which is what sets qigong apart from ordinary stretching. Beginners learn them in that order.
+    labels:
+      en: The Three Regulations (三调)
+      zh: 三调：调身、调息、调心
+    notes:
+      zh: >-
+        强调次序：先把动作做熟，再顾呼吸，最后心静。初学不要三件事同时抓。
+    composed_of:
+    - daoyin_tradition
+    tier: 1
+  baduanjin_breath_pairing:
+    defines: >-
+      Pairing breath with movement: this book's working rule is to inhale on pulling or gathering
+      and exhale on stretching or releasing, so that the body does not brace against the stretch.
+      Schools differ: a common teaching inhales as the arms rise or open, as in form 1 and in
+      drawing the bow, and exhales as they lower or close. Learn the movements with natural
+      breathing first, then choose one pairing and keep it; whichever is used, never hold the breath
+      or strain to match it.
+    labels:
+      en: Pull-Inhale / Stretch-Exhale Pairing
+      zh: 收吸放呼：动功调息
+    notes:
+      zh: >-
+        先讲本书口诀“收则吸，放则呼”的道理：呼气时伸展，身体较易放松。再如实说明各家教法不同，常见教法是“起吸落呼、开吸合呼”，例如第一式上托时吸、下落时呼，第二式开弓时吸、还原时呼。给读者的建议：先自然呼吸，动作熟了再配合；跟哪位老师学就依哪家，不要混用；任何时候都不憋气。
+    composed_of:
+    - daoyin_tradition
+    - respiration_mechanics
+    - fascia
+    - stretch_reflex_and_release
+    tier: 1
+  form1_hold_up_heavens:
+    defines: >-
+      Form 1, Two Hands Hold Up the Heavens (两手托天理三焦): fingers interlaced, palms press upward and
+      the whole body lengthens, then the arms float down. It stretches the sides and shoulders. In
+      TCM it regulates the Triple Burner (三焦), the passage of qi and fluids through the trunk.
+    labels:
+      en: 'Form 1: Hold Up the Heavens (两手托天理三焦)'
+      zh: 第一式：两手托天理三焦
+    notes:
+      zh: >-
+        写明做法、次数（一般六遍）、常见错误（耸肩、仰头过度、塌腰）。说明“三焦”是上中下三部气与水液的通道，不是一个有形的器官。
+    composed_of:
+    - baduanjin_overview
+    - thoracic_mobility
+    tier: 2
+  form2_draw_the_bow:
+    defines: >-
+      Form 2, Draw the Bow to Shoot the Eagle (左右开弓似射雕): from a horse stance, one arm pushes out
+      while the other draws back, opening the chest and working legs and shoulders. In TCM it opens
+      the chest and Lung channel.
+    labels:
+      en: 'Form 2: Draw the Bow (左右开弓似射雕)'
+      zh: 第二式：左右开弓似射雕
+    notes:
+      zh: >-
+        写明做法、左右各三次、眼随手走；常见错误：弓腰、马步过低、膝内扣。
+    composed_of:
+    - baduanjin_overview
+    - thoracic_mobility
+    - squat_and_horse_stance
+    tier: 2
+  form3_single_arm_raise:
+    defines: >-
+      Form 3, Raise One Arm to Regulate Spleen and Stomach (调理脾胃须单举): one palm presses up as the
+      other presses down, stretching one side of the trunk and then the other. In TCM it helps the
+      Spleen's qi rise and the Stomach's descend; an effect on digestion is plausible as light
+      exercise but little studied.
+    labels:
+      en: 'Form 3: Raise One Arm (调理脾胃须单举)'
+      zh: 第三式：调理脾胃须单举
+    notes:
+      zh: >-
+        一升一降，对应“脾主升清、胃主降浊”，可与《饮食》一书的升降内容呼应。注意沉肩、不歪身。
+    composed_of:
+    - baduanjin_overview
+    - tension_relaxation_cycling
+    - meridian_jingluo
+    tier: 2
+  form4_look_back:
+    defines: >-
+      Form 4, Look Back (五劳七伤往后瞧): the arms turn outward as the head turns slowly to look behind,
+      easing neck and upper back. The 'five strains and seven injuries' are an old phrase for
+      overwork and excess. Anyone dizzy on turning the head should keep the range small.
+    labels:
+      en: 'Form 4: Look Back (五劳七伤往后瞧)'
+      zh: 第四式：五劳七伤往后瞧
+    notes:
+      zh: >-
+        解释“五劳”：《素问·宣明五气》有“久视伤血，久卧伤气，久坐伤肉，久立伤骨，久行伤筋”，很适合讲久坐久看屏幕。转头要慢，颈椎病或头晕者幅度减小。
+    composed_of:
+    - baduanjin_overview
+    - thoracic_mobility
+    tier: 2
+  form5_sway_head_and_tail:
+    defines: >-
+      Form 5, Sway Head and Tail (摇头摆尾去心火): in a horse stance the trunk leans and circles while the
+      tailbone answers. It is the most demanding form for legs and balance. In TCM it draws down
+      Heart fire (心火), the restless heat of stress and poor sleep. Keep the head above the heart and
+      the circle small if dizzy, unsteady or with high blood pressure.
+    labels:
+      en: 'Form 5: Sway Head and Tail (摇头摆尾去心火)'
+      zh: 第五式：摇头摆尾去心火
+    notes:
+      zh: >-
+        “心火”指烦躁、口舌生疮、睡不安一类表现，不是心脏发炎。老年人可扶椅、减小幅度或坐着做。
+    composed_of:
+    - baduanjin_overview
+    - squat_and_horse_stance
+    - meridian_jingluo
+    tier: 2
+  form6_touch_toes:
+    defines: >-
+      Form 6, Hands Reach the Feet (两手攀足固肾腰): the hands slide down the back of the legs in a forward
+      fold and lift the trunk again. It stretches the whole back line. In TCM it strengthens the
+      Kidney and waist. Reaching the feet is not required; bend the knees, and fold only slightly
+      with disc disease, osteoporosis or uncontrolled blood pressure.
+    labels:
+      en: 'Form 6: Hands to Feet (两手攀足固肾腰)'
+      zh: 第六式：两手攀足固肾腰
+    notes:
+      zh: >-
+        《素问·脉要精微论》：“腰者，肾之府。”可用来说明肾与腰的关系。强调不必够到脚，膝可微屈，起身要慢，以免头晕。
+    composed_of:
+    - baduanjin_overview
+    - fascia
+    - meridian_jingluo
+    tier: 2
+  form7_clench_fists_glare:
+    defines: >-
+      Form 7, Clench the Fists with Eyes Wide (攒拳怒目增气力): slow punches from a horse stance with a
+      firm gaze, then release. It trains strength and the contrast of tension and ease. In TCM it
+      moves Liver qi, since the Liver is said to open into the eyes.
+    labels:
+      en: 'Form 7: Clench Fists, Eyes Wide (攒拳怒目增气力)'
+      zh: 第七式：攒拳怒目增气力
+    notes:
+      zh: >-
+        “怒目”是瞪眼凝神，不是真动怒。肝开窍于目、主筋，可顺带解释。出拳慢而有内劲，收拳即松。
+    composed_of:
+    - baduanjin_overview
+    - squat_and_horse_stance
+    - tension_relaxation_cycling
+    tier: 2
+  form8_heel_bounce:
+    defines: >-
+      Form 8, Seven Heel Drops (背后七颠百病消): rise onto the toes, then lower and let the heels touch
+      down lightly, seven times. It works the calves and balance. 'Banishes a hundred illnesses' is
+      a flourish of the verse and not a claim to rely on. Land softly, or skip the drop with
+      osteoporosis, recent fracture, joint pain or pregnancy.
+    labels:
+      en: 'Form 8: Heel Drops (背后七颠百病消)'
+      zh: 第八式：背后七颠百病消
+    notes:
+      zh: >-
+        “百病消”是歌诀的夸张说法，要直接讲明。脚跟落地宜轻，骨质疏松、近期骨折、关节痛者只提踵不颠足。
+    composed_of:
+    - baduanjin_overview
+    - skeletal_muscle_pump
+    tier: 2
+  movement_safety:
+    defines: >-
+      Safe movement: stay in a pain-free range, breathe freely, keep a chair or wall nearby and use
+      a seated version when standing is hard. Stop for chest pain, dizziness or unusual
+      breathlessness and get medical help if they do not pass quickly. After surgery or with heart
+      disease, osteoporosis, severe joint disease or pregnancy, ask a doctor or physiotherapist
+      first.
+    labels:
+      en: Safe Movement
+      zh: 安全练习
+    composed_of:
+    - baduanjin_overview
+    - squat_and_horse_stance
+    tier: 2
+  closing_form_shougong:
+    defines: >-
+      Closing the practice (收功): stand still with the hands resting on the lower belly for a few
+      easy breaths, rub the palms together and move off slowly. In TCM this 'stores' the qi that
+      practice has gathered; in plain terms it lets heart rate and attention settle before the day
+      resumes.
+    labels:
+      en: Closing the Practice (收功)
+      zh: 收功
+    notes:
+      zh: >-
+        写明做法：两手叠于小腹，静立三五息，搓手、浴面，再缓步走动。避免一停就看手机。
+    composed_of:
+    - three_regulations
+    tier: 2
+  baduanjin_exercises_five_organs:
+    defines: >-
+      Eight forms, five organs (八段锦练五脏): the main idea of this chapter. Eating exercises the
+      digestive organs directly, from the inside; Baduanjin exercises the organs from the outside,
+      through movement, breath and attention. Heart and lungs work a little harder, and bending,
+      turning and deep breathing press and release the belly. In TCM each organ has its form: Lung
+      in form 2, Spleen and Stomach in form 3, Heart in form 5, Kidney in form 6, Liver in form 7,
+      while forms 1, 4 and 8 serve the whole. The exercise is real; the organ-by-organ matching is
+      TCM teaching about functional systems, not proof that a form treats a disease of that organ.
+    labels:
+      en: "Eight Forms, Five Organs (八段锦练五脏)"
+      zh: 八段锦练五脏
+    notes:
+      zh: >-
+        本章的点睛之处，要讲得鲜明：吃饭是从里面直接锻炼脏腑，八段锦是借动作、呼吸与意念从外面锻炼五脏，一内一外，相辅相成。列表：肺——第二式左右开弓；脾胃——第三式单举；心——第五式摇头摆尾；肾——第六式攀足；肝——第七式攒拳怒目；第一式理三焦、第四式往后瞧、第八式背后七颠则通调全身。每脏写三栏：动作牵动哪里、中医怎么说、练时体会什么。分寸：心肺得到锻炼、腰腹随屈伸与呼吸而一压一放，这是实在的；某式对应某脏是中医功能系统的说法，不可写成能治某脏的病。
+    composed_of:
+    - form1_hold_up_heavens
+    - form2_draw_the_bow
+    - form3_single_arm_raise
+    - form4_look_back
+    - form5_sway_head_and_tail
+    - form6_touch_toes
+    - form7_clench_fists_glare
+    - form8_heel_bounce
+    tier: 3
+applications:
+  baduanjin_full_set:
+    defines: >-
+      The full Baduanjin set: how to learn and link all eight forms — two forms a week with natural
+      breathing, then the whole sequence, then the breath pairing, always with a quiet start and a
+      proper close. For each form it gives a one-line cue, the usual repetitions (six, or three a
+      side; seven heel drops) and a seated or smaller version. A good video or teacher helps with
+      what words cannot show.
+    labels:
+      en: The Full Baduanjin Set
+      zh: 全套八段锦
+    notes:
+      zh: >-
+        给出四周学习表：每周两式，第五周连贯。列八式歌诀全文，每式一句要领。建议对照国家体育总局健身气功的教学视频。
+    needs:
+    - baduanjin_exercises_five_organs
+    - baduanjin_breath_pairing
+    - movement_safety
+    - closing_form_shougong
+    tier: 4

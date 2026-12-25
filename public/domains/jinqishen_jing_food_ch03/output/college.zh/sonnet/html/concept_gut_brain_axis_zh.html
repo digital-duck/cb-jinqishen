@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>肠脑轴 | Jinqishen Jing Food Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="肠脑轴">肠脑轴</h2>
+<p><strong>定义。</strong> 肠脑轴(gut–brain axis)是肠道与大脑之间的双向通信网络。它至少有四条通路:迷走神经(把肠道信号直接传向脑干)、激素(如饥饿素、胰高血糖素样肽-1、皮质醇)、免疫信号(如细胞因子)以及肠道微生物的代谢产物(如短链脂肪酸)。肠道与大脑之间存在相互影响,这一点证据充分;但通过饮食能在多大程度上改变情绪,目前仍在研究之中。</p>
+<p>在 TCM 中,也有"脾胃与情志相关"的说法。这属于传统理论的表述,与现代肠脑轴的机制研究是两套不同的概念体系,不宜直接等同。</p>
+<p><strong>工作示例。</strong> 肠道约含 $10^{8}$ 个神经元,常被称为"第二大脑"。下面用一个常见现象来追踪双向通路:</p>
+<ul><li>考试前紧张(脑→肠):大脑通过自主神经和应激激素改变肠道的蠕动与分泌,于是出现腹泻或胃部不适。</li><li>长期吃高纤维食物(肠→脑):肠道菌把膳食纤维发酵成短链脂肪酸(如丁酸)。丁酸能维持肠黏膜屏障,并可能减弱全身炎症。</li><li>炎症信号减弱后,经免疫和迷走神经传向大脑的"压力信号"也可能随之减少。</li></ul>
+<p>下表把四条通路与例子对应起来:</p>
+<table class="cb-table"><thead><tr><th>通路</th><th>信号载体</th><th>例子</th></tr></thead><tbody><tr><td>神经</td><td>迷走神经</td><td>肠道膨胀感传到脑干</td></tr><tr><td>激素</td><td>胃肠激素、应激激素</td><td>进食后饱腹感信号</td></tr><tr><td>免疫</td><td>细胞因子</td><td>肠道炎症影响情绪</td></tr><tr><td>微生物产物</td><td>短链脂肪酸等</td><td>丁酸调节屏障与炎症</td></tr></tbody></table>
+<pre class="mermaid">flowchart LR
+A[大脑] -->|自主神经与应激激素| B[肠道]
+B -->|迷走神经| A
+B --> C[肠道菌群]
+C -->|短链脂肪酸等产物| B
+B -->|免疫信号与激素| A</pre>
+<p><em>图:肠脑轴的双向通信。大脑可影响肠道功能,肠道及其菌群也通过神经、免疫和激素途径把信息传回大脑。</em></p>
+<p><strong>问题解决应用。</strong> 小林备考期间常胃痛、情绪低落,饮食以精制主食和甜饮料为主,几乎不吃蔬菜。请用肠脑轴的思路设计一个合理的调整方案:</p>
+<ul><li>先找出可能的"脑→肠"因素:考试压力、睡眠不足。可尝试规律作息、运动和放松训练。</li><li>再找出可能的"肠→脑"因素:膳食纤维摄入过少。可逐步增加蔬菜、豆类、全谷物和发酵食品(如酸奶)。</li><li>逐步调整,每次只增加一类食物,并记录两到三周的胃部症状和情绪。这样才能判断哪项改变有帮助。</li><li>若胃痛持续、体重下降或出现便血,应就医,不要只靠饮食自行处理。</li></ul>
+<p>要注意:人群研究中,益生菌和高纤维饮食对抑郁、焦虑的改善效果较小,且结果不一致。因此饮食更适合作为整体生活方式的一部分,不能替代心理治疗或药物治疗。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch3: The Inner Garden and Appetite (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

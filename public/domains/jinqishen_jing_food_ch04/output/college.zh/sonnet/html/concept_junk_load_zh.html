@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>劣质食物的负担 | Jinqishen Jing Food Ch04</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="劣质食物的负担">劣质食物的负担</h2>
+<p><strong>劣质负荷</strong>是本书的比喻:想象训练时背着一个很重却毫无用处的负重包。有些食物同样如此,它们带来大量能量,却几乎不含膳食纤维和微量营养素(维生素、矿物质)。这类食物常被称为"高能量、低营养"食物,例如含糖饮料、油炸点心、精制甜点。需要强调的是,问题在于<strong>长期习惯</strong>,而不是偶尔一次的享用。</p>
+<h3 id="现代营养学的视角">现代营养学的视角</h3>
+<p>衡量食物"营养密度"的直观办法,是比较每千卡所带来的营养。一瓶 500 mL 的含糖饮料约含 200 kcal,几乎全是添加糖,没有纤维和有意义的微量营养素。而约 200 kcal 的食物组合,例如一个中等大小的苹果加一小把原味坚果,则同时提供纤维、钾、维生素 C 和不饱和脂肪。两者能量相当,对身体的"回报"相差很大。</p>
+<p>高能量低营养的饮食还有两个后果:一是纤维少、体积小,饱腹感弱,容易吃得更多;二是能量盈余长期累积,会增加体重上升和血糖波动的风险。</p>
+<h3 id="中医的对应说法">中医的对应说法</h3>
+<p>中医认为"肥甘伤脾,生湿生痰":过多的肥腻、甘甜之物会加重脾(中医所说的运化功能)的负担,使体内产生"湿"与"痰",表现为身体困重、腹胀、舌苔厚腻等。这是传统的解释框架,与现代营养学说的"能量过剩、代谢负担"关注的是同一类饮食习惯,但两套语言并不等同,也不能互相替换。</p>
+<table class="cb-table"><thead><tr><th>角度</th><th>关注的食物</th><th>担忧的后果</th></tr></thead><tbody><tr><td>现代营养学</td><td>高糖、高脂、低纤维的加工食品</td><td>体重增加、血糖和血脂异常</td></tr><tr><td>中医</td><td>肥腻、甘甜、过量之物</td><td>脾运化受阻,生湿生痰</td></tr></tbody></table>
+<h3 id="例题-一周的-负荷-评估">例题:一周的"负荷"评估</h3>
+<p>小林一周 21 餐中,有 7 餐含油炸食品或含糖饮料。</p>
+<ul><li>占比:$\frac{7}{21}=\frac{1}{3}$,约三分之一。</li><li>若每次这类餐食比均衡餐多出约 250 kcal,一周多摄入约 $7\times 250=1750$ kcal。</li><li>按每增加约 7700 kcal 对应约 1 kg 体脂的常用估算,这一周约相当于 $\frac{1750}{7700}\approx 0.23$ kg 的潜在增重(若无额外消耗抵消)。</li></ul>
+<h3 id="问题解决-怎样调整">问题解决:怎样调整</h3>
+<ul><li><strong>看趋势而不是单餐</strong>:偶尔一次聚餐或甜点完全不必自责;值得关注的是连续数周的模式。</li><li><strong>替换而非禁止</strong>:把每天的含糖饮料换成水或无糖茶,把一次油炸小吃换成水果或坚果。</li><li><strong>增加"有用的重量"</strong>:每餐加入蔬菜、全谷物或豆类,提高纤维与饱腹感,自然挤占劣质负荷的位置。</li></ul>
+<p><strong>练习</strong>:记录自己三天的饮食,标出属于"高能量、低营养"的餐次,估算占比。若超过三分之一,选择一项最容易替换的食物,下周先改这一项。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch4: Whole Food and Processed Food (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

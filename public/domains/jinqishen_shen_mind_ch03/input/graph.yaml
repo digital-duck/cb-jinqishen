@@ -1,0 +1,213 @@
+domain: jinqishen_shen_mind_ch03
+primitives:
+  xi_character_lens:
+    defines: >-
+      Xi (息): the Chinese word for breath, and also for rest. It is written with 自 over 心. The
+      oldest dictionary explains it as breath, from heart and from 自, which was first a picture of a
+      nose. Reading it as 'self resting with the heart' is a later, contemplative reading that this
+      book enjoys but does not present as the origin of the word.
+    labels:
+      en: 'Xi: Reading the Character 息'
+      zh: 息：从字形读起
+    notes:
+      zh: >-
+        《说文解字》：“息，喘也。从心，从自，自亦声。”又：“自，鼻也。象鼻形。”先讲本义：气息由鼻出入，与心相连。再讲本书的读法：“自心为息”，自己与心同在；须注明这是引申的体会，不是字源。顺带讲“休息”“消息”“生生不息”。
+    tier: 0
+  respiration_mechanics:
+    defines: >-
+      Breathing mechanics: the diaphragm and rib muscles change the volume of the chest and move air
+      in and out.
+    labels:
+      en: Breathing Mechanics
+      zh: 呼吸力学
+    tier: 0
+  autonomic_nervous_system:
+    defines: >-
+      The autonomic nervous system: the activating and calming branches that steer heart, vessels
+      and digestion (from Chapter 2).
+    labels:
+      en: The Autonomic Nervous System
+      zh: 自主神经系统
+    tier: 0
+  heart_rate_and_rhythm:
+    defines: >-
+      Heart rate and rhythm: the heart's own pacemaker sets the beat, and nerves speed or slow it. A
+      healthy resting heart is not perfectly regular; the time between beats varies slightly.
+    labels:
+      en: Heart Rate and Rhythm
+      zh: 心率与心律
+    tier: 0
+  heart_governs_spirit:
+    defines: >-
+      The Heart governs the spirit (心主神明): in TCM, awareness belongs to the Heart system (from
+      Chapter 1).
+    labels:
+      en: The Heart Governs the Spirit (心主神明)
+      zh: 心主神明
+    tier: 0
+  body_to_mind_pathways:
+    defines: >-
+      From body to mind: signals from breath, posture and heartbeat colour how we feel (from Chapter
+      2).
+    labels:
+      en: From Body to Mind
+      zh: 由身及心的通路
+    tier: 0
+concepts:
+  breath_as_bridge:
+    defines: >-
+      Breath as the bridge: breathing goes on by itself and can also be guided, so it is the easiest
+      door from what we choose to what the body does on its own.
+    labels:
+      en: Breath as the Bridge
+      zh: 呼吸是桥梁
+    notes:
+      zh: >-
+        以“息”字承接：一头连着身（鼻与肺），一头连着心。
+    composed_of:
+    - respiration_mechanics
+    - autonomic_nervous_system
+    - body_to_mind_pathways
+    tier: 1
+  respiratory_sinus_arrhythmia:
+    defines: >-
+      The heart follows the breath (respiratory sinus arrhythmia): the pulse quickens a little on
+      the in-breath and slows on the out-breath. This is normal, stronger in the young, and can
+      often be felt at the wrist.
+    labels:
+      en: The Heart Follows the Breath
+      zh: 呼吸性窦性心律不齐
+    notes:
+      zh: >-
+        让读者摸脉体会：吸气时稍快，呼气时稍慢。名称里虽有“不齐”，却是正常现象，不是病；其他明显的心跳不齐应就医。
+    composed_of:
+    - heart_rate_and_rhythm
+    - respiration_mechanics
+    - autonomic_nervous_system
+    tier: 1
+  baroreflex:
+    defines: >-
+      The blood-pressure reflex (baroreflex): sensors in the large arteries adjust heart rate to
+      keep pressure steady, with a delay of several seconds. Breathing at about six breaths a minute
+      falls in step with this rhythm and enlarges the swings of heart rate.
+    labels:
+      en: The Blood-Pressure Reflex
+      zh: 压力感受性反射
+    composed_of:
+    - heart_rate_and_rhythm
+    - autonomic_nervous_system
+    tier: 1
+  four_breath_qualities:
+    defines: >-
+      Four qualities of breath: the Tiantai teacher Zhiyi (6th century) named wind (audible),
+      gasping (silent but catching), air (smooth but coarse) and xi (soft, continuous, barely
+      there). Only the last is 'regulated'. It is a description to listen for, and it comes by
+      relaxing and not by trying to make the breath fine.
+    labels:
+      en: Four Qualities of Breath (风喘气息)
+      zh: 调息四相：风、喘、气、息
+    notes:
+      zh: >-
+        智顗《修习止观坐禅法要》（《童蒙止观》）：“息有四种相：一风、二喘、三气、四息。前三为不调相，后一为调相。”逐一解释：有声为风，结滞不通为喘，不细为气，绵绵若存为息。又云“不涩不滑，是调息相也”。
+    composed_of:
+    - xi_character_lens
+    - respiration_mechanics
+    tier: 1
+  vagal_tone_and_hrv:
+    defines: >-
+      Heart-rate variability (HRV): the natural variation between heartbeats, partly a sign of
+      calming (vagal) nerve activity. It changes with age, sleep, illness, alcohol and the breath
+      itself, so a higher number during slow breathing does not by itself mean better health.
+    labels:
+      en: Heart-Rate Variability
+      zh: 心率变异性
+    composed_of:
+    - respiratory_sinus_arrhythmia
+    tier: 2
+  paced_cadence_hrv:
+    defines: >-
+      Paced cadence and HRV: slow, even breathing near six breaths a minute — studies use about 4.5
+      to 6.5 — makes heart rate rise and fall in large smooth waves and calms many people. Six
+      seconds in and six out gives five breaths a minute, at the slow end of that range, so
+      beginners do better with about four in and six out, or simply slower than usual. A pause after
+      the exhalation is optional and should come by itself, because long added pauses slow the
+      breath below what has been studied.
+    labels:
+      en: Paced Cadence and HRV
+      zh: 调息节律与心率变异性
+    notes:
+      zh: >-
+        先算一笔账：6秒吸＋6秒呼，每分钟5次；若再停2–8秒，只剩3–4次多，已慢于多数研究所用的节律，初学者容易憋闷。建议由4秒吸、6秒呼（每分钟6次）或更自然的节律入手，呼气后的停顿顺其自然，不计秒、不强求。
+    composed_of:
+    - xi_character_lens
+    - autonomic_nervous_system
+    - respiratory_sinus_arrhythmia
+    - baroreflex
+    tier: 2
+  heart_and_breath_together:
+    defines: >-
+      Heart and breath resting together (心息相依): attention lies lightly on the breath and the breath
+      steadies attention. This is the practical meaning this book takes from the character 息.
+    labels:
+      en: Heart and Breath Resting Together (心息相依)
+      zh: 心息相依
+    notes:
+      zh: >-
+        说明“相依”如两人并肩而行，不是盯住、控制。走神了，知道，回来，就是练习。
+    composed_of:
+    - xi_character_lens
+    - heart_governs_spirit
+    - breath_as_bridge
+    tier: 2
+  finding_your_pace:
+    defines: >-
+      Finding your own pace: the best rate differs from person to person. Count a few natural
+      breaths, lengthen the exhalation by a second, stay there for some days, and slow further only
+      while it stays easy.
+    labels:
+      en: Finding Your Own Pace
+      zh: 找到自己的节律
+    composed_of:
+    - paced_cadence_hrv
+    - four_breath_qualities
+    tier: 3
+  hrv_self_monitoring:
+    defines: >-
+      Using a wearable wisely: compare HRV and resting pulse only with your own trend over weeks,
+      measured at the same time of day. Do not chase the number while sitting. Devices do not
+      diagnose, and palpitations or fainting need a doctor.
+    labels:
+      en: Using a Wearable Wisely
+      zh: 善用穿戴设备
+    composed_of:
+    - vagal_tone_and_hrv
+    tier: 3
+  breath_pause_safety:
+    defines: >-
+      Pauses, holds and safety: a natural rest after breathing out is fine and a forced hold is not.
+      Stop if dizzy, breathless or anxious. With heart or lung disease, pregnancy, epilepsy or panic
+      attacks, keep to natural breathing and ask a doctor. Never practise in water or while driving.
+    labels:
+      en: Pauses, Holds and Safety
+      zh: 停顿、憋气与安全
+    composed_of:
+    - paced_cadence_hrv
+    tier: 3
+applications:
+  paced_breath_sitting:
+    defines: >-
+      Ten minutes of paced breathing: sit comfortably, spend two minutes with the breath as it is,
+      six at an easy slow pace with the out-breath a little longer, and two without counting. If
+      pacing feels like work, drop it and only watch the breath.
+    labels:
+      en: Ten Minutes of Paced Breathing
+      zh: 十分钟调息静坐
+    notes:
+      zh: >-
+        写成“二、六、二”三段：先观、再调、后放。给出三档节律：3吸4呼、4吸6呼、5吸5呼，任选舒服的一档。
+    needs:
+    - heart_and_breath_together
+    - finding_your_pace
+    - hrv_self_monitoring
+    - breath_pause_safety
+    tier: 4

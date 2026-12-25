@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>饱腹信号 | Jinqishen Jing Food Ch04</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="饱腹信号">饱腹信号</h2>
+<p><strong>饱腹信号</strong>是进食期间和进食之后逐渐积累的"已经吃饱"的身体信号。胃壁受到牵拉后，神经会把信息传给大脑。食物进入小肠后，肠道会分泌胆囊收缩素（CCK）、胰高血糖素样肽-1（GLP-1）等激素。血糖和胰岛素的变化，也会参与向大脑报告"能量已经够了"。</p>
+<p>关键在于<strong>滞后</strong>。这些信号通常要在开始进食约 15～20 分钟后才明显增强。吃得越快，大脑收到"够了"之前，摄入的食物就越多。</p>
+<h3 id="例题">例题</h3>
+<p>小李和小王各吃一份 800 kcal 的午餐。设信号大约在开始进食 20 分钟后才充分起效。</p>
+<ul><li>小李用 10 分钟吃完。信号还没充分起效，他已经吃完了全部 800 kcal，所以很可能觉得"还能再吃点"。</li><li>小王用 30 分钟吃完。他吃到约 20 分钟时，已经吃下约 530 kcal，此时饱腹信号开始明显增强，他对剩下的 270 kcal 就没那么有食欲了。</li></ul>
+<p>两人的摄入速度分别是：</p>
+$$\frac{800\ \text{kcal}}{10\ \text{min}} = 80\ \text{kcal/min}, \qquad \frac{800\ \text{kcal}}{30\ \text{min}} \approx 26.7\ \text{kcal/min}$$
+<p>小李的速度约是小王的 3 倍。信号到达时，他已经多吃了很多。</p>
+<h3 id="问题求解应用">问题求解应用</h3>
+<p><strong>问题：</strong> 你想在饱腹信号充分起效前，把摄入量控制在约 500 kcal。假设信号 20 分钟后起效，你应该把进食速度控制在多少以内？</p>
+<p><strong>解：</strong> 控制摄入量，就是让 20 分钟内吃下的热量不超过 500 kcal：</p>
+$$\frac{500\ \text{kcal}}{20\ \text{min}} = 25\ \text{kcal/min}$$
+<p>也就是说，速度要控制在约 25 kcal/min 以内。一口约 50 kcal 的食物，大约每 2 分钟吃一口。</p>
+<p><strong>实用策略：</strong></p>
+<ul><li><strong>放慢速度：</strong> 每口多咀嚼几下，吃一口放一次餐具。</li><li><strong>先吃体积大、热量低的食物：</strong> 汤和蔬菜能牵拉胃壁，更早触发胃部信号。</li><li><strong>中途暂停：</strong> 吃到七八成时停 5～10 分钟，再判断是否还饿。</li><li><strong>避免边吃边看屏幕：</strong> 分心会让人忽略已经出现的信号。</li></ul>
+<p><strong>注意：</strong> 20 分钟只是常用的估计值，实际延迟因人和餐食而异。蛋白质和膳食纤维含量高的餐食，通常饱腹感更强、持续时间更长。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch4: Whole Food and Processed Food (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

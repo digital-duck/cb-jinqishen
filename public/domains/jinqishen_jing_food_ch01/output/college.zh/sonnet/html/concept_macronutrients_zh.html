@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>宏量营养素 | Jinqishen Jing Food Ch01</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="宏量营养素">宏量营养素</h2>
+<p><strong>定义。</strong> 宏量营养素是人体每天需要大量摄入的三类营养物质:蛋白质、碳水化合物和脂肪。它们有两项共同作用:一是提供能量,二是提供构建和修复身体的原料。每克所含能量大致为:</p>
+<table class="cb-table"><thead><tr><th>营养素</th><th>能量(kcal/g)</th><th>主要的结构与功能作用</th></tr></thead><tbody><tr><td>蛋白质</td><td>4</td><td>肌肉、酶、抗体、激素的原料</td></tr><tr><td>碳水化合物</td><td>4</td><td>大脑和红细胞偏好的燃料;糖原储备</td></tr><tr><td>脂肪</td><td>9</td><td>细胞膜、脂溶性维生素的吸收、能量储存</td></tr></tbody></table>
+<p>酒精约为 7 kcal/g,但它不属于营养素。维生素和矿物质属于微量营养素,需要量小,不提供能量。</p>
+<p><strong>例题。</strong> 某食品标签标明每份含蛋白质 20 g、碳水化合物 30 g、脂肪 10 g。求每份的总能量,以及脂肪供能占总能量的百分比。</p>
+<p>蛋白质:$20 \times 4 = 80$ kcal 碳水化合物:$30 \times 4 = 120$ kcal 脂肪:$10 \times 9 = 90$ kcal</p>
+$$
+\text{总能量} = 80 + 120 + 90 = 290\ \text{kcal}
+$$
+$$
+\text{脂肪供能比} = \frac{90}{290} \times 100\% \approx 31\%
+$$
+<p>注意:脂肪只占食物总质量约 $\frac{10}{60} \approx 17\%$,供能却占 31%。这是因为脂肪的能量密度是另外两类的 2 倍多。</p>
+<p><strong>问题应用。</strong> 一位体重 70 kg 的学生每天需要约 2400 kcal,计划让蛋白质占 15%,脂肪占 30%,其余由碳水化合物提供。请求出各类每天的克数。</p>
+<ul><li>碳水化合物占比:$100\% - 15\% - 30\% = 55\%$。</li><li>蛋白质:$2400 \times 0.15 = 360$ kcal,折合 $360 \div 4 = 90$ g。</li><li>脂肪:$2400 \times 0.30 = 720$ kcal,折合 $720 \div 9 = 80$ g。</li><li>碳水化合物:$2400 \times 0.55 = 1320$ kcal,折合 $1320 \div 4 = 330$ g。</li></ul>
+<p>检验:$360 + 720 + 1320 = 2400$ kcal,与目标一致。</p>
+<p>蛋白质 90 g 约为每千克体重 1.3 g。这高于成年人推荐摄入量的基准值(约 0.8 g/kg),但在运动人群常用的范围之内,说明这个方案是合理的。</p>
+<p><strong>常见误区。</strong> 能量密度不等于营养价值。脂肪的能量最高,但其中的必需脂肪酸是人体无法自行合成的;蛋白质虽然也能供能,身体却优先用它来更新组织。因此,宏量营养素的配比既要满足总能量,也要保证各自的结构性作用。</p>
+<p><strong>小结。</strong> 先用 4、4、9 kcal/g 把克数换算为能量,再用能量占比反推各类食物的克数。这两步换算能解决大多数膳食计算问题。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch1: What Food Becomes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

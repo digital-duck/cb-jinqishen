@@ -1,0 +1,220 @@
+domain: jinqishen_qi_breath_form_ch02
+primitives:
+  respiration_mechanics:
+    defines: >-
+      Breathing mechanics: the diaphragm and the muscles between the ribs change the volume of the
+      chest, and air moves in and out as the pressure changes (from Chapter 1).
+    labels:
+      en: Breathing Mechanics
+      zh: 呼吸力学
+    tier: 0
+  gas_exchange:
+    defines: >-
+      Gas exchange: in the air sacs of the lungs, oxygen passes into the blood and carbon dioxide
+      passes out. In healthy people at rest the blood leaving the lungs is already almost fully
+      loaded with oxygen.
+    labels:
+      en: Gas Exchange
+      zh: 气体交换
+    tier: 0
+  autonomic_nervous_system:
+    defines: >-
+      The autonomic nervous system: the largely involuntary control of heart rate, blood vessels,
+      digestion and sweating, with an activating (sympathetic) and a calming (parasympathetic)
+      branch.
+    labels:
+      en: The Autonomic Nervous System
+      zh: 自主神经系统
+    tier: 0
+  sources_and_kinds_of_qi:
+    defines: >-
+      Sources and kinds of qi: in TCM, breath and food together form the qi of the chest (宗气), so
+      breathing is a daily source of qi (from Chapter 1).
+    labels:
+      en: Sources and Kinds of Qi (元气, 宗气, 营气, 卫气)
+      zh: 气的来源与分类
+    notes:
+      zh: >-
+        简要回顾第一章即可：宗气由水谷之气与吸入之清气相合而成，为“肺主气、肾纳气”铺垫。
+    tier: 0
+concepts:
+  diaphragmatic_breathing:
+    defines: >-
+      Diaphragmatic breathing: breathing led by the diaphragm, so that the belly and lower ribs
+      widen while the shoulders stay quiet. It usually makes breaths slower and larger and is easy
+      to learn lying down. The air goes to the lungs, not the belly; the belly moves because the
+      diaphragm presses down.
+    labels:
+      en: Diaphragmatic Breathing
+      zh: 腹式呼吸
+    notes:
+      zh: >-
+        先讲清“气沉丹田”的体感：气息只到肺，小腹起伏是横膈下降推动脏腑所致。教一个仰卧手放腹部的练法。说明顺腹式适合初学，逆腹式需有人指导，不必急着学。
+    composed_of:
+    - respiration_mechanics
+    tier: 1
+  nasal_breathing:
+    defines: >-
+      Nasal breathing: the nose warms, moistens and filters air and slows its flow, which makes
+      quiet breathing easier. It is the default for this book's practice; breathing out through
+      softly open lips is fine, and anyone with a blocked nose should breathe however is
+      comfortable. Taping the mouth is not advised.
+    labels:
+      en: Breathing Through the Nose
+      zh: 鼻呼吸
+    composed_of:
+    - respiration_mechanics
+    tier: 1
+  breath_depth_and_rate:
+    defines: >-
+      Depth, rate and ventilation: air moved per minute is breath size times breaths per minute.
+      Part of every breath only fills the airways, so fewer, somewhat larger breaths can do the same
+      work as many shallow ones. At rest adults usually take about 12–20 breaths a minute; slowing
+      down should not mean taking huge breaths.
+    labels:
+      en: Depth, Rate and Ventilation
+      zh: 呼吸的深浅与快慢
+    composed_of:
+    - respiration_mechanics
+    - gas_exchange
+    tier: 1
+  co2_and_the_urge_to_breathe:
+    defines: >-
+      Carbon dioxide and the urge to breathe: at rest the drive to breathe follows mainly carbon
+      dioxide and blood acidity, not lack of oxygen. A mild wish for air during slow breathing is
+      this signal at work; a strong one means the pace is too slow, and the right response is to
+      breathe normally.
+    labels:
+      en: Carbon Dioxide and the Urge to Breathe
+      zh: 二氧化碳与呼吸冲动
+    composed_of:
+    - gas_exchange
+    tier: 1
+  lung_governs_kidney_receives:
+    defines: >-
+      The Lung governs qi and the Kidney receives it (肺主气，肾纳气): in TCM, the Lung handles breathing
+      while the Kidney 'grasps' the breath and gives it depth. The idea turns attention to a low,
+      settled inhalation; the organs meant are TCM functional systems, and the kidneys of anatomy do
+      not take in air.
+    labels:
+      en: The Lung Governs, the Kidney Receives (肺主气，肾纳气)
+      zh: 肺主气，肾纳气
+    notes:
+      zh: >-
+        《难经·四难》：“呼出心与肺，吸入肾与肝。”《难经·八难》称肾间动气为“呼吸之门”。《庄子·大宗师》：“真人之息以踵，众人之息以喉。”解释为气息深沉、意念在下，不是脚跟真能呼吸。
+    composed_of:
+    - sources_and_kinds_of_qi
+    - respiration_mechanics
+    tier: 1
+  overbreathing:
+    defines: >-
+      Overbreathing: moving more air than the body needs washes out carbon dioxide, which narrows
+      brain blood vessels and can bring dizziness, tingling fingers and more anxiety. 'Take a deep
+      breath' can therefore backfire; slow and small works better than deep and fast.
+    labels:
+      en: Overbreathing
+      zh: 过度换气
+    notes:
+      zh: >-
+        从“深呼吸反而头晕、手麻”讲起，说明练息要“匀、细、慢”，不是大口吸气。
+    composed_of:
+    - breath_depth_and_rate
+    - co2_and_the_urge_to_breathe
+    tier: 2
+  respiratory_pump:
+    defines: >-
+      The respiratory pump: as the diaphragm descends, pressure falls in the chest and rises in the
+      abdomen, which helps draw venous blood and lymph back toward the heart.
+    labels:
+      en: The Respiratory Pump
+      zh: 呼吸泵
+    composed_of:
+    - diaphragmatic_breathing
+    tier: 2
+  breath_as_bridge:
+    defines: >-
+      Breath as the bridge: breathing runs by itself but can also be steered at will, which makes it
+      a practical way to influence the autonomic nervous system. Slow breathing raises heart-rate
+      variability while it is being done and modestly lowers stress and blood pressure in trials; it
+      supports treatment and does not replace it.
+    labels:
+      en: Breath as the Bridge
+      zh: 呼吸是桥梁
+    notes:
+      zh: >-
+        呼吸既自动又可自主，这正是“调息”能成为身心之间桥梁的缘由。措辞宜平实：研究显示有一定的减压与降压作用，幅度不大，不能替代药物。
+    composed_of:
+    - autonomic_nervous_system
+    - diaphragmatic_breathing
+    - breath_depth_and_rate
+    tier: 2
+  tuna_breathing_tradition:
+    defines: >-
+      Exhaling the old and taking in the new (吐故纳新): China's old breathing arts, named in the
+      Zhuangzi. One later branch, the six healing sounds (六字诀), breathes out on six soft syllables.
+      As practice, sounding lengthens the exhalation; the pairing of each sound with an organ is
+      traditional and has not been shown to treat organ disease.
+    labels:
+      en: Exhaling the Old, Taking In the New (吐故纳新)
+      zh: 吐故纳新与六字诀
+    notes:
+      zh: >-
+        《庄子·刻意》：“吹呴呼吸，吐故纳新，熊经鸟申，为寿而已矣。”《养性延命录》：“内气有一，吐气有六。内气一者，谓吸也；吐气六者，谓吹、呼、唏、呵、嘘、呬。”说明后世六字作嘘、呵、呼、呬、吹、嘻，次序与配脏各家不同。教一个最简单的：轻声“嘘”，慢慢呼尽，自然吸入。
+    composed_of:
+    - lung_governs_kidney_receives
+    tier: 2
+  bohr_co2_buffering:
+    defines: >-
+      The Bohr effect and CO2 buffering: haemoglobin releases oxygen more readily where carbon
+      dioxide and acidity are higher, as in working muscle, and bicarbonate keeps blood acidity
+      steady. Overbreathing pushes the wrong way; calm, unforced breathing simply avoids that. In
+      healthy people gentle slow breathing changes blood gases little and has not been shown to
+      deliver extra oxygen to tissues, so the calm it brings is better explained by nerves and
+      attention.
+    labels:
+      en: The Bohr Effect and CO2
+      zh: 波尔效应与二氧化碳缓冲
+    notes:
+      zh: >-
+        这是最容易被夸大的一节。先讲原理，再澄清：平和的慢呼吸并不会“给组织多送氧”，好处在于不过度换气，以及神经与注意力的安定。憋气练“耐二氧化碳”不在本书范围内。
+    composed_of:
+    - co2_and_the_urge_to_breathe
+    - overbreathing
+    tier: 3
+  never_force_the_breath:
+    defines: >-
+      Never force the breath: no straining, no contests of slowness, no long holds. Stop and breathe
+      normally if dizzy, tingling, breathless or anxious. People with lung or heart disease, high
+      blood pressure, pregnancy or a history of panic should keep to comfortable breathing and ask
+      their doctor about breathing exercises. Never practise in water or while driving.
+    labels:
+      en: Never Force the Breath
+      zh: 调息勿强
+    notes:
+      zh: >-
+        用“勿强、勿憋、勿比”三句概括。提醒慢阻肺、哮喘、心脏病、高血压、孕期及有惊恐发作史者先问医生；水中与驾车时不练。
+    composed_of:
+    - overbreathing
+    - autonomic_nervous_system
+    tier: 3
+applications:
+  unforced_breath_practice:
+    defines: >-
+      Unforced breath practice: five minutes, lying or sitting. Notice the breath as it is; let the
+      belly and lower ribs move; then let each exhalation grow a little longer than the inhalation —
+      about 3–4 seconds in and 4–6 out — with any pause arriving by itself. End with a minute of
+      doing nothing. Comfort sets the pace, not the clock.
+    labels:
+      en: Unforced Breath Practice
+      zh: 自然调息练习
+    notes:
+      zh: >-
+        分三步写：一看（只看不改）、二松（松肩松腹）、三长（呼气略长）。口诀可用“吸不求满，呼不求尽”，并注明是本书的提示语，不是古训。
+    needs:
+    - nasal_breathing
+    - bohr_co2_buffering
+    - respiratory_pump
+    - breath_as_bridge
+    - tuna_breathing_tradition
+    - never_force_the_breath
+    tier: 4

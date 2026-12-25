@@ -51,6 +51,8 @@ _MODEL_TO_LLM: dict[str, str] = {
     "sonnet":  "claude_cli:claude-sonnet-5",
     "haiku":   "claude_cli:claude-haiku-4-5-20251001",
     "opus":    "claude_cli:claude-opus-4-8",
+    "sonnet-5-6": "claude_cli:claude-sonnet-5-6",
+    "opus-5-6":   "claude_cli:claude-opus-5-6",
 }
 
 # SPL.py's own adapters (spl/adapters/{anthropic,openai,google,openrouter}.py)

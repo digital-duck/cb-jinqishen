@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>咀嚼 | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="咀嚼">咀嚼</h2>
+<p>孙思邈《千金要方·养性》录有歌诀:“美食须熟嚼,生食不粗吞。”这句话说的是:再好的食物,也要嚼碎了再咽。从现代生理学看,这个建议有扎实的依据。</p>
+<h3 id="定义">定义</h3>
+<p>咀嚼(mastication)是用牙齿、舌和颌部肌肉把食物切断、磨碎,并与唾液混合的过程。它有三个作用:</p>
+<ul><li><strong>机械破碎</strong>:把大块食物变成小颗粒,增大食物与消化酶接触的表面积。</li><li><strong>与唾液混合</strong>:唾液含唾液淀粉酶,开始分解淀粉;唾液还润滑食物,形成易于吞咽的食团。</li><li><strong>放慢进食</strong>:咀嚼需要时间,给胃肠和大脑留出传递饱足信号的余地。</li></ul>
+<p>咀嚼是消化过程中唯一受意识完全控制的一步。食物一旦咽下,食管、胃和肠的活动就由自主神经和肠神经系统接管,我们无法再直接指挥。</p>
+<h3 id="worked-example-表面积的变化">worked example:表面积的变化</h3>
+<p>设想把一块边长 $2\ \text{cm}$ 的正方体胡萝卜咀嚼成边长 $2\ \text{mm}$ 的小方块。</p>
+<p>原来的表面积为 $6\times 2^2=24\ \text{cm}^2$。体积是 $2^3=8\ \text{cm}^3$,切成边长 $0.2\ \text{cm}$ 的小块后,每块体积为 $0.2^3=0.008\ \text{cm}^3$,共 $\frac{8}{0.008}=1000$ 块。每块表面积为 $6\times 0.2^2=0.24\ \text{cm}^2$,总表面积为 $1000\times 0.24=240\ \text{cm}^2$。</p>
+<p>边长缩小为原来的十分之一,总表面积就增大为原来的 10 倍。消化酶只能作用于食物表面,所以嚼得越细,同样的酶在相同时间内能接触的食物就越多。</p>
+<h3 id="问题求解应用">问题求解应用</h3>
+<p><strong>问题</strong>:小明吃一顿饭用了 8 分钟,小红用了 20 分钟,两人吃的食物相同。从咀嚼的角度看,哪一种吃法更有利?为什么?</p>
+<p><strong>分析</strong>:</p>
+<ul><li>饱足信号(如胃的扩张和肠道激素的释放)需要一段时间才能传到大脑。吃得快的人可能在信号到达前已经多吃了不少。有研究观察到,放慢进食速度与摄入量减少有关,不过各研究的结果并不完全一致。</li><li>慢嚼能让食物更细碎,并与唾液充分混合。对牙齿不好或消化功能较弱的人,这一点尤其有意义。</li><li>食物嚼得不够碎就吞下,大块食物可能更难被消化,还有噎住的风险。</li></ul>
+<p>因此小红的吃法更有利。实用的做法是:每口食物放下餐具再嚼,吃饭时不看屏幕,把一餐的时间控制在约 20 分钟。</p>
+<h3 id="小结">小结</h3>
+<p>“熟嚼”不只是一句养生口诀,背后是表面积、唾液酶作用和饱足信号三条可以讲清楚的生理道理。咀嚼是我们唯一能自主调节的消化环节,也是最容易改进的一环。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

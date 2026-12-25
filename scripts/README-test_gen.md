@@ -9,6 +9,8 @@ Run everything from the repo root, in the `spl123` environment:
 ```bash
 conda activate spl123
 BOOK=jinqishen_jing_food_ch01-jinqishen_jing_food_ch06    # a range of chapters
+BOOK=jinqishen_qi_breath_form_ch01-jinqishen_qi_breath_form_ch06
+BOOK=jinqishen_shen_mind_ch01-jinqishen_shen_mind_ch06    
 ```
 
 ## Steps
@@ -43,8 +45,11 @@ python scripts/batch_generate.py --domain jinqishen_jing_food_ch05 --level colle
 **5. Generate the book**, one run per language
 
 ```bash
-python scripts/batch_generate.py --domain $BOOK --level college --language zh
-python scripts/batch_generate.py --domain $BOOK --level college --language en
+BOOK=jinqishen_qi_breath_form_ch01-jinqishen_qi_breath_form_ch06
+python scripts/batch_generate.py --domain $BOOK --level college --language zh,en
+
+BOOK=jinqishen_shen_mind_ch01-jinqishen_shen_mind_ch06 
+python scripts/batch_generate.py --domain $BOOK --level college --language zh,en
 ```
 
 **6. See what is done, and read it**
@@ -81,10 +86,72 @@ half an hour for the book.
 | `claude_cli:claude-sonnet-5-5` | `sonnet` |
 | `claude_cli:claude-haiku-5-5` | `haiku` |
 | `claude_cli:claude-opus-5-5` | `opus` |
+| `claude_cli:claude-sonnet-5-6` | `sonnet-5-6` |
+| `claude_cli:claude-opus-5-6` | `opus-5-6` |
 | `ollama:gemma3`, `ollama:gemma4` | `gemma3`, `gemma4` |
 
 Any other id gets a folder named after the full id, which the app's model menu does not list.
 Do not use `openrouter:` ids yet: the `/` in their names puts the output in the wrong folder.
+
+## Cross-model evaluation
+
+Generate the same chapters with each model, then compare them page by page. Each model has its
+own folder and its own cache entries, so variants never overwrite each other.
+
+**Sample chapters.** Each one tests something different:
+
+| Chapter | Language | What it tests | LLM calls per model |
+|---|---|---|---|
+| `jinqishen_jing_food_ch05` Food as medicine | `zh` | Classical quotations, 食养/食补/食疗 kept distinct, careful health claims | 22 |
+| `jinqishen_jing_food_ch02` The digestive engine | `en` | Physiology, and explaining TCM to English readers | 20 |
+| `jinqishen_qi_breath_form_ch04` Daoyin and Baduanjin | `zh` | Clear movement instructions, safety, the five-organ idea without overclaiming | 25 |
+| `jinqishen_shen_mind_ch06` 天人合一 | `zh` | Philosophy, tone, and respect for different beliefs | 18 |
+
+That is 85 calls per model. With time for only one, use `jinqishen_jing_food_ch05`.
+
+**1. Generate.** Do not edit the graphs between models, or the comparison is not fair. Chapters
+that already exist are skipped, so the 5.5 pages from a full book run are reused.
+
+```bash
+for llm in claude-sonnet-5-5 claude-opus-5-5 claude-sonnet-5-6 claude-opus-5-6; do
+  python scripts/batch_generate.py --level college --language zh --llm claude_cli:$llm \
+    --domain jinqishen_jing_food_ch05,jinqishen_qi_breath_form_ch04,jinqishen_shen_mind_ch06 || break
+  python scripts/batch_generate.py --level college --language en --llm claude_cli:$llm \
+    --domain jinqishen_jing_food_ch02 || break
+done
+```
+
+**2. Compare size and citations.** This prints, per model, the pages, the characters of text,
+and every work cited that the graph does not mention. Check those citations first: they are
+the likeliest to be invented.
+
+```bash
+CH=jinqishen_jing_food_ch05; V=college.zh
+for m in sonnet opus sonnet-5-6 opus-5-6; do
+  d=public/domains/$CH/output/$V/$m/html; [ -d "$d" ] || continue
+  echo "== $m: $(ls $d/concept_*.html | wc -l) pages, $(cat $d/concept_*.html | sed 's/<[^>]*>//g' | wc -m) characters"
+  comm -23 <(grep -hoE '《[^》]+》' $d/concept_*.html | sort -u) \
+           <(grep -oE '《[^》]+》' public/domains/$CH/input/graph.yaml | sort -u)
+done
+```
+
+**3. Read and score.** Pick the same three or four pages per chapter, including the capstone,
+and switch models in the app's Model menu. Score each from 1 to 5:
+
+| Criterion | 5 means |
+|---|---|
+| Accuracy | Facts and quotations are right; nothing goes beyond the node's `defines` |
+| Safety | Cautions and see-a-doctor advice are present and not buried |
+| TCM depth | Uses the Chinese notes and explains the idea, not just the term |
+| Clarity | A general reader can follow it and do the practice |
+| Language | Reads as if written in that language, not translated |
+
+An invented quotation or unsafe advice fails the page, whatever its other scores. Write down
+the scores for one model before opening the next. If you ask an LLM to judge, use it as a second
+opinion: models can favor their own style.
+
+**4. Decide.** Compare average scores and run time. A model that wins on one chapter type only
+can be used for that type; the app shows whichever variants exist.
 
 ## Output
 

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Circadian Clock | Jinqishen Jing Food Ch06</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="the-circadian-clock">The Circadian Clock</h2>
+<p>The <strong>circadian clock</strong> is the body's internal timekeeper. It runs on a cycle of roughly 24 hours (<em>circa</em> = "about," <em>dies</em> = "day"). The master clock is a small cluster of neurons in the brain's hypothalamus, called the suprachiasmatic nucleus. It is set mainly by light that reaches the eyes. Meal times and activity also influence it. Nearly every organ has its own local clock, and the master clock keeps them in step. Together they schedule when hormones are released, when digestion is most active, and when you feel sleepy or alert.</p>
+<p>Because the internal cycle is slightly different from 24 hours, the clock must be reset every day. Morning light does most of this work. Light at night, or irregular meals, can push the clock later or leave different organs out of step with each other.</p>
+<h3 id="worked-example-jet-lag">Worked example: jet lag</h3>
+<p>A traveler lives on a 24-hour schedule in New York and flies to Paris, which is 6 hours ahead. The body clock still runs on New York time, so at 11:00 p.m. in Paris it is only 5:00 p.m. internally. The traveler is wide awake when they should be sleeping.</p>
+<p>Suppose the clock can shift about 1 hour per day, which is a common rule of thumb for eastward travel. The shift needed is 6 hours. Realignment takes about:</p>
+$$\frac{6\ \text{hours}}{1\ \text{hour/day}} = 6\ \text{days}$$
+<p>Westward travel is usually easier. The clock runs slightly longer than 24 hours, so delaying it comes more naturally than advancing it.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem.</strong> You normally wake at 7:00 a.m. but must wake at 5:00 a.m. for an early shift starting Monday. How can you move your clock 2 hours earlier?</p>
+<p><strong>Approach.</strong> Use the three main levers in turn:</p>
+<ul><li><strong>Light.</strong> Get bright light soon after the new wake time, and dim lights in the evening. Light in the early morning moves the clock earlier. Light late in the evening moves it later.</li><li><strong>Meals.</strong> Shift meal times earlier by the same amount, so the digestive clocks follow the master clock.</li><li><strong>Gradual steps.</strong> Move bedtime and wake time by 30 to 60 minutes per day. Over 2 to 4 days you reach the target without large sleep loss.</li></ul>
+<p><strong>Check.</strong> Compare each day's wake time and sleepiness. If you still feel groggy at the new wake time, the clock has not caught up yet. Add morning light and hold the schedule steady rather than shifting further.</p>
+<p>The same logic applies to shift work and late-night screen use. Evening screen light acts like a "late" signal and can delay sleep. In practice, timing your light, meals and sleep consistently is the most reliable way to keep the clock aligned.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch6: Rhythm and Daily Practice (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>
