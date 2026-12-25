@@ -1,0 +1,92 @@
+domain: jinqishen_jing_food
+primitives:
+  essence_jing:
+    defines: >-
+      Essence (精) — corresponding to the physical Body tier: the stored,
+      constitutional substrate underlying growth, cellular repair and metabolic
+      reserve, replenished daily by food.
+    labels:
+      en: Essence (Jing, 精 — Body)
+      zh: 精（身 · 物质基质）
+    tier: 0
+  macronutrients:
+    defines: >-
+      Macronutrients: protein, carbohydrate and fat supplying cellular energy
+      and structural building material.
+    labels:
+      en: Macronutrients
+      zh: 宏量营养素
+    tier: 0
+  dietary_fiber:
+    defines: >-
+      Dietary fiber: non-digestible plant carbohydrates that pace absorption
+      and feed beneficial gut bacteria.
+    labels:
+      en: Dietary Fiber
+      zh: 膳食纤维
+    tier: 0
+  gastrointestinal_tract:
+    defines: >-
+      The gastrointestinal tract: mouth, esophagus, stomach, small and large
+      intestine, paired with the liver and pancreas for mechanical and enzymatic digestion.
+    labels:
+      en: The Gastrointestinal Tract
+      zh: 消化道
+    tier: 0
+  spleen_stomach_system:
+    defines: >-
+      The Spleen–Stomach system (脾胃): the Earth phase and middle burner (中焦)
+      in TCM responsible for transforming and transporting food into qi and blood.
+    labels:
+      en: The Spleen–Stomach System (脾胃)
+      zh: 脾胃
+    tier: 0
+concepts:
+  material_exchange_model:
+    defines: >-
+      Food as mechanical and material exchange: dense external matter enters,
+      is broken down, and becomes the physical substrate (精) of the organism.
+    labels:
+      en: Material Exchange (Food as Substrate)
+      zh: 物质交换：饮食化精
+    composed_of:
+    - essence_jing
+    - macronutrients
+    tier: 1
+  gut_microbiome_axis:
+    defines: >-
+      Gut microbiome and vagal signaling: colonic microbes ferment fiber into
+      metabolites that influence immunity, metabolism and brain-gut communication.
+    labels:
+      en: Gut–Microbiome Signaling
+      zh: 肠道菌群与代谢信号
+    composed_of:
+    - dietary_fiber
+    - gastrointestinal_tract
+    tier: 1
+  mindful_meal_protocol:
+    defines: >-
+      Mindful eating as an internal exercise: unhurried chewing and calm posture
+      supporting digestive blood flow, satiety cues and Spleen–Stomach harmony.
+    labels:
+      en: Mindful Meal Protocol
+      zh: 正念用餐方案
+    composed_of:
+    - material_exchange_model
+    - spleen_stomach_system
+    - gut_microbiome_axis
+    tier: 2
+applications:
+  daily_mindful_meal_plan:
+    defines: >-
+      Building a sustainable daily meal rhythm—pairing whole-food substrate
+      (macronutrients, fiber and hydration) with calm, unhurried chewing and
+      clear satiety stops to replenish postnatal qi and physical reserve.
+    labels:
+      en: Daily Mindful Eating & Substrate Plan
+      zh: 每日正念饮食与培元方案
+    needs:
+    - material_exchange_model
+    - gut_microbiome_axis
+    - mindful_meal_protocol
+    tier: 3

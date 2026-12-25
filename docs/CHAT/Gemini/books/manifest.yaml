@@ -1,0 +1,92 @@
+# books/manifest.yaml
+# Collection manifest for digital-duck/cb-jinqishen
+# Each micro-book compiles independently via SPL, while cross_book_reinforcement
+# documents how the Three Tiers complement and amplify one another.
+
+collection:
+  id: cb-jinqishen
+  repo: digital-duck/cb-jinqishen
+  title:
+    en: "Jing, Qi, Shen: Three-Tier Concept Micro-Books (Body · Breath-Mind · Spirit)"
+    zh: "精气神：三级概念微书（身 · 息 · 心神）"
+  trinity_mapping:
+    - east: "精 (Jing)"
+      west: "Body (Material / Physical)"
+      role: "Substrate, food, digestion, cellular repair, and physical reserve"
+    - east: "气 (Qi)"
+      west: "Mind–Body Interface / Breath & Energy"
+      role: "Physical & informational bridge: respiration, movement, circulation, and autonomic pacing"
+    - east: "神 (Shen)"
+      west: "Spirit / Awareness"
+      role: "Clarity, stillness, presence, and relational unity (religious or secular)"
+  narrative_bridge:
+    en: "From Grain to Spirit — substrate (Jing / Body), fermentation & heat (Qi / Breath-Mind), distilled clarity (Shen / Spirit)."
+    zh: "从五谷到“神”——物质基质（精/身）、发酵与温运（气/息）、澄明觉知（神/心神）。"
+  entry_policy: independent
+  languages: [en, zh]
+
+books:
+  - id: jing-food
+    domain: jinqishen_jing_food
+    graph_path: books/jing-food/graph.yaml
+    tier_label: "精 · 一级"
+    western_lens: "Body (Material / Physical)"
+    exchange_mode: material_mechanical
+    title:
+      en: "Tier 1 — Body & Foundation (Jing · Material Exchange)"
+      zh: "一级：身与饮食培元（精 · 物质交换）"
+    payoff_application: daily_mindful_meal_plan
+    daily_anchor: "Unhurried whole-food meals; chew calmly; stop before fullness."
+    optional_next: [qi-breath-form, shen-mind]
+
+  - id: qi-breath-form
+    domain: jinqishen_qi_breath_form
+    graph_path: books/qi-breath-form/graph.yaml
+    tier_label: "气 · 二级"
+    western_lens: "Mind–Body Interface / Breath & Energy"
+    exchange_mode: energetic_informational
+    title:
+      en: "Tier 2 — Breath-Mind & Form (Qi · Energetic & Informational Exchange)"
+      zh: "二级：息与形体调理（气 · 能量与信息交换）"
+    payoff_application: daily_baduanjin_and_breath_practice
+    daily_anchor: "10–15 min Ba Duan Jin (inhale on pull, exhale on stretch) + unforced CO2-buffered exhale."
+    optional_next: [shen-mind, jing-food]
+
+  - id: shen-mind
+    domain: jinqishen_shen_mind
+    graph_path: books/shen-mind/graph.yaml
+    tier_label: "神 · 三级"
+    western_lens: "Spirit / Awareness"
+    exchange_mode: subtle_relational
+    title:
+      en: "Tier 3 — Spirit & Stillness (Shen · Subtle Exchange)"
+      zh: "三级：心神与静坐锚点（神 · 精微交换）"
+    payoff_application: daily_stillness_and_unity_practice
+    daily_anchor: "10–20 min sitting with 6s/6s breath and chosen anchor (breath counting, 6-syllable chant, or 6-word prayer)."
+    optional_next: [qi-breath-form, jing-food]
+
+cross_book_reinforcement:
+  - from: jing-food
+    to: qi-breath-form
+    relation: nourishes
+    note:
+      en: "Clean substrate and steady Spleen–Stomach digestion supply the metabolic fuel for movement and breathwork."
+      zh: "洁净饮食与脾胃运化为动功与呼吸提供物质与能量基础。"
+  - from: qi-breath-form
+    to: shen-mind
+    relation: prepares
+    note:
+      en: "Fascial release, peripheral warming (头凉足暖) and Bohr CO2 buffering settle the body so stillness becomes effortless."
+      zh: "舒展筋膜、头凉足暖与二氧化碳缓冲使身体安定，让静坐水到渠成。"
+  - from: shen-mind
+    to: jing-food
+    relation: regulates
+    note:
+      en: "Vagal tone and interoceptive clarity (息 = 自 + 心) restore hunger/satiety awareness and unhurried eating."
+      zh: "迷走神经张力与内感受觉知（息=自+心）提升饥饱觉察，促进从容进食。"
+  - from: shen-mind
+    to: qi-breath-form
+    relation: refines
+    note:
+      en: "Quiet, rhythmic attention softens unnecessary bracing during Ba Duan Jin and deepens breath pacing."
+      zh: "平静的节律觉知减少动功中的多余紧张，使呼吸更加绵长自然。"

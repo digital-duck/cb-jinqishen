@@ -1,17 +1,38 @@
-# concept-book-base
+# ConceptBooks - Food, Breath, Chant - 精气神三级概念微书
 
-Template repo for concept-book apps — a web portal for exploring a knowledge domain
-through an interactive concept graph, powered by the [SPL.py](https://github.com/digital-duck/SPL.py)
-content engine.
+Bilingual (EN/ZH) declarative concept-graph micro-books mapping the **East–West Trinity** across **Body (`精`)**, **Breath-Mind (`气` — Energy & Information)**, and **Spirit / Awareness (`神`)**.
 
-This is not meant to be deployed on its own. Fork it, add your domain content under
-`public/domains/`, and customize `src/config.js`, `CLAUDE.md`, and branding as needed.
-See `CLAUDE.md` for the architecture and the extension points a derived app can hook
-into without forking core files.
+Each micro-book compiles independently via SPL with no forced reading order. Just like *三级* in HSK proficiency, these are **three degrees of refinement and resolution**—not rigid floors stacked on top of one another. Together they form a mutually reinforcing daily loop.
 
----
+## The East–West Trinity
+
+Both Eastern cultivation and Western thought describe human vitality through three complementary tiers:
+
+- **`精` ↔ Body (Material / Physical):** Substrate, food, digestion, cellular repair, and physical reserve (`books/jing-food`).
+- **`气` ↔ Mind–Body Interface / Breath & Energy:** The active bridge—respiration, movement (*Ba Duan Jin*), circulation, and nervous-system pacing—both **physical** and **informational**, where daily habit shapes mental state (`books/qi-breath-form`).
+- **`神` ↔ Spirit / Awareness:** Clarity, stillness, presence, and relational unity—accessible religiously or secularly via breath counting (`books/shen-mind`).
+
+## The Universal Story: From Grain to Spirit (酿酒与炼神)
+
+Every civilization learned how to turn simple food into something subtle: grapes or rice, given time and warmth, ferment and transform—and when distilled, the rising vapor condenses into what English literally calls **"spirit"** (*aqua vitae*, the "water of life").
+
+Medieval Western alchemists chose the word *spirit* (from Latin *spiritus*, "breath") because the invisible vapor leaving the still looked like breath leaving a body. Centuries earlier, Daoist *neidan* (内丹) used the exact same metaphor:
+
+- **Grape or Rice (`精` · Body):** Dense, nourishing material substrate.
+- **Fermentation & Heat (`气` · Breath-Mind):** Transformation in motion—both energetic and informational.
+- **Distilled Spirit (`神` · Spirit):** Subtle, clear, penetrating awareness.
+
+Good spirit comes from good grain, steady heat, and unhurried distillation. Start with any tier, practice a little each day, and let habit do the quiet work.
+
 
 ## Quick start
+
+### 0. Register with OpenSpec-Store
+
+```bash
+openspec-store register ~/projects/digital-duck/cb-jinqishen --id jinqishen --store ~/openspec/graph-store
+```
+
 
 ### 1. Frontend only (read-only — no book generation)
 

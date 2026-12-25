@@ -1,0 +1,108 @@
+domain: jinqishen_qi_breath_form
+primitives:
+  qi:
+    defines: >-
+      Qi (气) — the Mind–Body Interface tier: the moving, warming, transforming
+      and signaling function of the body, both physical (breath, circulation,
+      heat) and informational (interoceptive cues, autonomic pacing and systemic
+      coordination).
+    labels:
+      en: Qi (气 — Energy & Information)
+      zh: 气（能量与信息）
+    tier: 0
+  respiration_mechanics:
+    defines: >-
+      Breathing mechanics: diaphragmatic and intercostal motion governing
+      thoracic pressure, rib expansion and pulmonary ventilation.
+    labels:
+      en: Breathing Mechanics
+      zh: 呼吸力学
+    tier: 0
+  fascia:
+    defines: >-
+      Fascia: the continuous connective-tissue web wrapping muscles, organs
+      and bones that transmits mechanical tension and guides movement.
+    labels:
+      en: Fascia
+      zh: 筋膜
+    tier: 0
+  daoyin_tradition:
+    defines: >-
+      Daoyin (导引): the ancient Chinese tradition of guided stretching and
+      breathing exercises for health, of which Baduanjin is a descendant.
+    labels:
+      en: The Daoyin Tradition (导引)
+      zh: 导引传统
+    tier: 0
+  meridian_jingluo:
+    defines: >-
+      Meridians (经络): the TCM network of functional pathways—including the
+      Ren and Du vessels—linking organs with the limbs and body surface.
+    labels:
+      en: Meridians (Jingluo, 经络)
+      zh: 经络（任督两脉）
+    tier: 0
+concepts:
+  alchemical_distillation_metaphor:
+    defines: >-
+      East–West alchemy metaphor: grain or grape (Jing / Body) undergoes
+      fermentation and heat (Qi / Breath-Mind) to yield distilled spirit
+      (Shen / Spirit), explaining why Latin spiritus means both breath and
+      distilled alcohol.
+    labels:
+      en: From Grain to Spirit (Alchemy Metaphor)
+      zh: 从五谷到“神”：东西方炼丹与酿酒隐喻
+    composed_of:
+    - qi
+    - respiration_mechanics
+    tier: 1
+  baduanjin_breath_pairing:
+    defines: >-
+      Ba Duan Jin breath rule: inhale on pull or gather to expand the rib cage,
+      and exhale on stretch or release to reduce stretch-reflex bracing.
+    labels:
+      en: Pull-Inhale / Stretch-Exhale Pairing
+      zh: 收吸放呼动功调息
+    composed_of:
+    - daoyin_tradition
+    - respiration_mechanics
+    - fascia
+    tier: 1
+  bohr_co2_buffering:
+    defines: >-
+      Bohr effect and CO2 buffering: unforced slow exhalation and gentle
+      post-exhale pauses regulate blood pH/CO2 and optimize tissue oxygen unloading.
+    labels:
+      en: Bohr Effect & CO2 Buffering
+      zh: 波尔效应与二氧化碳缓冲
+    composed_of:
+    - respiration_mechanics
+    - qi
+    tier: 1
+  peripheral_thermal_balance:
+    defines: >-
+      Cool head, warm feet (头凉足暖): balanced cerebral perfusion and
+      peripheral vasodilation serving as a practical readout of healthy circulation.
+    labels:
+      en: Cool Head, Warm Feet (头凉足暖)
+      zh: 头凉足暖
+    composed_of:
+    - baduanjin_breath_pairing
+    - bohr_co2_buffering
+    - meridian_jingluo
+    tier: 2
+applications:
+  daily_baduanjin_and_breath_practice:
+    defines: >-
+      A repeatable 10–15 minute daily movement-and-breath sequence using
+      Ba Duan Jin (inhale on pull, exhale on stretch) and unforced CO2-buffered
+      exhalations to cultivate circulation, joint glide and warm extremities.
+    labels:
+      en: Daily Ba Duan Jin & Paced Breath Routine
+      zh: 每日八段锦与调息练习方案
+    needs:
+    - alchemical_distillation_metaphor
+    - baduanjin_breath_pairing
+    - bohr_co2_buffering
+    - peripheral_thermal_balance
+    tier: 3

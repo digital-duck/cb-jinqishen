@@ -1,0 +1,102 @@
+domain: jinqishen_shen_mind
+primitives:
+  spirit_shen:
+    defines: >-
+      Spirit (神) — the Spirit / Awareness tier: clarity, stillness, presence
+      and mental vitality; in contemplative framing, the greater whole (神 / Dao
+      / Universe) met in subtle relational exchange.
+    labels:
+      en: Spirit (Shen, 神 — Awareness)
+      zh: 神（心神 · 觉知）
+    tier: 0
+  autonomic_nervous_system:
+    defines: >-
+      The autonomic nervous system: sympathetic and parasympathetic control
+      regulating heart rate, heart-rate variability (HRV), vessels and recovery.
+    labels:
+      en: The Autonomic Nervous System
+      zh: 自主神经系统
+    tier: 0
+  xi_character_lens:
+    defines: >-
+      Xi (息 = 自 + 心): self-awareness resting gently with the heart-mind
+      throughout the natural breath cycle.
+    labels:
+      en: Xi (自 + 心)
+      zh: 息（自 + 心）
+    tier: 0
+  anchor_variants:
+    defines: >-
+      Tradition-agnostic mental anchors that occupy the inner monologue and
+      pace respiration: breath counting (secular/Zen 数息观, zero belief required),
+      Pure Land (南无阿弥陀佛, 6 syllables), Hesychast (Lord Jesus Christ, mercy
+      on me, 6 words), or cosmic/present-moment awareness.
+    labels:
+      en: Contemplative & Secular Anchors (Counting / Chant)
+      zh: 数息、持咒与心念锚点
+    tier: 0
+    examples:
+    - id: breath_counting
+      tradition: secular_or_zen
+      phrase: 1–6 inhale / 1–6 exhale (or 1–10 cycle, 数息观)
+      note: Pure temporal metronome and drift detector; ideal for secular/atheist practitioners.
+    - id: nianfo_6
+      tradition: pure_land_buddhism
+      phrase: 南无阿弥陀佛
+      note: 6 syllables matching a balanced ~6s inhale / ~6s exhale cadence.
+    - id: jesus_prayer_6
+      tradition: christian_hesychast
+      phrase: Lord Jesus Christ, mercy on me
+      note: 6 words split evenly (3 inhale / 3 exhale).
+concepts:
+  paced_cadence_hrv:
+    defines: >-
+      Ultra-slow breath cadence and HRV: ~6s inhale, ~6s exhale and an unforced
+      2–8s post-exhale pause supporting vagal tone and respiratory sinus arrhythmia.
+    labels:
+      en: Paced Cadence & HRV
+      zh: 调息节律与心率变异性
+    composed_of:
+    - xi_character_lens
+    - autonomic_nervous_system
+    tier: 1
+  still_postures:
+    defines: >-
+      Sitting meditation and Zhan Zhuang: low-motion aligned postures that
+      reduce musculoskeletal noise and quiet habitual rumination.
+    labels:
+      en: Sitting Meditation & Zhan Zhuang
+      zh: 打坐与站桩
+    composed_of:
+    - paced_cadence_hrv
+    - spirit_shen
+    tier: 1
+  bilateral_unity_he_er_wei_yi:
+    defines: >-
+      Bilateral resonance and boundary dissolution (合二为一): pairing steady
+      breath with a chosen anchor (counting, mantra or prayer) shortens the
+      perceived distance between self and the greater whole (神 / Dao / Universe).
+    labels:
+      en: Boundary Dissolution (合二为一)
+      zh: 双向共振与合二为一
+    composed_of:
+    - anchor_variants
+    - paced_cadence_hrv
+    - still_postures
+    tier: 2
+applications:
+  daily_stillness_and_unity_practice:
+    defines: >-
+      A morning or bedtime sitting practice (10–20 min) pairing unforced 6s/6s
+      breathing with your chosen anchor—breath counting, a 6-syllable chant or
+      a 6-word prayer—to settle autonomic tone and shift from linear thought
+      into quiet presence (合二为一).
+    labels:
+      en: Daily Stillness & Anchor Practice
+      zh: 每日静坐与数息/持咒实践
+    needs:
+    - anchor_variants
+    - paced_cadence_hrv
+    - still_postures
+    - bilateral_unity_he_er_wei_yi
+    tier: 3
