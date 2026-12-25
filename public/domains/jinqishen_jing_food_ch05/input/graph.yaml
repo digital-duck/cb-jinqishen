@@ -1,0 +1,302 @@
+domain: jinqishen_jing_food_ch05
+primitives:
+  yin_yang:
+    defines: >-
+      Yin–yang (阴阳): the paired, interdependent opposites (cool/warm, rest/activity,
+      substance/function) that TCM uses to describe the body and to choose food that restores balance.
+    labels:
+      en: Yin and Yang (阴阳)
+      zh: 阴阳
+    notes:
+      zh: >-
+        围绕饮食讲阴阳：寒凉属阴、温热属阳；《素问·至真要大论》“寒者热之，热者寒之”是据偏纠偏的总原则。
+    tier: 0
+  five_phase_correspondences:
+    defines: >-
+      The Five-Phase correspondence table (五行归类): TCM's classification linking each phase with an
+      organ, season, flavor and color — e.g. Earth with the Spleen, late summer, sweet and yellow. It
+      is a traditional ordering scheme, not a set of tested causal links.
+    labels:
+      en: Five-Phase Correspondences
+      zh: 五行归类
+    notes:
+      zh: >-
+        可列一张小表：木—肝—春—酸—青；火—心—夏—苦—赤；土—脾—长夏—甘—黄；金—肺—秋—辛—白；水—肾—冬—咸—黑。说明这是分类的框架，不宜机械套用。
+    tier: 0
+  prenatal_postnatal_qi:
+    defines: >-
+      Prenatal and postnatal foundations (先天与后天): in TCM, inherited essence is supplemented every day
+      by food (from Chapter 1).
+    labels:
+      en: Prenatal and Postnatal Foundations (先天与后天)
+      zh: 先天之本与后天之本
+    notes:
+      zh: >-
+        简要回顾第一章即可：先天不足可由后天水谷调养，这是“食补”的依据。
+    tier: 0
+  spleen_transformation_transport:
+    defines: >-
+      The Spleen transforms and transports (脾主运化): in TCM, the digestive power that any nourishing
+      food depends on (from Chapter 2).
+    labels:
+      en: The Spleen Transforms and Transports (脾主运化)
+      zh: 脾主运化
+    notes:
+      zh: >-
+        简要回顾第二章即可：再好的补品也要靠脾胃运化才能受用，所以食补先看脾胃，为“虚不受补”铺垫。
+    tier: 0
+  five_grains_wugu_weiyang:
+    defines: >-
+      The five grains as nourishment (五谷为养): the classical pattern of a varied diet built on grains
+      (from Chapter 4).
+    labels:
+      en: The Five Grains as Nourishment (五谷为养)
+      zh: 五谷为养
+    notes:
+      zh: >-
+        本章承接第四章《素问·藏气法时论》“五谷为养”一段，着重其中“毒药攻邪”与“谷肉果菜养人”的分工。
+    tier: 0
+  dampness_and_phlegm:
+    defines: >-
+      Dampness and phlegm (湿, 痰浊): in TCM, what accumulates when the Spleen is overburdened (from
+      Chapter 4).
+    labels:
+      en: Dampness and Phlegm (湿与痰)
+      zh: 湿与痰浊
+    notes:
+      zh: >-
+        简要回顾第四章即可：湿重者宜清淡少甜腻，不宜急于进补，为“按体质饮食”中的痰湿体质铺垫。
+    tier: 0
+  whole_vs_ultra_processed_food:
+    defines: >-
+      Whole versus ultra-processed food: recognizable foods versus industrial formulations (from
+      Chapter 4).
+    labels:
+      en: Whole Food vs. Ultra-Processed Food
+      zh: 天然食物与超加工食品
+    tier: 0
+  balanced_plate:
+    defines: >-
+      The balanced plate: about half vegetables and fruit, a quarter whole grains, a quarter protein
+      foods (from Chapter 1).
+    labels:
+      en: The Balanced Plate
+      zh: 均衡餐盘
+    tier: 0
+concepts:
+  four_natures_siqi:
+    defines: >-
+      The four natures (四气): in TCM, foods are classed as cold, cool, warm or hot — with neutral (平)
+      in between — by the effect they are said to have on the body, not by their temperature:
+      watermelon and mung bean cooling, ginger and lamb warming. The classes come from traditional
+      observation and are not laboratory measurements.
+    labels:
+      en: The Four Natures (Siqi, 四气)
+      zh: 四气
+    notes:
+      zh: >-
+        用常见食材列表：寒凉——西瓜、苦瓜、绿豆、梨、螃蟹；平性——大米、山药、鸡蛋、胡萝卜；温热——生姜、羊肉、桂圆、韭菜、辣椒。解释吃螃蟹配姜醋的道理。原则引《素问·至真要大论》“寒者热之，热者寒之”。说明各家对个别食物的归类会有出入。
+    composed_of:
+    - yin_yang
+    tier: 1
+  five_flavors_wuwei:
+    defines: >-
+      The five flavors (五味): in TCM, sour, bitter, sweet, pungent and salty each go to an organ and
+      have an action — gathering, draining, nourishing, dispersing, softening — and an excess of any
+      one is said to cause harm. 'Sweet' here means the mild sweetness of grains, yam and dates, not
+      sugar.
+    labels:
+      en: The Five Flavors (Wuwei, 五味)
+      zh: 五味
+    notes:
+      zh: >-
+        《素问·宣明五气》：“酸入肝，辛入肺，苦入心，咸入肾，甘入脾，是谓五入。”功用可概括为酸收、苦降（泄）、甘补（缓）、辛散、咸软。每味举两样家常食材。强调“甘”指谷物、山药、大枣的甘淡，不是给多吃糖找理由；“咸入肾”也不是提倡多吃盐。
+    composed_of:
+    - five_phase_correspondences
+    tier: 1
+  five_colors_foods:
+    defines: >-
+      The five colors (五色): green, red, yellow, white and black foods matched in TCM to Liver, Heart,
+      Spleen, Lung and Kidney. As a claim about organs it is symbolic; as a reminder to eat many kinds
+      of plants it agrees with modern advice.
+    labels:
+      en: The Five Colors of Food (五色)
+      zh: 食物五色
+    notes:
+      zh: >-
+        各色举例：青——菠菜、西兰花；赤——番茄、红豆；黄——南瓜、小米；白——百合、山药、白萝卜；黑——黑芝麻、黑豆、木耳。说明“黑色补肾”之类是取象比类，不能当作疗效；真正可用的是“每天多几种颜色”。
+    composed_of:
+    - five_phase_correspondences
+    tier: 1
+  warm_cooked_food_principle:
+    defines: >-
+      The warm, cooked food principle: TCM holds that habitual cold, raw and iced food weakens Spleen
+      yang, and favors warm, cooked, easily digested meals. Cooking does make many foods safer and
+      easier to digest, but there is little direct evidence that cold food harms healthy people, and
+      raw fruit and vegetables are good foods.
+    labels:
+      en: The Warm, Cooked Food Principle
+      zh: 温热熟食原则
+    notes:
+      zh: >-
+        从“少吃生冷”的家常叮嘱讲起，说明脾阳、胃寒的概念，适合哪些人（受凉易腹泻、胃寒者）更该留意；同时说明健康人吃水果、凉拌菜并无不妥。“趁热吃”要有限度：国际癌症研究机构把饮用65℃以上的很烫饮品列为“很可能致癌”（食管癌），热粥热汤也宜放温再吃。
+    composed_of:
+    - four_natures_siqi
+    - spleen_transformation_transport
+    tier: 2
+  food_medicine_continuum_yaoshi_tongyuan:
+    defines: >-
+      Food and medicine share a source (药食同源): in TCM, foods and herbs are described with the same
+      natures and flavors and lie on one continuum — staple foods are mild and eaten daily, medicinals
+      are stronger and used for a limited time. Ginger, Chinese yam, jujube, goji and mung bean sit in
+      the middle.
+    labels:
+      en: Food and Medicine Share a Source (药食同源)
+      zh: 药食同源
+    notes:
+      zh: >-
+        说明“药食同源”是近现代的概括，但思想很早：《素问·藏气法时论》以“毒药攻邪”与“五谷为养”对举，《素问·五常政大论》说治病不必用尽药力，“谷肉果菜，食养尽之，无使过之，伤其正也”。今天国家卫生健康部门公布有“按照传统既是食品又是中药材的物质目录”（食药物质），生姜、山药、大枣、枸杞等在列，2024年又增加地黄、麦冬、天冬、化橘红。区别在于偏性大小：食物性平力缓，可久服；药物偏性强，中病即止。
+    composed_of:
+    - four_natures_siqi
+    - five_flavors_wuwei
+    tier: 2
+  daily_nourishing_shiyang:
+    defines: >-
+      Daily nourishing (食养): the base of the three uses of food — ordinary, varied, regular meals of
+      mostly whole foods that keep a healthy person well. It is for everyone, every day, and comes
+      before any tonic or remedy.
+    labels:
+      en: Daily Nourishing (食养)
+      zh: 食养
+    notes:
+      zh: >-
+        《素问·五常政大论》：“谷肉果菜，食养尽之，无使过之，伤其正也。”强调两点：靠日常的谷肉果菜，且不可过量。本节要先说明食养、食补、食疗三者的层次：食养人人每日可行；食补针对偏虚的人；食疗针对具体不适。用一张三栏表（对象、目的、例子、注意）对照。
+    composed_of:
+    - five_grains_wugu_weiyang
+    - balanced_plate
+    - whole_vs_ultra_processed_food
+    - five_colors_foods
+    tier: 2
+  constitution_based_eating:
+    defines: >-
+      Eating for one's constitution (体质): TCM describes people by constitution — a widely used modern
+      scheme has nine types, such as qi-deficient, yang-deficient, yin-deficient and phlegm-damp — and
+      holds that the same food can suit one person and not another. It is a guide for
+      self-observation, not a diagnosis.
+    labels:
+      en: Eating for Your Constitution (体质)
+      zh: 按体质饮食
+    notes:
+      zh: >-
+        列出九种体质：平和、气虚、阳虚、阴虚、痰湿、湿热、血瘀、气郁、特禀，挑四五种给出日常表现和宜忌食材，例如阳虚怕冷者宜温，阴虚口干者宜润，痰湿者少甜腻。说明多数人是兼夹体质，网上自测仅供参考，拿不准请中医师辨别。
+    composed_of:
+    - four_natures_siqi
+    - dampness_and_phlegm
+    tier: 2
+  seasonal_eating:
+    defines: >-
+      Eating with the seasons (四时饮食): in TCM, food follows the year — lighter and fresher in spring,
+      cooling and hydrating in summer, moistening in autumn, warm and nourishing in winter. Seasonal
+      produce is also often fresher and cheaper.
+    labels:
+      en: Eating with the Seasons (四时饮食)
+      zh: 四时饮食
+    notes:
+      zh: >-
+        《素问·四气调神大论》：“春夏养阳，秋冬养阴，以从其根。”按春夏长夏秋冬举食材：春韭菜、荠菜；夏绿豆、西瓜、苦瓜；长夏薏苡仁、冬瓜；秋梨、百合、莲藕；冬羊肉、萝卜、栗子。可提节气食俗（冬至饺子、三伏绿豆汤）。注意南北气候不同，要因地制宜。
+    composed_of:
+    - four_natures_siqi
+    - five_phase_correspondences
+    tier: 2
+  food_and_drug_two_views:
+    defines: >-
+      Food and drug, two views: TCM sees a continuum from food to medicine; modern Western regulation
+      draws a line. In the United States one agency, the Food and Drug Administration, oversees most
+      foods and all drugs, yet a product sold to treat or cure a disease is legally a drug, whatever
+      it is made of. In practice many doctors receive little nutrition training and visits are short,
+      so a prescription often comes more readily than dietary advice. Yet diet is established
+      treatment in Western medicine too: a gluten-free diet for coeliac disease, the DASH diet for
+      high blood pressure, ketogenic diets for some epilepsies. Each view has something to teach the
+      other.
+    labels:
+      en: "Food and Drug: Two Views"
+      zh: 食与药：两种看法
+    notes:
+      zh: >-
+        从一个有趣的事实讲起：美国食品药品监督管理局（FDA）的名字里“食”与“药”并列，管理上却界限分明——凡宣称能治病的，就按药品管理。中国现行法规同样规定普通食品不得宣传治疗疾病的功能，所以“分开管理”并非西方独有，差别更多在观念与临床习惯：中医开方常连带嘱咐饮食宜忌，西医门诊时间短、营养训练少，往往先想到开药。为求公允，也要写明西医有成熟的饮食治疗（乳糜泻的无麸质饮食、高血压的DASH饮食、部分癫痫的生酮饮食）。落脚点：两种看法互补，不是谁取代谁。
+    composed_of:
+    - food_medicine_continuum_yaoshi_tongyuan
+    tier: 3
+  food_tonifying_shibu:
+    defines: >-
+      Building up with food (食补): in TCM, choosing nourishing foods to make good a deficiency — after
+      illness, childbirth or overwork, or in old age — matched to whether qi, blood, yin or yang is
+      lacking. More is not better: someone whose digestion is weak or who has no deficiency may only
+      feel worse from rich tonics (虚不受补). Persistent fatigue or weight loss needs a medical check, not
+      only tonics.
+    labels:
+      en: Building Up with Food (食补)
+      zh: 食补
+    notes:
+      zh: >-
+        《素问·阴阳应象大论》：“形不足者，温之以气；精不足者，补之以味。”俗话说“药补不如食补”。按气、血、阴、阳分类举例：补气——山药、小米、鸡肉、大枣；养血——瘦肉、猪肝、桂圆；滋阴——百合、银耳、鸭肉、梨；温阳——羊肉、韭菜、核桃。结合冬令进补、坐月子、病后调养等习俗。重点讲“虚不受补”：先调脾胃，由清淡到厚味；不虚不必补，《素问·五常政大论》告诫“无盛盛，无虚虚”。现代人多营养过剩，进补尤须谨慎；痛风、糖尿病、肾病患者先问医生。
+    composed_of:
+    - daily_nourishing_shiyang
+    - constitution_based_eating
+    - prenatal_postnatal_qi
+    tier: 3
+  food_therapy_shiliao:
+    defines: >-
+      Food therapy (食疗): in TCM, choosing particular foods for a particular complaint according to its
+      pattern — ginger and scallion for an early chill, pear for a dry cough. The 7th-century
+      physician Sun Simiao set the order: treat with food first, and turn to drugs when food is not
+      enough. Evidence for individual remedies varies and is often limited. Food therapy suits mild
+      complaints and works alongside care; it does not replace prescribed treatment, and no one should
+      stop a medicine without asking their doctor.
+    labels:
+      en: Food Therapy (食疗)
+      zh: 食疗
+    notes:
+      zh: >-
+        本书的中心思想之一。引孙思邈《千金要方·食治》：“夫为医者，当须先洞晓病源，知其所犯，以食治之；食疗不愈，然后命药。药性刚烈，犹若御兵。”逐句讲：先查明病因，再以食治之，食不能解决才用药；用药如用兵，不可轻动。这与“有病先吃药”的习惯正相反，但孙思邈也没有否定用药。讲“辨证施食”：同是咳嗽，风寒宜姜葱，燥咳宜梨、百合，用错反不合适。给三四个家常例子：受凉初起的葱姜水、燥咳的冰糖炖梨、暑热的绿豆汤、食积的山楂。文末用一两句话说明：正在服药的人不要自行停药，高热、胸痛、便血、症状持续不退应及时就医。
+    composed_of:
+    - food_tonifying_shibu
+    - food_medicine_continuum_yaoshi_tongyuan
+    - food_and_drug_two_views
+    tier: 4
+  medicinal_congee_and_soups:
+    defines: >-
+      Medicinal congee and soups (药粥, 汤羹): the everyday form of food therapy — rice or millet congee
+      with yam, lotus seed or red beans; soups with ginger, jujube or goji. Kitchen ingredients are
+      generally mild; stronger herbs belong with a trained practitioner, and pregnancy or regular
+      medication (goji with warfarin, for example) calls for checking first.
+    labels:
+      en: Medicinal Congee and Soups (药粥与汤羹)
+      zh: 药粥与汤羹
+    notes:
+      zh: >-
+        张仲景《伤寒论》桂枝汤方后嘱“啜热稀粥一升余，以助药力”，可见粥早已用来配合治疗。给出三四个简单方子并写明大致用量、做法、适合与不适合的人：山药小米粥、莲子百合粥、红豆薏米粥（孕妇慎用薏苡仁）、萝卜羊肉汤。提醒：粥升糖较快，糖尿病人可加杂豆、控制分量；老火汤嘌呤和盐可能较高，痛风者少喝；人参、黄芪、当归等不宜随手入汤，先问中医师；枸杞与华法林同用有出血风险的报告。
+    composed_of:
+    - warm_cooked_food_principle
+    - food_therapy_shiliao
+    tier: 5
+applications:
+  five_phase_meal_design:
+    defines: >-
+      Five-Phase meal design: planning a week of meals that satisfies both views — a balanced plate of
+      mostly whole foods, with the five flavors and colors in moderation, the season and one's
+      constitution in mind, and a congee or soup where it helps. Daily nourishing (食养) comes first,
+      building up (食补) when there is a lack, food therapy (食疗) for a mild complaint.
+    labels:
+      en: Five-Phase Meal Design
+      zh: 五行膳食设计
+    notes:
+      zh: >-
+        给出一周三餐的示例食谱（以当季为例），每天标注：主食是否有全谷、几种颜色、寒热是否平衡、是否需要按体质调整。按“食养为本，虚则食补，小恙食疗，不愈就医”的次序作总结，呼应孙思邈“食疗不愈，然后命药”。
+    needs:
+    - daily_nourishing_shiyang
+    - medicinal_congee_and_soups
+    - seasonal_eating
+    - constitution_based_eating
+    - five_flavors_wuwei
+    tier: 6

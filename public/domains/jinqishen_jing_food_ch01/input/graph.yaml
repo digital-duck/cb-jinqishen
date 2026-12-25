@@ -1,0 +1,132 @@
+domain: jinqishen_jing_food_ch01
+primitives:
+  essence_jing:
+    defines: >-
+      Essence (精): in TCM, the stored substance underlying growth, reproduction, repair and aging —
+      inherited from one's parents and replenished daily by food. This book uses it as the name for
+      the material, bodily tier of health; it is a functional idea, not a substance that can be
+      measured.
+    labels:
+      en: Essence (Jing, 精)
+      zh: 精
+    notes:
+      zh: >-
+        《素问·阴阳应象大论》说“精不足者，补之以味”：精的亏虚要靠有滋味的饮食来补养，这正是本书以“食”入手谈“精”的依据。可区分先天之精（禀受于父母）与后天之精（来自水谷）。
+    tier: 0
+  macronutrients:
+    defines: >-
+      Macronutrients: protein, carbohydrate and fat — the nutrients needed in large amounts, supplying
+      energy (about 4, 4 and 9 kcal per gram) and building material.
+    labels:
+      en: Macronutrients
+      zh: 宏量营养素
+    tier: 0
+  micronutrients_and_hydration:
+    defines: >-
+      Micronutrients and hydration: vitamins and minerals, needed in small amounts as co-factors and
+      structural parts, together with water, in which the body's chemistry takes place.
+    labels:
+      en: Micronutrients and Hydration
+      zh: 微量营养素与水分
+    tier: 0
+  dietary_fiber:
+    defines: >-
+      Dietary fiber: plant carbohydrates that human enzymes cannot digest, which slow absorption, add
+      bulk and feed gut bacteria.
+    labels:
+      en: Dietary Fiber
+      zh: 膳食纤维
+    tier: 0
+  energy_balance:
+    defines: >-
+      Energy balance: energy taken in from food versus energy spent (basal metabolism, digestion and
+      activity), which together determine weight change over time.
+    labels:
+      en: Energy Balance
+      zh: 能量平衡
+    tier: 0
+  prenatal_postnatal_qi:
+    defines: >-
+      Prenatal (先天) and postnatal (后天) foundations: TCM holds that the Kidney stores inherited
+      essence, while the Spleen and Stomach make new qi and blood from food and drink every day. The
+      inherited share is given; the daily share is where eating matters.
+    labels:
+      en: Prenatal and Postnatal Foundations (先天与后天)
+      zh: 先天之本与后天之本
+    notes:
+      zh: >-
+        中医称肾为先天之本，脾（胃）为后天之本。先天禀赋难以改变，后天水谷则天天可以调养，所以历代养生都重视脾胃与饮食。
+    tier: 0
+concepts:
+  material_exchange_model:
+    defines: >-
+      Food as material exchange: food enters as outside matter, is broken down, and is rebuilt into
+      the body's own tissue and fuel, while old tissue is constantly replaced. In TCM the same idea
+      appears as food replenishing essence (精). The two descriptions run in parallel; they are not the
+      same claim.
+    labels:
+      en: "Material Exchange: Food Becomes Body"
+      zh: 物质交换：饮食化精
+    notes:
+      zh: >-
+        可引《素问·藏气法时论》“五谷为养，五果为助，五畜为益，五菜为充，气味合而服之，以补精益气”，说明古人已把日常饮食与“补精益气”直接相连。用“米面菜肉如何变成自己的血肉”这样的日常问题引入。
+    composed_of:
+    - essence_jing
+    - macronutrients
+    - prenatal_postnatal_qi
+    tier: 1
+  protein_across_life:
+    defines: >-
+      Protein across the lifespan: enough protein, spread over the day's meals and paired with
+      activity, supports growth and repair and helps slow age-related muscle loss (sarcopenia). Older
+      adults generally need more per kilogram than younger adults; people with kidney disease need
+      individual advice.
+    labels:
+      en: Protein Across the Lifespan
+      zh: 人生各阶段的蛋白质
+    composed_of:
+    - macronutrients
+    - energy_balance
+    tier: 1
+  carbohydrate_quality:
+    defines: >-
+      Carbohydrate quality: whole, fiber-rich carbohydrates (whole grains, beans, vegetables, whole
+      fruit) generally raise blood sugar more gently than refined starches and added sugars, and carry
+      more nutrients with the same energy.
+    labels:
+      en: Carbohydrate Quality
+      zh: 碳水化合物的质量
+    composed_of:
+    - macronutrients
+    - dietary_fiber
+    tier: 1
+  dietary_fat_quality:
+    defines: >-
+      Dietary fat quality: unsaturated fats from nuts, seeds, fish and most plant oils are preferred
+      to large amounts of saturated fat, and industrial trans fats are best avoided. The type of fat
+      matters as well as the amount.
+    labels:
+      en: Dietary Fat Quality
+      zh: 膳食脂肪的质量
+    composed_of:
+    - macronutrients
+    tier: 1
+applications:
+  balanced_plate:
+    defines: >-
+      The balanced plate: turning nutrients into a meal — roughly half vegetables and fruit, a quarter
+      whole grains, a quarter protein foods, with healthy fats and water. A picture for composing
+      ordinary meals to supply the body's daily material, not a rule to be weighed out.
+    labels:
+      en: The Balanced Plate
+      zh: 均衡餐盘
+    notes:
+      zh: >-
+        结合中餐实际：一桌合餐、一碗面、一份盖饭怎样估出“半盘蔬果、四分之一全谷、四分之一蛋白质”。可对照《素问》“五谷为养、五菜为充”：餐盘中蔬果占比更高，而传统以谷为主体，两者侧重不同，应如实说明，不要硬说一致。
+    needs:
+    - material_exchange_model
+    - protein_across_life
+    - carbohydrate_quality
+    - dietary_fat_quality
+    - micronutrients_and_hydration
+    tier: 2

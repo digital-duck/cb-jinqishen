@@ -12,8 +12,8 @@
 
 graph.yaml files get line-level edits of just their `labels:` blocks (ruamel.yaml
 finds the positions), so comments, layout and line wrapping all survive; catalog.json is written through scripts/catalog_lock.py. Files
-already in sync are left untouched. Re-render graph.html afterwards (e.g.
-scripts/sync_from_spl.sh, or concept_graph.py visualize) so the navigator
+already in sync are left untouched. Re-render graph.html afterwards (concept_graph.py
+visualize, see scripts/README-test_gen.md) so the navigator
 picks up new labels. See docs/DEV/readme-i18n.md §2a.
 
 Usage:

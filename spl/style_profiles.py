@@ -197,7 +197,8 @@ SUBJECT_RIGOR: dict[str, str] = {
 # behavior (no subject-rigor note beyond what the level profile already says).
 _RIGOR_KEYWORDS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ("moderate", ("chemistry", "biology", "molecular", "medicine", "medic")),
-    ("health", ("health", "nutrition", "wellness", "fitness", "tcm", "qigong")),
+    ("health", ("health", "nutrition", "wellness", "fitness", "tcm", "qigong",
+                "jinqishen")),
     ("minimal", ("chinese", "english", "language", "music", "arts", "poetry",
                  "character", "literat")),
 )

@@ -255,7 +255,7 @@ DO
         -- a concept re-declared in another chapter with a different definition
         -- gets its own entry instead of sharing (and overwriting) one slot.
         CALL localized_label(@domain_yaml, @concept, @language) INTO @_label
-        CALL concept_context(@domain_yaml, @concept) INTO @_context
+        CALL concept_context(@domain_yaml, @concept, @language) INTO @_context
         CALL section_params(@_params_json, @_context) INTO @_sec_params
         EVALUATE @skip_cache
             WHEN = "yes" THEN
@@ -335,7 +335,7 @@ DO
             -- the concept from its name (e.g. "meta_health" read as
             -- "metabolic health").
             CALL localized_label(@domain_yaml, @target, @language) INTO @_target_label
-            CALL concept_context(@domain_yaml, @target) INTO @_target_context
+            CALL concept_context(@domain_yaml, @target, @language) INTO @_target_context
             CALL prereq_labels(@domain_yaml, @target, @language) INTO @_target_prereqs
             CALL section_params(@_params_json, @_target_context) INTO @_payoff_params
             @_payoff_key := @target + "__payoff"

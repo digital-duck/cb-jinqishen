@@ -1,0 +1,138 @@
+domain: jinqishen_jing_food_ch03
+primitives:
+  dietary_fiber:
+    defines: >-
+      Dietary fiber: plant carbohydrates that human enzymes cannot digest, which reach the large
+      intestine largely intact (from Chapter 1).
+    labels:
+      en: Dietary Fiber
+      zh: 膳食纤维
+    tier: 0
+  gastrointestinal_tract:
+    defines: >-
+      The gastrointestinal tract, whose large intestine houses most gut microbes and whose walls sense
+      stretch and nutrients (from Chapter 2).
+    labels:
+      en: The Gastrointestinal Tract
+      zh: 消化道
+    tier: 0
+  gut_microbiome:
+    defines: >-
+      The gut microbiome: the trillions of microbes living mainly in the large intestine, which
+      ferment fiber and interact with digestion, immunity and metabolism.
+    labels:
+      en: The Gut Microbiome
+      zh: 肠道菌群
+    tier: 0
+  mastication:
+    defines: >-
+      Chewing, which breaks food down and sets the pace of a meal (from Chapter 2).
+    labels:
+      en: Chewing (Mastication)
+      zh: 咀嚼
+    tier: 0
+  sympathetic_parasympathetic_balance:
+    defines: >-
+      Sympathetic ('fight-or-flight') versus parasympathetic ('rest-and-digest') balance (from Chapter
+      2).
+    labels:
+      en: Sympathetic–Parasympathetic Balance
+      zh: 交感与副交感神经平衡
+    tier: 0
+  hpa_axis:
+    defines: >-
+      The HPA axis (hypothalamus–pituitary–adrenal): the hormonal stress system that ends in the
+      release of cortisol.
+    labels:
+      en: The HPA Axis
+      zh: HPA 轴（下丘脑-垂体-肾上腺轴）
+    tier: 0
+concepts:
+  gut_microbiome_axis:
+    defines: >-
+      The fiber–microbiome axis: gut bacteria ferment fiber into short-chain fatty acids such as
+      butyrate, which feed the cells lining the colon and take part in immune and metabolic signaling.
+      A varied, plant-rich diet supports this; many specific health claims about the microbiome are
+      still being tested.
+    labels:
+      en: Feeding the Gut Microbiome
+      zh: 膳食纤维与肠道菌群
+    composed_of:
+    - dietary_fiber
+    - gut_microbiome
+    - gastrointestinal_tract
+    tier: 1
+  satiety_signaling:
+    defines: >-
+      Satiety signaling: stretch receptors and gut hormones (e.g. CCK, GLP-1, PYY) tell the brain that
+      food is arriving. The signals build up over the course of a meal and after it, so a fast eater
+      can overshoot before feeling full.
+    labels:
+      en: Satiety Signaling
+      zh: 饱腹信号
+    composed_of:
+    - gastrointestinal_tract
+    - mastication
+    tier: 1
+  stress_and_digestion:
+    defines: >-
+      Stress and digestion: acute stress diverts blood from the gut and slows stomach emptying, while
+      often speeding up the colon — hence a knotted stomach or an urgent trip to the toilet before an
+      exam.
+    labels:
+      en: Stress and Digestion
+      zh: 压力与消化
+    notes:
+      zh: >-
+        可对照中医“肝气犯胃”“木克土”的说法：情绪不畅影响脾胃。说明这是另一套解释框架，两者描述的日常现象相近。
+    composed_of:
+    - sympathetic_parasympathetic_balance
+    - hpa_axis
+    - gastrointestinal_tract
+    tier: 1
+  gut_brain_axis:
+    defines: >-
+      The gut–brain axis: two-way communication between gut and brain through the vagus nerve,
+      hormones, immune signals and microbial products. The link itself is well established; how far
+      diet can change mood through it is still under study.
+    labels:
+      en: The Gut–Brain Axis
+      zh: 肠脑轴
+    composed_of:
+    - gut_microbiome_axis
+    - sympathetic_parasympathetic_balance
+    tier: 2
+  emotional_eating:
+    defines: >-
+      Emotional eating: eating to soothe stress, boredom or sadness rather than hunger, which
+      overrides satiety. TCM describes the related link between worry and poor digestion as
+      'overthinking harms the Spleen' (思伤脾). Loss of control over eating, or purging, calls for
+      professional help.
+    labels:
+      en: Emotional Eating
+      zh: 情绪化进食
+    notes:
+      zh: >-
+        《素问·阴阳应象大论》说脾“在志为思，思伤脾”。可举“心事重、没胃口”与“压力大、停不下嘴”两种相反表现。语气应体谅，不责备。
+    composed_of:
+    - satiety_signaling
+    - gut_brain_axis
+    - stress_and_digestion
+    tier: 3
+applications:
+  attuned_eating_practice:
+    defines: >-
+      Attuned eating: a daily practice of asking 'am I hungry, and for what?' before eating, pausing
+      mid-meal to notice fullness, telling hunger from emotion, and adding varied plant foods for the
+      gut microbes.
+    labels:
+      en: Attuned Eating
+      zh: 听懂饥饱
+    notes:
+      zh: >-
+        可引《千金要方·养性》的意思：善养性者先饥而食、先渴而饮，常使“饱中饥，饥中饱”，与现代的饥饱觉察相互参照。
+    needs:
+    - gut_microbiome_axis
+    - satiety_signaling
+    - emotional_eating
+    tier: 4

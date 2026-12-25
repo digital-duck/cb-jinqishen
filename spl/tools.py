@@ -409,7 +409,7 @@ def localized_label(domain_yaml: str, concept: str, language: str = "en") -> str
 
 
 @spl_tool
-def concept_context(domain_yaml: str, concept: str) -> str:
+def concept_context(domain_yaml: str, concept: str, language: str = "en") -> str:
     """Return the concept's own `defines` text from the domain graph, for use
     as write_section's "surrounding context" argument.
 
@@ -417,6 +417,9 @@ def concept_context(domain_yaml: str, concept: str) -> str:
     run first), across primitives/concepts/applications. Falls back to the
     bare concept id if the node or its `defines` field is missing, so a
     domain without rich definitions degrades gracefully rather than erroring.
+
+    A node may also carry `notes: {<lang>: ...}` — extra context appended only
+    when generating in that language (e.g. classical TCM sources for zh).
 
     This is also the hook an external pipeline (e.g. concept-book-press's
     publish pipeline) uses for cross-chapter concept reuse: it can annotate
@@ -430,6 +433,9 @@ def concept_context(domain_yaml: str, concept: str) -> str:
         node = (data.get(section) or {}).get(concept)
         if node:
             context = node.get("defines") or concept
+            note = (node.get("notes") or {}).get(language)
+            if note:
+                context += f"\n\nAdditional notes for this language edition: {note}"
             diagram = node.get("diagram")
             if diagram:
                 dtype = diagram.get("type", "auto")

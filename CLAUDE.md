@@ -16,8 +16,9 @@ pip install -r requirements-api.txt
 bash scripts/start-api.sh          # uvicorn, separate terminal
 npm run dev                         # Vite proxies /api → the backend
 
-# Sync domain content from SPL.py after regenerating graphs
-bash scripts/sync_from_spl.sh
+# Check chapter graphs, then batch-generate content (see scripts/README-test_gen.md)
+python scripts/check_chapters.py
+python scripts/batch_generate.py --domain <id> --level college --language zh --dry-run
 
 # Deploy to GitHub Pages
 npm run deploy       # builds dist/ and pushes to gh-pages branch
@@ -42,7 +43,9 @@ public/domains/{id}/
 
 `graph.yaml` node fields used by the frontend: `id`, `label`, `kind` (`primitive` nodes
 are excluded from the Generate dropdown), `tier`, `composed_of` (edges to prerequisite
-nodes).
+nodes). Optional `notes: {<lang>: text}` adds generation context for that language only
+(`concept_context()` in `spl/tools.py` appends it to `defines`). Chapter graphs are
+checked with `python scripts/check_chapters.py [graph.yaml ...]`.
 
 **Content levels** (learner progression, not tied to any specific school system):
 `intro` (basic) → `core` (expanded) → `college` (extensive) → `research` (advanced). A
@@ -166,11 +169,10 @@ from a specific external text (textbook, paper, corpus).
 
 ## Adding a new domain
 
-1. Add the domain ID and its default level to the `LEVEL_MAP` in
-   `scripts/sync_from_spl.sh`.
-2. Add an entry to `public/domains/catalog.json`.
-3. Run `bash scripts/sync_from_spl.sh` to copy files into `input/` and generate
-   `output/graph.html`.
+1. Write `public/domains/{id}/input/graph.yaml` and run `python scripts/check_chapters.py`.
+2. Add an entry (including `default_level`) to `public/domains/catalog.json`.
+3. Render `output/graph.html` with `scripts/concept_graph.py` (command in
+   `scripts/README-test_gen.md`). Every script is listed in `scripts/README.md`.
 
 ## i18n
 

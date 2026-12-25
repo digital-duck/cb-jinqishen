@@ -66,10 +66,10 @@ Vite proxies `/api` to the backend automatically in dev mode (see `vite.config.j
 
 1. Add the domain's directory under `public/domains/{id}/` with `input/graph.yaml`
    (see the graph schema in `CLAUDE.md`).
-2. Add the domain's default level to `LEVEL_MAP` in `scripts/sync_from_spl.sh`.
-3. Add an entry to `public/domains/catalog.json`.
-4. Run `bash scripts/sync_from_spl.sh` to generate `output/graph.html` and pull any
-   graph updates from SPL.py.
+2. Add an entry to `public/domains/catalog.json`.
+3. Check the graph, render `output/graph.html` and generate content: see
+   [scripts/README-test_gen.md](scripts/README-test_gen.md). All scripts are listed in
+   [scripts/README.md](scripts/README.md).
 
 ---
 
@@ -81,3 +81,9 @@ npm run deploy      # vite build && gh-pages -d dist --no-history --dotfiles
 
 The backend API is a local tool and is not deployed; static graph navigators and any
 pre-generated concept books are baked into the build.
+
+---
+
+## Acknowledgments
+
+This three-micro-book architecture (*Jing / Food*, *Qi / Form & Breath*, *Shen / Stillness & Chant*), East–West alchemy metaphor were developed in collaboration with Gemini, building on [cb-meta-health](https://github.com/digital-duck/cb-meta-health).

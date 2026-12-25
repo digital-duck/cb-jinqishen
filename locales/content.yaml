@@ -28,6 +28,48 @@
 _meta:
   source: en
 
-domains: {}
+domains:
+  jinqishen_jing_food_ch01:
+    name:
+      en: 'Food Ch1: What Food Becomes'
+      zh: 饮食 第一章：食物如何变成身体
+    description:
+      en: 'From nutrients to a meal: protein, carbohydrate, fat, micronutrients and fiber, seen beside the TCM idea that food replenishes essence (精), ending in the balanced plate.'
+      zh: 从营养素到一餐饭：蛋白质、碳水化合物、脂肪、微量营养素与膳食纤维，对照中医“饮食化精”之说，落到均衡餐盘。
+  jinqishen_jing_food_ch02:
+    name:
+      en: 'Food Ch2: The Digestive Engine'
+      zh: 饮食 第二章：脾胃与消化
+    description:
+      en: How a meal is digested — chewing, gut movement, blood flow, the liver — beside TCM's Spleen and Stomach, leading to eating as internal exercise.
+      zh: 一餐饭如何被消化：咀嚼、胃肠蠕动、血流与肝脏，对照中医的脾胃运化，归结为“饮食即内脏运动”。
+  jinqishen_jing_food_ch03:
+    name:
+      en: 'Food Ch3: The Inner Garden and Appetite'
+      zh: 饮食 第三章：肠道与饥饱
+    description:
+      en: Gut microbes, the gut–brain axis, fullness signals, stress and emotional eating, leading to a practice of listening to hunger.
+      zh: 肠道菌群、肠脑轴、饱腹信号、压力与情绪化进食，学会听懂饥饱。
+  jinqishen_jing_food_ch04:
+    name:
+      en: 'Food Ch4: Whole Food and Processed Food'
+      zh: 饮食 第四章：天然食物与加工食品
+    description:
+      en: 'From traditional processing to ultra-processed food, how to read a label, and the TCM view: the five grains, rich and greasy foods, and dampness.'
+      zh: 从传统加工到超加工食品，学会读标签；并从中医看五谷为养、肥甘厚味与湿浊。
+  jinqishen_jing_food_ch05:
+    name:
+      en: 'Food Ch5: Food as Medicine — Nourishing, Building Up, Therapy'
+      zh: 饮食 第五章：食养、食补与食疗
+    description:
+      en: 'TCM''s four natures and five flavors, food matched to constitution and season, and three uses of food: daily nourishing (食养), building up (食补) and therapy (食疗).'
+      zh: 四气五味、体质与时令，以及食物的三种用法：食养、食补、食疗；食疗不愈，然后命药。
+  jinqishen_jing_food_ch06:
+    name:
+      en: 'Food Ch6: Rhythm and Daily Practice'
+      zh: 饮食 第六章：节律与每日实践
+    description:
+      en: 'When and how to eat: meal timing, a calm start, stopping before full and a walk after, joined into one daily plan.'
+      zh: 什么时候吃、怎么吃：进餐时间、从容开始、七分饱、饭后缓行，合成每日饮食与培元方案。
 
 concepts: {}
