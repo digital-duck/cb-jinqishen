@@ -81,17 +81,20 @@ half an hour for the book.
 
 ## Models
 
+The output folder is the exact model id, so it always says which version wrote the pages.
+
 | `--llm` | Output folder |
 |---|---|
-| `claude_cli:claude-sonnet-5-5` | `sonnet` |
-| `claude_cli:claude-haiku-5-5` | `haiku` |
-| `claude_cli:claude-opus-5-5` | `opus` |
-| `claude_cli:claude-sonnet-5-6` | `sonnet-5-6` |
-| `claude_cli:claude-opus-5-6` | `opus-5-6` |
-| `ollama:gemma3`, `ollama:gemma4` | `gemma3`, `gemma4` |
+| `claude_cli:claude-sonnet-5-5` | `claude-sonnet-5-5` |
+| `claude_cli:claude-opus-5-6` | `claude-opus-5-6` |
+| `ollama:gemma4` | `gemma4` |
 
-Any other id gets a folder named after the full id, which the app's model menu does not list.
-Do not use `openrouter:` ids yet: the `/` in their names puts the output in the wrong folder.
+Folders made before this change used short names (`sonnet`, `opus-5-6`, ...). Rename them once, after
+any running batch has finished: `python scripts/rename_model_dirs.py --dry-run`, then without `--dry-run`.
+
+Compare two models page by page: `python scripts/compare_models.py claude-sonnet-5-5 claude-opus-5-6 [-v] [--cites]`.
+
+Ids the app's model menu does not list still get a folder, but only the menu's models can be picked in the UI.
 
 ## Cross-model evaluation
 
@@ -112,6 +115,18 @@ That is 85 calls per model. With time for only one, use `jinqishen_jing_food_ch0
 **1. Generate.** Do not edit the graphs between models, or the comparison is not fair. Chapters
 that already exist are skipped, so the 5.5 pages from a full book run are reused.
 
+
+```bash
+python scripts/batch_generate.py --level college --language zh,en \
+  --llm claude_cli:claude-opus-5-6 \
+  --domain jinqishen_jing_food_ch02,jinqishen_jing_food_ch05,jinqishen_qi_breath_form_ch04,jinqishen_shen_mind_ch06
+
+
+# compare
+python scripts/compare_models.py claude-sonnet-5-5 claude-opus-5-6
+```
+
+
 ```bash
 for llm in claude-sonnet-5-5 claude-opus-5-5 claude-sonnet-5-6 claude-opus-5-6; do
   python scripts/batch_generate.py --level college --language zh --llm claude_cli:$llm \
@@ -127,7 +142,7 @@ the likeliest to be invented.
 
 ```bash
 CH=jinqishen_jing_food_ch05; V=college.zh
-for m in sonnet opus sonnet-5-6 opus-5-6; do
+for m in claude-sonnet-5-5 claude-opus-5-5 claude-sonnet-5-6 claude-opus-5-6; do
   d=public/domains/$CH/output/$V/$m/html; [ -d "$d" ] || continue
   echo "== $m: $(ls $d/concept_*.html | wc -l) pages, $(cat $d/concept_*.html | sed 's/<[^>]*>//g' | wc -m) characters"
   comm -23 <(grep -hoE '《[^》]+》' $d/concept_*.html | sort -u) \

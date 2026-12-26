@@ -18,11 +18,12 @@ const _TOC_KIND_TAG = {
 const MODELS = [
   { value: 'gemma3', label: 'gemma3 (Ollama)' },
   { value: 'gemma4', label: 'gemma4 (Ollama)' },
-  { value: 'sonnet', label: 'sonnet (Claude)' },
-  { value: 'haiku', label: 'haiku (Claude)' },
-  { value: 'opus', label: 'opus (Claude)' },
-  { value: 'sonnet-5-6', label: 'sonnet 5.6 (Claude)' },
-  { value: 'opus-5-6', label: 'opus 5.6 (Claude)' },
+  // value = output folder name = exact model id (version included)
+  { value: 'claude-sonnet-5-5', label: 'sonnet 5.5 (Claude)' },
+  { value: 'claude-haiku-5-5', label: 'haiku 5.5 (Claude)' },
+  { value: 'claude-opus-5-5', label: 'opus 5.5 (Claude)' },
+  { value: 'claude-sonnet-5-6', label: 'sonnet 5.6 (Claude)' },
+  { value: 'claude-opus-5-6', label: 'opus 5.6 (Claude)' },
 ]
 
 function makeSelect(options, current, cls, titleKey) {
@@ -67,10 +68,10 @@ export function ContentPanel(domain, { level = 'intro', lang = 'en', graphViewer
 
   const conceptIndex = new Map()
   _fillConceptIndex(conceptIndex, domain)
-  // 'sonnet' matches api/config.py's default_model — the dropdown always
+  // 'claude-sonnet-5-5' matches api/config.py's default_model — the dropdown always
   // reflects a real, generatable model, never an empty '' that displays as
   // "— default —" but isn't a value the backend/catalog actually recognizes.
-  const state = { model: 'sonnet', level, lang }
+  const state = { model: 'claude-sonnet-5-5', level, lang }
   // anchorNode: the node clicked in the *graph* — defines the TOC's scope
   // (its prerequisite path) and stays fixed while browsing the TOC.
   // displayNode: whichever node's content is currently shown — starts equal

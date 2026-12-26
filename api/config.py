@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     spl_dir: Path = Path.home() / "projects/digital-duck/SPL.py"
     public_domains: Path = _REPO_ROOT / "public" / "domains"
     llm: str = "claude_cli:claude-sonnet-5"
-    default_model: str = "sonnet"
+    default_model: str = "claude-sonnet-5-5"
     spl_while_max_iter: int = 50
     spl_max_llm_calls: int = 50
 

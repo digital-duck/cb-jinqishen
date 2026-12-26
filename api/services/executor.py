@@ -48,11 +48,12 @@ def _resolve_spl3() -> str:
 _MODEL_TO_LLM: dict[str, str] = {
     "gemma3":  "ollama:gemma3",
     "gemma4":  "ollama:gemma4",
-    "sonnet":  "claude_cli:claude-sonnet-5",
-    "haiku":   "claude_cli:claude-haiku-4-5-20251001",
-    "opus":    "claude_cli:claude-opus-4-8",
-    "sonnet-5-6": "claude_cli:claude-sonnet-5-6",
-    "opus-5-6":   "claude_cli:claude-opus-5-6",
+    # Folder name == exact model id, so a folder says which version wrote it.
+    "claude-sonnet-5-5": "claude_cli:claude-sonnet-5-5",
+    "claude-haiku-5-5":  "claude_cli:claude-haiku-5-5",
+    "claude-opus-5-5":   "claude_cli:claude-opus-5-5",
+    "claude-sonnet-5-6": "claude_cli:claude-sonnet-5-6",
+    "claude-opus-5-6":   "claude_cli:claude-opus-5-6",
 }
 
 # SPL.py's own adapters (spl/adapters/{anthropic,openai,google,openrouter}.py)
@@ -71,7 +72,8 @@ async def stream_generate(
     skip_cache: bool = False,
 ):
     spl_dir: Path = settings.spl_dir
-    llm = _MODEL_TO_LLM.get(model, settings.llm)
+    llm = _MODEL_TO_LLM.get(model) or (
+        f"claude_cli:{model}" if model.startswith("claude-") else settings.llm)
     output_dir = settings.public_domains / domain_id / "output" / f"{level}.{language}" / model / "html"
     output_dir.mkdir(parents=True, exist_ok=True)
 
