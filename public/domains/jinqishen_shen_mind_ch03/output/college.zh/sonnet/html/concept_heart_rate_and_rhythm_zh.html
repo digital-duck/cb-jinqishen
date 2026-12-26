@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>心率与心律 | Jinqishen Shen Mind Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="心率与心律">心率与心律</h2>
+<p><strong>心率</strong>是心脏每分钟搏动的次数，单位是次/分（bpm）。<strong>心律</strong>指心跳的节律，即相邻两次心跳之间的间隔是否规则、起搏点在哪里。</p>
+<p>心脏有自己的起搏点：右心房上部的<strong>窦房结</strong>。它的细胞能自发地周期性放电，不依赖大脑发出指令。这个电信号传到心房和心室，引起心肌依次收缩。正常心律由窦房结发起，称为<strong>窦性心律</strong>。</p>
+<p>神经系统负责调节这个基础节拍：</p>
+<ul><li><strong>交感神经</strong>兴奋（运动、紧张、失血）：释放去甲肾上腺素，心率加快。</li><li><strong>副交感神经</strong>（迷走神经）兴奋（休息、睡眠）：释放乙酰胆碱，心率减慢。</li></ul>
+<p>安静时迷走神经的作用占优势。窦房结自身的放电频率约为 100 次/分，而健康成年人的静息心率通常为 60–100 次/分，原因就在于此。训练有素的耐力运动员静息心率可低于 60 次/分，这通常是正常的适应性表现。</p>
+<p>健康的静息心跳并不是严格匀速的。相邻两次心跳的间隔会有几十毫秒的波动，这称为<strong>心率变异性</strong>。吸气时心率略升，呼气时略降，这种变化称为呼吸性窦性心律不齐，在年轻人中很常见，属于正常现象。心率变异性较大，通常说明自主神经调节灵活。</p>
+<h3 id="例题">例题</h3>
+<p>在 15 秒内数到脉搏 20 次，求心率。</p>
+$$
+\text{心率} = \frac{20\ \text{次}}{15\ \text{s}} \times 60\ \text{s/min} = 80\ \text{次/分}
+$$
+<p>再换一个角度：若相邻两次心跳间隔（RR 间期）为 0.75 s，则</p>
+$$
+\text{心率} = \frac{60\ \text{s/min}}{0.75\ \text{s}} = 80\ \text{次/分}
+$$
+<p>两种算法一致。</p>
+<h3 id="应用-判断心率与心律">应用：判断心率与心律</h3>
+<p>下表可帮助你对测量结果做初步判断（仅作参考，不能代替诊断）：</p>
+<table class="cb-table"><thead><tr><th>情况</th><th>心率</th><th>常见解释</th></tr></thead><tbody><tr><td>静息，成年人</td><td>60–100 次/分</td><td>正常范围</td></tr><tr><td>静息，< 60 次/分</td><td>偏慢</td><td>运动员常见；若伴头晕、晕厥需就医</td></tr><tr><td>静息，> 100 次/分</td><td>偏快</td><td>发热、焦虑、咖啡因、贫血等；持续出现需检查</td></tr><tr><td>间隔忽长忽短且毫无规律</td><td>不定</td><td>可能是心房颤动，需心电图确认</td></tr></tbody></table>
+<p><strong>问题</strong>：某人静息脉搏每分钟 52 次，没有不适，每周跑步 5 次。是否需要担心？</p>
+<p><strong>分析</strong>：心率低于 60 次/分，但此人有规律的耐力训练，且无症状。这符合运动员心脏的特点：每搏输出量增大，迷走神经张力升高，所以较慢的心率就能满足需要。通常无需担心。如果同样的心率出现在不运动的人身上，并伴有乏力、头晕或晕厥，就应做心电图检查。</p>
+<p><strong>要点</strong>：测心率时要同时留意节律。有轻微的、随呼吸变化的不齐通常是正常的。毫无规律的忽快忽慢，或伴胸闷、晕厥的心律改变，则需要就医。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch3: Breath and Heart (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

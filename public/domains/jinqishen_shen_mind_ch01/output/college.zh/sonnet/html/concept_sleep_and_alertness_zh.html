@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>睡眠与清醒 | Jinqishen Shen Mind Ch01</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="睡眠与清醒">睡眠与清醒</h2>
+<p><strong>定义。</strong> 睡眠是大脑和身体周期性进入的一种可逆的低反应状态,清醒则是能够集中注意、作出反应的状态。成年人一夜的睡眠由若干个约 90 分钟的周期组成,每个周期包括浅睡、深睡和快速眼动睡眠。深睡有助于身体恢复,快速眼动睡眠与情绪调节和记忆整合有关。多数成年人每晚需要约 7 小时或更多的睡眠,而且入睡与起床时间越规律,白天越容易保持清醒。</p>
+<p>睡眠不足的影响很具体:</p>
+<table class="cb-table"><thead><tr><th>方面</th><th>睡眠不足时的常见表现</th></tr></thead><tbody><tr><td>注意力</td><td>反应变慢,容易走神,驾驶和操作中失误增多</td></tr><tr><td>情绪</td><td>易怒、焦虑,对压力更敏感</td></tr><tr><td>记忆</td><td>新学内容巩固变差,第二天更容易遗忘</td></tr></tbody></table>
+<p><strong>例题。</strong> 小林每天早上 6:30 起床。他想保证 7.5 小时睡眠,并且入睡前大约需要 15 分钟才能睡着。他最晚应在几点上床?</p>
+<ol><li>需要的睡眠时间:7.5 小时,即 7 小时 30 分钟。</li><li>6:30 往前推 7 小时 30 分钟,得到 23:00,这是最晚的入睡时间。</li><li>再减去入睡前的 15 分钟,最晚应在 22:45 上床。</li></ol>
+<p>检验周期:7.5 小时 = 450 分钟,恰好是 5 个 90 分钟的周期:</p>
+$$5 \times 90 = 450 \text{ 分钟}$$
+<p>这样安排,醒来时较可能处在周期之间,而不是深睡中间,起床时会更清醒。</p>
+<p><strong>问题解决应用。</strong> 小林一周中有 5 个工作日只睡 6 小时,周末再补觉,这样算不算"睡够了"?</p>
+<p>先算亏欠。每晚少睡 1.5 小时,5 晚共少睡:</p>
+$$5 \times 1.5 = 7.5 \text{ 小时}$$
+<p>周末补觉能缓解一部分困倦,但是工作日里的注意力下降、情绪波动和记忆巩固不足已经发生,补觉并不能完全抵消。周末晚睡晚起还会让生物钟后移,周一更难早起。更好的办法是:</p>
+<ul><li>每天固定起床时间,周末与工作日相差不超过 1 小时。</li><li>睡前 1 小时调暗灯光,减少手机屏幕的刺激。</li><li>下午较晚的时间不再喝咖啡和浓茶,因为咖啡因在体内的作用可持续数小时。</li><li>如果白天仍然持续困倦,或者有严重的打鼾、夜间憋醒,应去看医生,排除睡眠呼吸暂停等睡眠障碍。</li></ul>
+<p>在 TCM 中,人们也强调"子时前入睡"。就现代睡眠研究而言,更有证据支持的是睡眠时间足够、作息规律,并不存在某个必须入睡的"钟点"。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch1: What Is Shen? (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

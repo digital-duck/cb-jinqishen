@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>证据质量的判断 | Jinqishen Qi Breath Form Ch06</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="证据质量的判断">证据质量的判断</h2>
+<p><strong>证据质量</strong>指一项研究结论有多可信：同样写着"有效"，来自严谨大样本试验的结论，与来自几十人的小研究的结论，分量并不相同。判断时，主要看三个问题：样本够不够大，有没有盲法，对照组是什么。</p>
+<h3 id="三个常见的-夸大-来源">三个常见的"夸大"来源</h3>
+<table class="cb-table"><thead><tr><th>设计缺陷</th><th>为什么会夸大疗效</th></tr></thead><tbody><tr><td>样本很小</td><td>偶然波动影响大，容易碰巧得到"显著"差异，重复时常常消失</td></tr><tr><td>没有盲法</td><td>受试者知道自己用了什么，期望和安慰剂效应会改变主观症状；评估者知道分组，会不自觉地偏向治疗组</td></tr><tr><td>只与"什么都不做"比较</td><td>任何被关注、被照料的干预都会带来改善，无法区分真正的作用与心理和关注的作用</td></tr></tbody></table>
+<p>此外，许多慢性疼痛、疲劳、失眠等症状本来就会自行起伏，在最差的时候入组，之后"好转"可能只是回归平均。</p>
+<h3 id="综述的局限">综述的局限</h3>
+<p>系统综述和荟萃分析把许多试验合并起来，看上去更有力，但它<strong>只能和其中的试验一样好</strong>。如果纳入的都是小样本、无盲法的试验，合并后得到的是一个更精确、却同样偏高的结果。"垃圾进，垃圾出"是对此的常用概括。</p>
+<h3 id="例题">例题</h3>
+<p>某研究报告：针灸组 20 人、等待组 20 人，8 周后针灸组的腰痛评分平均下降 3 分，等待组下降 0.5 分。研究者未使用盲法，结论是"针灸显著缓解腰痛"。请评估这一结论。</p>
+<p><strong>解：</strong></p>
+<ol><li>样本：每组仅 20 人，结果不稳定。</li><li>盲法：受试者明知自己在接受针灸，疼痛评分是主观报告，容易受期望影响。</li><li>对照：等待组什么都没做，差异里包含了关注、期望和安慰剂效应，不能全部归于针灸本身。</li></ol>
+<p>结论：这项研究只能说明"接受针灸并被关注的人，自觉疼痛下降更多"，不足以证明针灸本身有效。更可信的设计是：样本更大，用假针灸（如非穴位浅刺）作对照，并让评估者不知道分组。</p>
+<h3 id="问题解决-读到一项健康宣称时的检查清单">问题解决：读到一项健康宣称时的检查清单</h3>
+<ol><li>是人体试验，还是细胞或动物实验？</li><li>每组有多少人？几十人以下需谨慎。</li><li>是否随机分组？是否对受试者和评估者设盲？</li><li>对照是安慰剂或标准治疗，还是"什么都不做"？</li><li>如果是综述，纳入的试验本身质量如何？</li><li>结果是客观指标（血压、血糖、骨折率），还是主观评分？</li></ol>
+<p>每多一项"否"，就应把结论的可信度下调一档。证据弱，并不等于疗法无效，只表示目前还不能下结论；需要的是设计更好的研究，而不是更多同样质量的小试验。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Breath Ch6: Daily Practice (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

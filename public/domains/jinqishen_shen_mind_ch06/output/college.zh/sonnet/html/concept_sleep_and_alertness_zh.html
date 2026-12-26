@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>睡眠与清醒 | Jinqishen Shen Mind Ch06</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="睡眠与清醒">睡眠与清醒</h2>
+<p><strong>定义。</strong> 睡眠是一种可逆的、周期性的意识降低状态，身体借此进行修复，大脑借此整理信息。清醒度（警觉性）是指你保持注意力、对外界做出及时反应的能力。研究反复发现：注意力和情绪的稳定，依赖于<strong>足够且规律</strong>的睡眠。"足够"指时长，"规律"指入睡和起床的时间大致固定。</p>
+<p>成年人通常需要每晚 7–9 小时睡眠，青少年约 8–10 小时。一夜睡眠分为若干个约 90 分钟的周期，每个周期包含浅睡、深睡和快速眼动睡眠（REM）。深睡主要帮助身体恢复，REM 睡眠与记忆整合和情绪调节有关。</p>
+<p>睡眠由两种机制共同调控：</p>
+<table class="cb-table"><thead><tr><th>机制</th><th>作用</th><th>受什么影响</th></tr></thead><tbody><tr><td>睡眠压力</td><td>清醒越久，困意越强</td><td>清醒时间、咖啡因（会暂时掩盖困意）</td></tr><tr><td>生物钟</td><td>约 24 小时的节律，决定一天中何时清醒</td><td>光照、作息时间</td></tr></tbody></table>
+<p><strong>入睡的时间安排。</strong> 睡眠周期约 90 分钟，所以从起床时间往前推，能算出合适的入睡时间。</p>
+<p><strong>worked example：</strong> 小林早上 6:30 起床，想睡 5 个完整周期。</p>
+<ul><li>5 个周期的总时长：$5 \times 90 = 450$ 分钟，即 7.5 小时。</li><li>再加上约 15 分钟的入睡时间。</li><li>入睡时间：6:30 往前推 7.5 小时是 23:00，再提前 15 分钟，就是 22:45 上床。</li></ul>
+<p>如果小林只睡 4 个周期（6 小时），白天的注意力和情绪就容易下滑。</p>
+<p><strong>问题求解应用。</strong> 小王是高三学生，平时 23:30 睡、6:30 起，周末则 2:00 睡、11:00 起，周一上课总犯困。请分析原因并提出调整方案。</p>
+<ol><li><strong>找原因。</strong> 周末入睡时间比平日晚 2.5 小时，起床晚 4.5 小时。生物钟被推迟，周一早晨按旧作息起床时，身体仍处在"夜间"状态，这常被称为"社交时差"。</li><li><strong>算睡眠债。</strong> 平日每晚睡约 7 小时（含入睡时间），低于青少年建议的 8 小时以上，一周累积约 5 小时以上的缺口。周末补觉只能部分偿还，还会拖乱节律。</li><li><strong>定方案。</strong><ul><li>周末起床时间与平日相差不超过 1 小时。</li><li>平日把入睡时间提前到 22:45，凑足 5 个周期。</li><li>起床后尽快接触自然光，帮生物钟校准。</li><li>午后（约 14:00 之后）避免咖啡因，因为它的作用可持续数小时。</li><li>如需午睡，控制在 20–30 分钟，以免进入深睡后醒来更昏沉。</li></ul></li></ol>
+<p><strong>自我检验：</strong> 如果你在安静环境中很容易打瞌睡，或必须靠咖啡因才能撑过上午，说明睡眠可能不足。可以先固定作息两周，再观察白天的注意力和情绪有没有改善。如果调整后仍持续嗜睡、夜间打鼾并伴有憋醒，应就医排查睡眠障碍。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch6: Heaven and Human as One (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

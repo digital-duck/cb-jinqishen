@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interoception | Jinqishen Shen Mind Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="interoception">Interoception</h2>
+<p><strong>Interoception</strong> is the nervous system's sensing and interpretation of signals from inside the body. Examples include heartbeat, breathing, hunger, thirst, bladder fullness, muscle tension, and gut sensations. Exteroception senses the outside world, and proprioception senses limb position and movement. Interoception reports on the body's internal state. Receptors in the heart, lungs, gut, blood vessels, and skin send signals through the vagus nerve and spinal pathways to the brainstem and insula. The insula is a cortical region central to awareness of bodily states.</p>
+<p>Interoception covers both the signal and how well you read it. Researchers separate three dimensions:</p>
+<table class="cb-table"><thead><tr><th>Dimension</th><th>Question it answers</th><th>Typical measure</th></tr></thead><tbody><tr><td>Accuracy</td><td>How correctly do you detect a signal?</td><td>Heartbeat counting task</td></tr><tr><td>Sensibility</td><td>How much do you believe you notice?</td><td>Self-report questionnaire</td></tr><tr><td>Awareness</td><td>How well does your confidence match your accuracy?</td><td>Comparing the two</td></tr></tbody></table>
+<h3 id="worked-example-heartbeat-counting">Worked example: heartbeat counting</h3>
+<p>In the classic heartbeat counting task, a person silently counts their heartbeats over a set interval, without feeling for a pulse. A sensor records the true count. Accuracy is scored as:</p>
+$$\text{accuracy} = 1 - \frac{|\text{recorded} - \text{counted}|}{\text{recorded}}$$
+<p>Suppose a sensor records 60 beats in a 45-second window, and the participant counts 48.</p>
+$$\text{accuracy} = 1 - \frac{|60 - 48|}{60} = 1 - 0.2 = 0.8$$
+<p>A score of 1 is perfect. Scores in the 0.8 range are fairly good. Many people score much lower. Some undercount, and some count the heartbeat they expect rather than the one they feel.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>Suppose a student notices a racing heart before an exam. Resting heart rate is typically 60–100 beats per minute. A rate of 110 bpm sits above that range and may reflect anxiety, caffeine, or poor sleep. The student can use interoception to solve a practical problem:</p>
+<ol><li><strong>Detect:</strong> Notice the pounding chest, shallow breath, and clenched jaw.</li><li><strong>Label:</strong> Name the state precisely, such as "my heart rate is up and my shoulders are tight," rather than "I'm panicking."</li><li><strong>Test:</strong> Take the pulse at the wrist for 15 seconds and multiply by 4. A count of 27 gives $27 \times 4 = 108$ bpm.</li><li><strong>Act:</strong> Slow the breath, for example by exhaling longer than inhaling, and recheck after two minutes.</li></ol>
+<p>The measurement in step 3 matters because interoceptive accuracy varies from person to person. A person may feel their heart racing when it is not, or may miss a rise that is real. Checking against a measured value corrects the perception, and over time it helps you calibrate it.</p>
+<p>Interoception also feeds into decisions about eating, drinking, rest, and exercise. Research links differences in interoceptive accuracy to anxiety, eating disorders, and emotional awareness. The causal relationships are still being studied. Interoception can be practiced and improved through body-scan exercises, paced breathing, and comparing felt sensations with measured values. When a symptom persists or worries you, such as chest pain, treat it as a reason to seek medical evaluation. Do not try to settle it by introspection alone.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch2: Emotion and the Restless Mind (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

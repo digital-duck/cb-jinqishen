@@ -21,7 +21,7 @@ BOOK=jinqishen_shen_mind_ch01-jinqishen_shen_mind_ch06
 python scripts/check_chapters.py
 ```
 
-**2. Render `graph.html`**, which the app needs to show a chapter. Repeat after editing a graph.
+**2. Render `graph.html`**, which the app needs to show a chapter. Repeat after editing a graph. (`batch_generate.py` now renders any missing one automatically; this loop is still needed after graph edits.)
 
 ```bash
 for d in public/domains/jinqishen_jing_food_ch*/; do

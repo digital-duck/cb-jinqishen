@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Breathing Mechanics | Jinqishen Shen Mind Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="breathing-mechanics">Breathing Mechanics</h2>
+<p><strong>Definition.</strong> Breathing mechanics (also called pulmonary ventilation) is the process by which muscles change the volume of the chest cavity so that air moves into and out of the lungs. The lungs contain no muscle of their own, so they cannot pump air. Instead, they follow the chest wall. Air always flows from higher pressure to lower pressure, so any change in chest volume that changes the pressure inside the lungs will move air.</p>
+<p><strong>Inhalation.</strong> At rest, the main muscle is the <strong>diaphragm</strong>, a dome-shaped sheet beneath the lungs. When it contracts, it flattens and moves downward. At the same time, the <strong>external intercostal muscles</strong> between the ribs lift the ribs up and outward. Both actions enlarge the chest cavity. A larger volume lowers the pressure in the lungs slightly below atmospheric pressure, and air flows in.</p>
+<p><strong>Exhalation.</strong> Quiet exhalation is passive. The muscles relax, and the elastic lungs and chest wall recoil to their smaller resting volume. This raises the pressure in the lungs slightly above atmospheric pressure, and air flows out. During exercise or forced breathing, the <strong>internal intercostals</strong> and the abdominal muscles contract to push air out faster.</p>
+<p>The relationship behind this is Boyle's law: at constant temperature, the pressure of a gas varies inversely with its volume.</p>
+$$P_1 V_1 = P_2 V_2$$
+<table class="cb-table"><thead><tr><th>Phase</th><th>Diaphragm</th><th>Ribs</th><th>Chest volume</th><th>Lung pressure</th><th>Air flow</th></tr></thead><tbody><tr><td>Inhale</td><td>Contracts, flattens</td><td>Up and out</td><td>Increases</td><td>Falls below atmospheric</td><td>In</td></tr><tr><td>Exhale (rest)</td><td>Relaxes, domes up</td><td>Down and in</td><td>Decreases</td><td>Rises above atmospheric</td><td>Out</td></tr></tbody></table>
+<p><strong>Worked example.</strong> Atmospheric pressure is about 760 mmHg. Suppose the lungs hold 2.50 L at the end of a quiet exhalation, when lung pressure equals 760 mmHg. The diaphragm and rib muscles then expand the lungs to 3.00 L. What is the new pressure?</p>
+$$P_2 = \frac{P_1 V_1}{V_2} = \frac{760 \times 2.50}{3.00} \approx 633 \text{ mmHg}$$
+<p>This simple calculation overstates the effect. A real breath draws in air so quickly that the pressure never falls this far. In reality, lung pressure drops only about 1 to 3 mmHg below atmospheric, which is enough to move air. The calculation still shows the direction of the change: a larger volume gives a lower pressure.</p>
+<p><strong>Problem-solving application.</strong> Mechanics explains several clinical situations:</p>
+<ol><li><em>A collapsed lung (pneumothorax).</em> A chest wound lets air enter the sealed space around the lung. The lung can no longer follow the chest wall, so the muscles may move normally while that lung barely inflates.</li><li><em>Spinal injury high in the neck.</em> The nerve to the diaphragm (the phrenic nerve) leaves the spinal cord in the neck, at the C3 to C5 levels. An injury above that point stops the diaphragm from contracting, and the person needs a ventilator.</li><li><em>Exercise.</em> During exercise, accessory muscles in the neck and chest raise the ribs further, and the abdominal muscles make exhalation active. This is why you can feel your abdomen working during hard breathing.</li></ol>
+<p><strong>Check yourself.</strong> If the chest volume were fixed, as it is when the ribs are tightly bound, what would you predict for airflow, even if the diaphragm kept contracting? (Hint: the answer depends on how much the diaphragm can still change the volume.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch3: Breath and Heart (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

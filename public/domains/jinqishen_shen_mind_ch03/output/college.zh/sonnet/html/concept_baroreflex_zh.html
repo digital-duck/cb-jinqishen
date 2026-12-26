@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>压力感受性反射 | Jinqishen Shen Mind Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="压力感受性反射">压力感受性反射</h2>
+<p><strong>压力感受性反射</strong>（baroreflex）是身体维持血压稳定的快速负反馈机制。主动脉弓和颈动脉窦的血管壁中有牵张感受器，血压升高时血管被拉伸，感受器向脑干发放的信号增多。脑干随即增强迷走神经（副交感）的作用、减弱交感神经的作用，于是心率下降、血管舒张，血压回落。血压降低时，过程相反。</p>
+<p>这个反射有一个关键特点：<strong>存在延迟</strong>。从血压变化到心率调整，约需 5 秒左右。反馈加上延迟，就会形成自然的振荡，像推秋千时每次推的时机总要晚一点。血压与心率因此以大约 10 秒为周期（约 0.1 Hz）轻微起伏。</p>
+<h3 id="例题">例题</h3>
+<p>一个人安静坐着，平均心率 70 次/分，血压在小幅波动。</p>
+<ol><li>反射的振荡周期约为 10 秒，每分钟的振荡次数为：</li></ol>
+$$
+\frac{60\ \text{s}}{10\ \text{s}} = 6\ \text{次/分}
+$$
+<ol><li>呼吸本身也会通过其他途径使心率起伏：吸气时心率加快，呼气时减慢。这种现象称为呼吸性窦性心律不齐。</li><li>如果呼吸频率恰为 6 次/分，每次呼吸周期也是 10 秒，呼吸引起的心率起伏就与压力反射的振荡<strong>同步</strong>，两者叠加、互相增强。</li></ol>
+<p>测量显示，随意呼吸时，心率在吸气与呼气之间的差异约为 $\pm 3$ 次/分；以 6 次/分呼吸时，这个幅度可明显增大，常见达到 $\pm 8$ 至 $\pm 10$ 次/分。</p>
+<h3 id="问题求解应用">问题求解应用</h3>
+<p><strong>问题</strong>：某同学想用呼吸节律训练压力反射，每次呼吸要吸气 4 秒、呼气 6 秒。这样的节律是否合适？每分钟呼吸几次？</p>
+<p><strong>解</strong>：一次呼吸周期为 $4 + 6 = 10$ 秒，每分钟 $\frac{60}{10} = 6$ 次，正好落在反射的共振频率附近。呼气略长于吸气，也符合迷走神经在呼气时作用更强的特点。</p>
+<p><strong>如何检验效果</strong>：用心率带或手表记录逐搏心率，比较随意呼吸与节律呼吸各 5 分钟的心率最高值与最低值之差。若节律呼吸时差值明显变大，说明起伏被放大了。</p>
+<p><strong>注意</strong>：每个人的共振频率略有差异，通常在 4.5～7 次/分之间，身高较高者往往偏慢。可以在这一范围内试几个频率，选择心率起伏最大的一个。</p>
+<p>这种做法常称为共振频率呼吸，已有一些研究把它用于缓解焦虑和辅助降压，但效果大小因人而异，不能代替药物治疗。若有心律失常或正在服用降压药，应先咨询医生。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch3: Breath and Heart (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>
