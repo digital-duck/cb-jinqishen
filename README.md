@@ -100,6 +100,19 @@ deployed. The published address is **https://digital-duck.github.io/cb-jinqishen
 To look at the build before publishing: `npm run build && npm run preview`, and open the
 address it prints (it includes the `/cb-jinqishen/` path).
 
+### Read on a phone
+
+Open the published site on the phone (the dev server will not do: offline reading needs HTTPS).
+
+1. **Install.** Chrome: menu **⋮** → **Add to Home screen** → **Install**. Samsung Internet: menu **☰** →
+   **Add page to** → **Home screen**, or the install icon in the address bar. Menu names vary a little by version.
+2. **Go offline.** Open the app from its icon and tap **Download for offline** on the home page. If it stops, tap
+   **Continue download**. After publishing changes, tap **Update offline copy**.
+3. **Proofread.** On a page, tap **Note** and type the correction. **Export notes** on the home page shares all of them;
+   see "Proofreading on a phone" in `scripts/README-test_gen.md`. Notes stay on that phone until you export them.
+
+Online, pages always show the latest published text. A new version of the app itself appears the second time you open it.
+
 ### One-time setup (first deploy only)
 
 Do this once, after the first `npm run deploy` has created the `gh-pages` branch:

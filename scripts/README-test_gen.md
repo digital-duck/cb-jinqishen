@@ -168,6 +168,28 @@ opinion: models can favor their own style.
 **4. Decide.** Compare average scores and run time. A model that wins on one chapter type only
 can be used for that type; the app shows whichever variants exist.
 
+## Proofreading on a phone
+
+Notes written in the phone layout are exported as Markdown (see "Read on a phone" in `README.md`):
+
+```
+## Food Ch5: Food as Medicine — Nourishing, Building Up, Therapy (jinqishen_jing_food_ch05)
+
+### 食疗 (food_therapy_shiliao)
+
+- Version: college, zh, claude-sonnet-5-5
+- Page: public/domains/jinqishen_jing_food_ch05/output/college.zh/claude-sonnet-5-5/html/concept_food_therapy_shiliao_zh.html
+
+> 第二段“食疗”应为“食养”。
+```
+
+For each note:
+
+1. Find the node by its id (in brackets) in `public/domains/<chapter id>/input/graph.yaml` and correct its `defines` or
+   `notes`. Editing only the HTML page works until the page is next regenerated.
+2. Regenerate that chapter, language and model with `--no-skip-existing`; only changed sections call the LLM.
+3. Read the page again, then publish with `npm run deploy`.
+
 ## Output
 
 ```

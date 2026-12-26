@@ -22,6 +22,9 @@ python scripts/batch_generate.py --domain <id> --level college --language zh --d
 
 # Deploy to GitHub Pages
 npm run deploy       # builds dist/ and pushes to gh-pages branch
+
+# Check the phone layout, offline reading and notes (builds first)
+npm run test:mobile
 ```
 
 ## Architecture
@@ -129,6 +132,19 @@ ignored). Both `api/services/executor.py` (the web UI) and `scripts/batch_genera
 book/concept HTML files are committed into `public/domains/` and included in the
 `dist/` build.
 
+**Phone layout:** `lib/narrow.js` is the only definition of the breakpoint; it sets `cb-narrow` on
+`<html>`, which CSS and components key off. `Domain.js` shows one view at a time through
+`data-view` (`graph`/`read`/`path`) while all panes stay mounted. `GraphViewer.js` wraps tiers into
+short rows; `ContentPanel.js` adds learning-order navigation and `NoteEditor.js`. Mark controls that
+need the backend with `cb-author-only`, and phone-only elements with `cb-narrow-only`.
+
+**Offline and build step:** `scripts/vite-site.mjs` runs at the end of `vite build`. It copies
+MathJax, Mermaid and vis-network into `dist/vendor/`, points the pages in `dist/domains/` at them
+(sources under `public/domains/` keep their CDN tags), fails if a page still loads a script from
+another site, and writes `dist/sw.js` from `src/sw.js`. The service worker serves the app from its
+saved copy and `domains/` network-first; `lib/offline.js` downloads everything into the same cache.
+Cache and `localStorage` names must include the base path: all sites on one github.io host share them.
+
 ## Iframe ↔ parent event protocol
 
 `GraphViewer.js` bridges the iframe (`graph.html`) and the parent app via custom events
@@ -137,6 +153,8 @@ on `window`:
   `{id, label, kind, tier}`.
 - `cb:nodeSelected` — dispatched when a user clicks a node. `detail.nodeId` and
   `detail.node` (full node object from `nodeIndex`).
+- `cb:readRequested` — a Path entry was tapped; the phone layout switches to the Read view.
+- `cb:narrowChanged` — the screen crossed the phone/desktop boundary.
 
 ## Key data shapes
 
