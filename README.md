@@ -75,12 +75,64 @@ Vite proxies `/api` to the backend automatically in dev mode (see `vite.config.j
 
 ## Deployment (GitHub Pages)
 
+The site is static: the Vite build in `dist/` holds the pages, the graph navigators and every
+pre-generated concept book under `public/domains/`. The backend API is a local tool and is not
+deployed. The published address is **https://digital-duck.github.io/cb-jinqishen/**.
+
+### Publish (every time)
+
+1. **Commit the content first.** The build reads your working folder, not git, so uncommitted
+   (even half-written) books in `public/domains/` would be published. Check with `git status`.
+2. **Build and push to the `gh-pages` branch:**
+
+   ```bash
+   npm install         # once, or after package.json changes
+   npm run deploy      # vite build && gh-pages -d dist --no-history --dotfiles
+   ```
+
+   This replaces the `gh-pages` branch with the new `dist/` as a single commit (`--no-history`),
+   and keeps `.nojekyll` (`--dotfiles`) so GitHub does not process the files. It touches only
+   `gh-pages`; `main` is not changed. It pushes over SSH with your normal git credentials.
+3. **Push your source** as usual: `git push origin main`. Deploying does not do this.
+4. **Wait about a minute**, then open the address above. A hard refresh (Ctrl-Shift-R) skips the
+   browser's cached copy.
+
+To look at the build before publishing: `npm run build && npm run preview`, and open the
+address it prints (it includes the `/cb-jinqishen/` path).
+
+### One-time setup (first deploy only)
+
+Do this once, after the first `npm run deploy` has created the `gh-pages` branch:
+
+1. On GitHub open the repo, then **Settings -> Pages**.
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+3. Set **Branch** to `gh-pages` and the folder to `/ (root)`, then **Save**.
+
+Or from a terminal:
+
 ```bash
-npm run deploy      # vite build && gh-pages -d dist --no-history --dotfiles
+gh api -X POST repos/digital-duck/cb-jinqishen/pages -f "source[branch]=gh-pages" -f "source[path]=/"
 ```
 
-The backend API is a local tool and is not deployed; static graph navigators and any
-pre-generated concept books are baked into the build.
+GitHub Pages on a private repository needs a paid plan; this repo is public, so it is free.
+Check the state any time with `gh api repos/digital-duck/cb-jinqishen/pages`.
+
+### Things to know
+
+- **The base path is the folder name.** `vite.config.js` sets `base` to the name of the folder the
+  repo is cloned into, because Pages serves a repo at `/<repo-name>/`. The folder must be named
+  `cb-jinqishen`, the same as the GitHub repo. In a folder with another name every script and
+  image URL on the published site breaks (a blank page). Fix the folder name, not the config.
+- **Everything in `public/` goes live.** The repo and the site are both public, so a book or a
+  graph under `public/domains/` is readable by anyone once deployed. Keep anything private
+  outside `public/`.
+- **Pages are cached.** `index.html` and `catalog.json` can lag a few minutes after a deploy.
+- **Not deployed:** `api/`, `spl/`, `scripts/`, `openspec/`, `docs/` and `archive/`. Only
+  `index.html`, `src/` (bundled) and `public/` reach the site.
+- **New domain not showing?** It needs an entry in `public/domains/catalog.json` (see
+  "Adding a new domain"), and it must be in the working folder when you run `npm run deploy`.
+- **Undo a bad deploy:** fix the content, then run `npm run deploy` again. The previous
+  `gh-pages` commit is replaced, since the branch keeps no history.
 
 ---
 

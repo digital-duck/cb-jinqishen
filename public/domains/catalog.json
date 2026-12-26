@@ -21,7 +21,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "balanced_plate",
@@ -215,7 +215,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "eating_as_internal_exercise",
@@ -530,7 +530,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "attuned_eating_practice",
@@ -738,7 +738,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "whole_food_kitchen",
@@ -1016,7 +1016,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "five_phase_meal_design",
@@ -1350,7 +1350,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "daily_mindful_meal_plan",
@@ -1642,7 +1642,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "daily_qi_check",
@@ -1892,7 +1892,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "unforced_breath_practice",
@@ -2156,7 +2156,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "joint_and_fascia_warm_up",
@@ -2462,7 +2462,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "baduanjin_full_set",
@@ -2838,7 +2838,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "evening_warm_feet_routine",
@@ -3158,7 +3158,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "daily_baduanjin_and_breath_practice",
@@ -3492,7 +3492,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "shen_self_check",
@@ -3728,7 +3728,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "emotion_settling_practice",
@@ -3992,7 +3992,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "paced_breath_sitting",
@@ -4270,7 +4270,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "stillness_session",
@@ -4548,7 +4548,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "personal_anchor_choice",
@@ -4826,7 +4826,7 @@
     ],
     "has_navigator": true,
     "has_book": true,
-    "default_level": "core",
+    "default_level": "college",
     "books": [
       {
         "target": "daily_stillness_and_unity_practice",
