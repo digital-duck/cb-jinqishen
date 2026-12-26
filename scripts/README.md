@@ -25,6 +25,7 @@ To generate chapter content, follow [README-test_gen.md](README-test_gen.md).
 | Script | What it does | Usage |
 |---|---|---|
 | `start-api.sh` | Starts the local backend behind the app's Generate and Export PDF buttons | `bash scripts/start-api.sh` |
+| `test_mobile.mjs` | Checks the phone layout, offline reading and notes in Chromium, on the built site | `npm run test:mobile`, or `node scripts/test_mobile.mjs <part>` on the current `dist/` |
 | `html2pdf.js` | Prints a generated page to PDF; called by the backend | `node scripts/html2pdf.js --input <html> --output <pdf>` |
 
 ## Shared modules (imported, not run)
@@ -33,6 +34,7 @@ To generate chapter content, follow [README-test_gen.md](README-test_gen.md).
 |---|---|
 | `catalog_lock.py` | The only code that writes `catalog.json`, with locking |
 | `level_style.py` | Maps a content level to a writing style |
+| `vite-site.mjs` | Build step: bundles MathJax, Mermaid and vis-network, and writes the service worker |
 
 ## Archived
 
