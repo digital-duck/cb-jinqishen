@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>均衡餐盘 | Jinqishen Jing Food Ch05</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="均衡餐盘">均衡餐盘</h2>
+<p><strong>均衡餐盘</strong>是一种用目测安排一餐的方法。把餐盘看作一个圆：约一半放蔬菜和水果（蔬菜多于水果），约四分之一放全谷物，约四分之一放蛋白质食物，如鱼、禽、蛋、豆制品。这里的比例指食物所占的<strong>盘面</strong>，不是重量，也不是热量。它的优点是不必称重，就能同时照顾膳食纤维、维生素、碳水化合物和蛋白质的摄入。</p>
+<h3 id="示例-盘面比例不等于热量比例">示例：盘面比例不等于热量比例</h3>
+<p>下面是一份按餐盘法搭配的午餐，热量为近似值：</p>
+<table class="cb-table"><thead><tr><th>盘面</th><th>食物</th><th>热量（kcal）</th></tr></thead><tbody><tr><td>二分之一</td><td>熟西兰花200克、苹果100克</td><td>100</td></tr><tr><td>四分之一</td><td>熟糙米饭150克</td><td>170</td></tr><tr><td>四分之一</td><td>熟鸡胸肉100克</td><td>165</td></tr><tr><td>不占盘面</td><td>烹调油10克</td><td>90</td></tr></tbody></table>
+<p>总热量约为：</p>
+$$100 + 170 + 165 + 90 = 525\ \text{kcal}$$
+<p>蔬果占了半个盘面，提供的热量占比却只有：</p>
+$$\frac{100}{525} \approx 19\%$$
+<p>蔬果含水多、能量密度低，因此体积大而热量少，有助于增加饱腹感。油几乎不占盘面，却贡献了约17%的热量，所以使用餐盘法时，还要留意油、酱料和含糖饮料。</p>
+<h3 id="应用-改造一碗牛肉面">应用：改造一碗牛肉面</h3>
+<p>小林的午餐是一大碗白面条，配三薄片牛肉、几根青菜和一杯含糖奶茶。可以分四步改进：</p>
+<ol><li><strong>归类</strong>：面条属于谷物，牛肉属于蛋白质食物，青菜属于蔬菜。混合菜肴没有清晰的分区，可以想象把食材捞出，分别摆在盘中。</li><li><strong>估比例</strong>：面条约占四分之三，蔬菜和蛋白质食物明显不足，而且面条是精制谷物。</li><li><strong>调整</strong>：面条减到原来的一半左右，尽量换成荞麦面或全麦面；加一大份焯青菜；再加一个鸡蛋或一份豆腐。</li><li><strong>检查盘外部分</strong>：奶茶换成水或无糖茶，少喝高盐的面汤，饭后吃一小份水果。</li></ol>
+<p>如果某一餐难以达到比例，可以在当天的其他餐次补足。例如，早餐缺少蔬菜，午餐和晚餐就多安排一些。</p>
+<h3 id="使用范围">使用范围</h3>
+<p>餐盘法给出的是比例，而不是总量。运动量大的人可以整体加量，或适当增加全谷物。土豆、红薯和玉米淀粉较多，搭配时宜算入主食的四分之一。糖尿病、肾病患者或有食物过敏的人，应按医生或营养师的建议调整。</p>
+<p><strong>练习</strong>：记录你的下一餐，估计三类食物各占多少盘面，找出偏差最大的一类，并写出一项明天就能做到的调整。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch5: Food as Medicine — Nourishing, Building Up, Therapy (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

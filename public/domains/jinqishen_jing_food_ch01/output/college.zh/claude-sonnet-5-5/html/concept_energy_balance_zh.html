@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>能量平衡 | Jinqishen Jing Food Ch01</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="能量平衡">能量平衡</h2>
+<p><strong>定义。</strong> 能量平衡是指从食物中摄入的能量与身体消耗的能量之间的关系,二者的差值在长期内决定体重的变化。能量通常以千卡(kcal)计量。身体的能量消耗主要由三部分构成:</p>
+<table class="cb-table"><thead><tr><th>消耗项目</th><th>含义</th><th>大致占总消耗比例</th></tr></thead><tbody><tr><td>基础代谢</td><td>静卧、清醒状态下维持呼吸、心跳、体温等基本生命活动所需的能量</td><td>约 60%–70%</td></tr><tr><td>食物热效应</td><td>消化、吸收和处理食物所耗费的能量</td><td>约 10%</td></tr><tr><td>活动消耗</td><td>运动和日常活动(走路、站立、做家务)所耗费的能量</td><td>约 15%–30%,个体差异大</td></tr></tbody></table>
+<p>用 $E_{\text{摄入}}$ 表示摄入能量,$E_{\text{消耗}}$ 表示总消耗,则能量盈亏为:</p>
+$$\Delta E = E_{\text{摄入}} - E_{\text{消耗}}$$
+<p>当 $\Delta E>0$,多余能量主要以脂肪形式储存,体重上升;当 $\Delta E<0$,身体动用储备,体重下降;当 $\Delta E\approx 0$,体重大体稳定。</p>
+<p><strong>工作示例。</strong> 小林,女,体重 60 kg,估算基础代谢为 1300 kcal/天。日常活动较少,总消耗约为基础代谢的 1.4 倍:</p>
+$$E_{\text{消耗}} = 1300 \times 1.4 = 1820 \text{ kcal}$$
+<p>她每天摄入约 2100 kcal,则 $\Delta E = 2100 - 1820 = +280$ kcal。常用的经验估算是:体脂约含 7700 kcal/kg(这是近似值,实际变化会因人而异)。因此一个月(30 天)的累计盈余为 $280 \times 30 = 8400$ kcal,约增加 $\frac{8400}{7700}\approx 1.1$ kg 体重。</p>
+<p><strong>问题求解应用。</strong> 小林想在 12 周内减重 3 kg,应如何规划?</p>
+<ul><li>总缺口:$3 \times 7700 = 23100$ kcal。</li><li>12 周共 84 天,每天平均缺口:$\frac{23100}{84}\approx 275$ kcal。</li><li>她目前有 +280 kcal 的盈余,所以要达到 $-275$ kcal 的缺口,需要在现有基础上共调整约 $280+275=555$ kcal/天。</li><li>分配方案:减少含糖饮料和零食约 300 kcal;每天快走 40 分钟,按体重 60 kg 估算约消耗 150–180 kcal,合计约 450–480 kcal,再适当减少主食份量补足剩余部分。</li></ul>
+<p><strong>需要注意的局限。</strong> 实际减重往往比计算慢。体重下降后基础代谢会随之降低,身体也会通过减少无意识活动来适应,因此缺口需要定期重新估算,每 2–4 周按最新体重调整一次。同时,每日缺口不宜过大,否则易造成肌肉流失和营养不足。</p>
+<p><strong>小结。</strong> 能量平衡把体重变化转化为一个可以计算、检验的问题:先估算消耗,再记录摄入,然后根据实际体重变化修正估算,而不是一次性套用公式。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch1: What Food Becomes (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

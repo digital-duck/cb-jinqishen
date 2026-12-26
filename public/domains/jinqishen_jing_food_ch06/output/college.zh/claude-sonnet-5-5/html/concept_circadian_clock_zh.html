@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>生物钟 | Jinqishen Jing Food Ch06</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="生物钟">生物钟</h2>
+<p><strong>定义。</strong> 生物钟(昼夜节律系统)是人体内约 24 小时的内部计时机制。它的"总时钟"位于下丘脑的视交叉上核,外周各器官(肝、胰腺、肠道、脂肪组织等)还有各自的局部时钟。在没有任何外界线索时,人的自主节律周期平均约为 24.2 小时,略长于一天,所以每天需要被"校准"。最强的校准信号是光:视网膜中的感光神经节细胞把光信息传给视交叉上核。进餐时间、运动和社交活动也会影响外周时钟,但作用较弱。</p>
+<p>生物钟安排的典型节律包括:</p>
+<table class="cb-table"><thead><tr><th>时间(典型作息)</th><th>生理变化</th></tr></thead><tbody><tr><td>清晨</td><td>皮质醇升高,帮助清醒</td></tr><tr><td>白天</td><td>体温升高,胰岛素敏感性较好,消化能力强</td></tr><tr><td>睡前约 2 小时</td><td>褪黑素开始分泌,体温下降</td></tr><tr><td>深夜</td><td>褪黑素达峰值,生长激素分泌增多</td></tr></tbody></table>
+<p>在中医(TCM)中,也有"子午流注"等按时辰安排养生的说法。这套说法缺乏可靠的对照研究支持,不应当作可检验的生理规律;现代生物钟研究的依据是分子机制和实验测量。</p>
+<p><strong>例题。</strong> 小林平时 23:00 睡、7:00 起。放假后她连续一周 3:00 睡、11:00 起,开学前一天要恢复原作息。</p>
+<ul><li>计算作息偏移:她的睡眠时间推迟了 $3:00-23:00=4$ 小时。</li><li>判断方向:要提前 4 小时入睡,相当于"向东飞行"的时差,通常比推迟更难适应。</li><li>估算恢复速度:人体每天大约能调整 1 小时左右,所以完全恢复约需 4 天。</li></ul>
+<p><strong>问题解决应用。</strong> 为小林设计一个 4 天的调整方案:</p>
+<ul><li><strong>光照:</strong> 每天早晨起床后 30 分钟内到室外接受强光,室外光照常达上万勒克斯,远高于室内约几百勒克斯。傍晚和夜间减少强光,尤其是手机、电脑的亮屏。</li><li><strong>作息:</strong> 每天把起床时间提前 1 小时(11:00→10:00→9:00→8:00→7:00),睡觉时间同步提前。</li><li><strong>进餐:</strong> 早餐固定在起床后 1 小时内,晚餐不晚于睡前 3 小时。规律的进餐时间有助于外周时钟与总时钟对齐。</li><li><strong>避免误区:</strong> 不要靠睡前咖啡因或周末补觉来"抵消"。补觉会让节律进一步漂移。</li></ul>
+<p>同样的思路适用于倒班工作和跨时区旅行:先判断需要提前还是推迟,再用光照作为主要手段,以进餐和运动作为辅助,按每天约 1 小时的速度逐步调整。</p>
+<p><strong>小结。</strong> 生物钟约 24 小时一个周期,需要光照每天校准。它同时影响睡眠、激素和消化,所以调整作息时,应先从固定起床时间和早晨光照做起。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch6: Rhythm and Daily Practice (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Autonomic Nervous System | Jinqishen Shen Mind Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="the-autonomic-nervous-system">The Autonomic Nervous System</h2>
+<p>The <strong>autonomic nervous system (ANS)</strong> is the part of the nervous system that regulates body functions you do not consciously control: heart rate, blood vessel diameter, digestion, sweating, pupil size and breathing rhythm. It has two main branches that usually act in opposite directions:</p>
+<table class="cb-table"><thead><tr><th>Feature</th><th>Sympathetic branch</th><th>Parasympathetic branch</th></tr></thead><tbody><tr><td>Common label</td><td>"Fight or flight"</td><td>"Rest and digest"</td></tr><tr><td>Heart rate</td><td>Increases</td><td>Decreases</td></tr><tr><td>Pupils</td><td>Dilate</td><td>Constrict</td></tr><tr><td>Airways</td><td>Widen</td><td>Narrow slightly</td></tr><tr><td>Digestion</td><td>Slowed</td><td>Stimulated</td></tr><tr><td>Sweating</td><td>Increased</td><td>Little direct effect</td></tr><tr><td>Main chemical messenger at target organs</td><td>Norepinephrine</td><td>Acetylcholine</td></tr></tbody></table>
+<p>Both branches are active all the time. What matters is the balance of their activity at a given moment. At rest, the parasympathetic branch dominates the heart. The nerve that carries this signal, the vagus nerve, holds the heart rate down to about 70 beats per minute. Without that braking input, the heart's own pacemaker (the sinoatrial node) would fire at roughly 100 beats per minute.</p>
+<h3 id="worked-example-standing-up-quickly">Worked example: standing up quickly</h3>
+<p>When you stand, gravity pulls blood toward your legs. Less blood returns to the heart, so stroke volume (the blood ejected per beat) falls. Cardiac output is the volume pumped per minute:</p>
+$$CO = HR \times SV$$
+<p>Suppose you are resting with $HR = 70$ beats/min and $SV = 70$ mL. Then $CO = 4900$ mL/min. Standing drops $SV$ to 55 mL. If heart rate stayed the same, $CO = 70 \times 55 = 3850$ mL/min, and blood flow to the brain would fall. Pressure sensors (baroreceptors) in the neck and chest detect the drop and signal the brainstem. The brainstem responds by reducing vagal braking and raising sympathetic activity. Heart rate rises to about 85 beats/min and vessels in the legs narrow. Now $CO = 85 \times 55 = 4675$ mL/min, close to the original value. This reflex takes a few seconds. It explains the brief light-headedness some people feel when standing fast, especially if they are dehydrated.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem.</strong> A student's resting heart rate is 60 beats/min. After a 5-minute stressful presentation, it is 95 beats/min. Which branch changed, and in which direction? Estimate the change in cardiac output if stroke volume stays at 70 mL.</p>
+<p><strong>Solution.</strong></p>
+<ol><li>A rise in heart rate under stress points to increased sympathetic activity and reduced parasympathetic (vagal) activity.</li><li>Before: $60 \times 70 = 4200$ mL/min.</li><li>After: $95 \times 70 = 6650$ mL/min.</li><li>The change is $6650 - 4200 = 2450$ mL/min, an increase of about 58%.</li></ol>
+<p><strong>Practical use.</strong> Slow, controlled breathing can raise vagal activity and lower heart rate. This is one reason breathing exercises are used for stress and for lowering blood pressure. Clinicians also measure heart rate variability, the beat-to-beat variation in timing, as a rough indicator of autonomic balance. Higher variability at rest generally reflects stronger parasympathetic influence.</p>
+<p><strong>Check yourself.</strong> Predict what happens to pupil size, digestion and sweating during the presentation, and explain why digestion slows even though you are not exercising.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch2: Emotion and the Restless Mind (Level: College &middot; Language: EN &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

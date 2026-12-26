@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>宏量营养素 | Jinqishen Jing Food Ch04</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="宏量营养素">宏量营养素</h2>
+<p><strong>定义。</strong> 宏量营养素是人体需要量大、以克计量的三类营养物质:蛋白质、碳水化合物和脂肪。它们是食物能量的来源,也是身体构建和修复组织的原料。食品加工可以把它们分离、再重新组合。例如,小麦经加工可得到淀粉(碳水化合物)和面筋蛋白,榨油得到脂肪,这些成分又可以按不同比例配成新的食品。</p>
+<p><strong>能量换算。</strong> 营养学常用的能量系数(阿特沃特系数)如下:</p>
+<table class="cb-table"><thead><tr><th>营养素</th><th>能量(kcal/g)</th><th>主要作用</th></tr></thead><tbody><tr><td>碳水化合物</td><td>4</td><td>主要供能,大脑偏好葡萄糖</td></tr><tr><td>蛋白质</td><td>4</td><td>构建与修复组织,合成酶和激素</td></tr><tr><td>脂肪</td><td>9</td><td>储能,吸收脂溶性维生素,构成细胞膜</td></tr></tbody></table>
+<p>酒精为 7 kcal/g,它不是宏量营养素,但计算总能量时要计入。</p>
+<p><strong>例题。</strong> 一份燕麦酸奶杯的营养成分表标示:碳水化合物 30 g,蛋白质 10 g,脂肪 8 g。求总能量,以及脂肪供能占总能量的百分比。</p>
+<p>总能量为:</p>
+$$E = 30\times 4 + 10\times 4 + 8\times 9 = 120 + 40 + 72 = 232\ \text{kcal}$$
+<p>脂肪供能为 $8\times 9 = 72$ kcal,占比为:</p>
+$$\frac{72}{232}\times 100\% \approx 31\%$$
+<p>虽然脂肪只占食物质量的 $\frac{8}{48}\approx 17\%$,它提供的能量却接近三分之一。原因是每克脂肪的能量约为另两类的 2.25 倍。</p>
+<p><strong>应用:比较两种加工产品。</strong> 全脂坚果每 100 g 约含脂肪 50 g、碳水化合物 20 g、蛋白质 20 g。若榨去大部分油,剩下的坚果粉成了高蛋白、低脂的原料。假设脂肪降到 10 g,其余不变,则每 100 g 的能量变化为:</p>
+<ul><li>加工前:$50\times 9 + 20\times 4 + 20\times 4 = 610$ kcal</li><li>加工后:$10\times 9 + 20\times 4 + 20\times 4 = 250$ kcal</li></ul>
+<p>单是去掉脂肪,能量就减少约 59%。这解释了为什么"脱脂"产品的热量差别很大。反过来,有些低脂产品为了保持口感会加入糖,把碳水化合物重新加回去,总能量未必下降。因此判断一种加工食品,应当看三类营养素的克数,再按系数换算,而不是只看包装上的"低脂"字样。</p>
+<p><strong>练习。</strong> 某能量棒标示每 60 g 含碳水化合物 33 g、蛋白质 12 g、脂肪 9 g。请计算其总能量,以及蛋白质供能所占的百分比。(答案:261 kcal;约 18%。)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch4: Whole Food and Processed Food (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

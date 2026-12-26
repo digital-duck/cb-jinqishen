@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>天然食物与超加工食品 | Jinqishen Jing Food Ch04</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="天然食物与超加工食品">天然食物与超加工食品</h2>
+<p><strong>定义。</strong> 天然食物（整体食物）基本保留原有的结构，比如蔬菜、水果、整粒谷物、豆类、鸡蛋和未加工的肉。超加工食品则是工业配方的产物：由精制淀粉、糖、油和各种添加剂（香精、乳化剂、增味剂等）组合而成，目的是方便、耐放、好吃到容易吃多。薯片、甜饮料、即食早餐谷物和许多速食面都属于此类。</p>
+<p><strong>核心对比。</strong></p>
+<table class="cb-table"><thead><tr><th>比较项</th><th>天然食物</th><th>超加工食品</th></tr></thead><tbody><tr><td>原料是否认得出</td><td>一眼认得（苹果、豆子）</td><td>难以辨认，配料表很长</td></tr><tr><td>结构是否完整</td><td>细胞壁、纤维基本完整</td><td>结构被打碎、重组</td></tr><tr><td>添加剂</td><td>极少或没有</td><td>常含香精、乳化剂、甜味剂等</td></tr><tr><td>吃的速度</td><td>需要咀嚼，较慢</td><td>柔软、易吞咽，容易吃得快</td></tr><tr><td>饱腹感</td><td>通常较强</td><td>通常较弱，容易吃多</td></tr><tr><td>保质期</td><td>较短</td><td>很长</td></tr><tr><td>价格与方便</td><td>常需挑选、清洗、烹饪</td><td>开袋即食，单位热量往往便宜</td></tr></tbody></table>
+<p><strong>研究证据。</strong> Hall 等人（2019）的对照试验让 20 名成年人分别吃两种饮食，两者提供的营养素经过匹配。结果在超加工饮食期间，受试者每天多摄入约 500 kcal，体重也随之上升。这个试验规模小，但控制严格。大型人群研究发现，高摄入量与较差的健康结局相关，但这类研究本身不能证明因果。</p>
+<p><strong>例题。</strong> 假设某人每天多吃 500 kcal，持续 14 天。多摄入的总能量是多少？按常用的粗略换算，约 7700 kcal 对应 1 kg 体脂，会增加多少体脂？</p>
+<p>总能量：$500 \times 14 = 7000$ kcal。</p>
+<p>体脂：$\dfrac{7000}{7700} \approx 0.9$ kg。</p>
+<p>这只是粗略估算。实际体重变化还受身体代谢调整、水分等因素影响，不会严格按此计算。</p>
+<p><strong>中医角度。</strong> 中医讲究食物的“气味”和时令，吃应季的天然食物。超加工食品多偏甜、偏油、偏咸，与古人所戒的“肥甘厚味”相近。需要注意，这是今人的类比，古籍并未论及工业食品。</p>
+<p><strong>问题解决：忙或预算有限时怎么选。</strong> 不必苛求全部吃天然食物。可以按下面的思路挑“较好的方便食品”：</p>
+<ul><li>看配料表：越短、越认得出越好。</li><li>优先选择加工程度低的方便食品：冷冻蔬菜（保留大部分营养，易储存）、无糖酸奶、罐头豆（选低盐或沥水冲洗）、即食燕麦。</li><li>每餐至少有一样接近原样的食物，如一份蔬菜或一个水果，再搭配方便食品。</li><li>把甜饮料、零食留作偶尔食用，而不是日常主力。</li></ul>
+<p><strong>小结。</strong> 判断标准不是“加工过没有”，而是食物离原样有多远、是否容易让人不知不觉吃多。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch4: Whole Food and Processed Food (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regional Blood-Flow Distribution | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="regional-blood-flow-distribution">Regional Blood-Flow Distribution</h2>
+<p><strong>Definition.</strong> Cardiac output, the volume the heart pumps per minute, is a limited supply. The body divides it among organs by adjusting the diameter of small arteries and arterioles. Constricting a vessel reduces flow to its organ, and widening it increases flow. The organs that receive the most flow at any moment are the ones with the greatest current need. Flow to an organ follows the standard relationship $Q = \frac{\Delta P}{R}$, where $Q$ is flow, $\Delta P$ is the pressure difference across the organ, and $R$ is vascular resistance. Because arterial pressure is roughly shared by all organs, the main way to change one organ's flow is to change its resistance.</p>
+<p><strong>Typical distributions.</strong> The brain receives about the same flow whatever the activity, because its vessels adjust to keep supply steady. Skeletal muscle and the gut change the most.</p>
+<table class="cb-table"><thead><tr><th>Organ</th><th>Rest (% of cardiac output)</th><th>Hard exercise (% of cardiac output)</th></tr></thead><tbody><tr><td>Skeletal muscle</td><td>~20%</td><td>~80–85%</td></tr><tr><td>Gut and liver</td><td>~25–30%</td><td>~3–5%</td></tr><tr><td>Brain</td><td>~13–15%</td><td>~3–4%</td></tr><tr><td>Skin</td><td>~5%</td><td>~5–10% (rises with heat)</td></tr></tbody></table>
+<p>The brain's share falls in exercise only because the total grows. Its absolute flow barely changes.</p>
+<p><strong>Worked example.</strong> At rest, cardiac output is about 5 L/min, and muscle receives about 20%:</p>
+$$0.20 \times 5 = 1.0 \text{ L/min}$$
+<p>In hard exercise, cardiac output may reach 20 L/min, and muscle receives about 80%:</p>
+$$0.80 \times 20 = 16 \text{ L/min}$$
+<p>Muscle flow rises sixteenfold, although the share only quadruples. Now check the gut. At rest, 27% of 5 L/min is about 1.35 L/min. In exercise, 4% of 20 L/min is 0.8 L/min. The gut's flow falls by about 40%, even though total output quadrupled. The gut vessels constrict, mainly through sympathetic nerve signals, while muscle vessels widen because of local chemical signals such as rising carbon dioxide, lactate and falling oxygen.</p>
+<p><strong>Problem-solving application.</strong> Use this reasoning to predict what happens in a new situation.</p>
+<p><em>Scenario:</em> A person eats a large meal and then runs hard. Gut vessels are widened for digestion, but exercise demands that muscle receive most of the flow. The body cannot supply both fully, so the competing demands can produce cramps, nausea or reduced performance. This is why athletes usually leave a few hours between a large meal and hard training.</p>
+<p><em>Scenario:</em> A person exercises in hot weather. Skin vessels widen to release heat, so a larger share of cardiac output goes to skin. Muscle must still be supplied, so heart rate rises further at the same workload. If the person is also dehydrated, blood volume is lower, and the system struggles to supply both skin and muscle. Dizziness or heat illness can follow.</p>
+<p><em>General method:</em> (1) Identify the activity. (2) Decide which organs need more flow, such as muscle for work, skin for heat, and gut for digestion. (3) Remember that the brain is protected. (4) Estimate the new cardiac output, then allocate it. If the demands add up to more than the output available, expect symptoms.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: EN &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

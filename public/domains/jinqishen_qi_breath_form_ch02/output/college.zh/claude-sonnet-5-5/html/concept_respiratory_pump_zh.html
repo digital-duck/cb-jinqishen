@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>呼吸泵 | Jinqishen Qi Breath Form Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="呼吸泵">呼吸泵</h2>
+<p><strong>定义。</strong> 呼吸泵是指呼吸运动对静脉血和淋巴回流所起的辅助推动作用。吸气时膈肌收缩下降，胸腔容积增大，胸内压下降（更负）；同时膈肌压迫腹腔内容物，腹内压升高。胸腔与腹腔之间由此形成压力差，使腹部静脉和淋巴管中的液体流向胸腔、回到心脏。静脉内有瓣膜，保证液体只能朝心脏方向流动。</p>
+<p><strong>示例：安静呼吸时的压力变化。</strong> 安静吸气时，胸膜腔内压约从 $-5\ \text{cmH}_2\text{O}$ 降到 $-8\ \text{cmH}_2\text{O}$，腹内压则略有上升。下腔静脉中的血流因此在吸气时加快，在呼气时减慢。这里用到的数值都是实际测量量，并不依赖某个特殊公式。</p>
+<p>可以用一张表对比两个时相：</p>
+<table class="cb-table"><thead><tr><th>时相</th><th>膈肌</th><th>胸内压</th><th>腹内压</th><th>静脉回流</th></tr></thead><tbody><tr><td>吸气</td><td>收缩、下降</td><td>下降</td><td>升高</td><td>增加</td></tr><tr><td>呼气</td><td>舒张、上升</td><td>回升</td><td>回落</td><td>相对减少</td></tr></tbody></table>
+<pre class="mermaid">flowchart TD
+A[膈肌收缩下降] --> B[胸腔容积增大]
+A --> C[腹腔受压]
+B --> D[胸内压下降]
+C --> E[腹内压升高]
+D --> F[压力差形成]
+E --> F
+F --> G[静脉血与淋巴回流心脏]</pre>
+<p><em>图示：吸气时膈肌下降，使胸腔与腹腔之间产生压力差，从而促进静脉血和淋巴回流。</em></p>
+<p><strong>问题求解应用。</strong></p>
+<p><em>问题 1：</em> 一个人长时间站立不动，小腿容易肿胀。从呼吸泵的角度看，深而慢的呼吸能否帮助缓解？</p>
+<p>分析：站立时下肢静脉血要逆重力上行，主要依靠小腿肌肉泵和静脉瓣。呼吸泵是另一个辅助因素：深吸气时胸内压下降更多、腹内压升高更多，压力差加大，回流因此增强。所以深呼吸可以起到一定的辅助作用，但它不能替代走动和活动小腿。</p>
+<p><em>问题 2：</em> 为什么用力屏气（如举重时）会暂时影响静脉回流？</p>
+<p>分析：屏气并用力时，胸内压和腹内压同时升高，两者的压力差缩小，回流的推动力减弱。这时回心血量暂时减少，血压和心输出量都会受影响。因此有心血管疾病的人在做大力量训练时，应避免长时间憋气。</p>
+<p><em>问题 3：</em> 手术后卧床的病人为什么常被鼓励做深呼吸练习？</p>
+<p>分析：除了预防肺不张，深呼吸还能增强呼吸泵的作用，对促进静脉和淋巴回流有一定帮助。再配合踝泵运动（反复勾脚、绷脚），可以降低下肢血流淤滞的风险。</p>
+<p><strong>小结。</strong> 呼吸泵是一种由膈肌运动带来的压力差机制，它与心脏搏动、小腿肌肉泵和静脉瓣协同工作，共同保证血液和淋巴回到心脏。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Breath Ch2: The Breath (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自主神经系统 | Jinqishen Shen Mind Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="自主神经系统">自主神经系统</h2>
+<p><strong>自主神经系统</strong>(autonomic nervous system)是周围神经系统中不受意识直接支配的部分,负责调节心率、血管口径、消化腺与胃肠运动、出汗、瞳孔大小等内脏功能。它分为两个主要分支:</p>
+<ul><li><strong>交感神经</strong>:负责"激活",在运动、紧张、受伤等情形下动员身体。</li><li><strong>副交感神经</strong>:负责"平静",在休息和进食后促进恢复、消化与能量储存。</li></ul>
+<p>两个分支通常同时发放信号,器官的实际状态取决于二者此消彼长的结果,而不是简单的"开"或"关"。</p>
+<h3 id="两个分支的典型效应">两个分支的典型效应</h3>
+<table class="cb-table"><thead><tr><th>器官</th><th>交感神经</th><th>副交感神经</th></tr></thead><tbody><tr><td>心脏</td><td>心率加快,收缩增强</td><td>心率减慢</td></tr><tr><td>瞳孔</td><td>扩大</td><td>缩小</td></tr><tr><td>支气管</td><td>扩张</td><td>收缩</td></tr><tr><td>胃肠</td><td>蠕动减弱</td><td>蠕动增强,分泌增加</td></tr><tr><td>汗腺</td><td>分泌增加</td><td>基本不参与</td></tr><tr><td>皮肤与内脏血管</td><td>收缩</td><td>影响很小</td></tr></tbody></table>
+<h3 id="例题-从静息到慢跑">例题:从静息到慢跑</h3>
+<p>一位同学静息心率为 $60$ 次/分,每搏输出量为 $70\ \text{mL}$。心输出量的定义为:</p>
+$$CO = HR \times SV$$
+<p>静息时:</p>
+$$CO = 60 \times 70\ \text{mL} = 4200\ \text{mL/min} = 4.2\ \text{L/min}$$
+<p>开始慢跑后,交感神经兴奋,副交感神经对心脏的抑制减弱,心率升至 $120$ 次/分,每搏输出量升至 $90\ \text{mL}$:</p>
+$$CO = 120 \times 90\ \text{mL} = 10800\ \text{mL/min} = 10.8\ \text{L/min}$$
+<p>心输出量约为静息时的 $\frac{10.8}{4.2} \approx 2.6$ 倍。同时,流向骨骼肌的血管舒张,流向胃肠的血管收缩,血液因此被重新分配到最需要的地方。</p>
+<h3 id="问题解决-为什么饭后立刻剧烈运动容易不适">问题解决:为什么饭后立刻剧烈运动容易不适?</h3>
+<p>分析步骤如下:</p>
+<ol><li><strong>判断状态</strong>:进食后以副交感神经为主,胃肠蠕动和消化液分泌增强,需要充足血流。</li><li><strong>判断冲突</strong>:剧烈运动激活交感神经,使内脏血管收缩、血液流向肌肉,消化所需的血流和蠕动都被压低。</li><li><strong>得出结论</strong>:消化与运动两种需求争夺同一份血流,可能引起腹胀、恶心或腹痛。</li></ol>
+<p>实际建议是饭后休息一段时间再进行剧烈运动,轻度活动(如散步)则影响较小。</p>
+<p>同样的思路可解释其他现象:考试前心跳加快、手心出汗、口干,是交感神经兴奋;深而慢的呼吸能增强副交感神经活动,使心率略微下降,这是常用的放松方法。</p>
+<h3 id="小结">小结</h3>
+<p>自主神经系统通过交感与副交感两个分支的协同,让内脏功能随情境不断调整。分析具体问题时,先问"此刻身体处于动员状态还是恢复状态",再逐个器官判断效应方向,通常就能得出合理的解释。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch2: Emotion and the Restless Mind (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

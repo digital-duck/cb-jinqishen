@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>药粥与汤羹 | Jinqishen Jing Food Ch05</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="药粥与汤羹">药粥与汤羹</h2>
+<p><strong>药粥与汤羹</strong>是食疗最日常的形式：以大米、小米煮粥，配山药、莲子、红豆等，或以生姜、红枣、枸杞入汤。它们首先是食物，作用温和，可以配合治疗，但不能代替治疗。张仲景《伤寒论》在桂枝汤方后嘱咐“啜热稀粥一升余，以助药力”，可见粥很早就用来配合服药。</p>
+<h3 id="四个家常方子">四个家常方子</h3>
+<p>以下为约两人份，用量是厨房参考值，不是药方剂量。“适合”一栏多依中医的传统用法，针对具体疾病的临床证据有限。</p>
+<table class="cb-table"><thead><tr><th>名称</th><th>大致用量</th><th>适合</th><th>不适合或慎用</th></tr></thead><tbody><tr><td>山药小米粥</td><td>小米60克，鲜山药150克，水900毫升</td><td>胃口差、想吃软食者</td><td>山药过敏者；糖尿病人须控量</td></tr><tr><td>莲子百合粥</td><td>大米60克，莲子20克，干百合15克，水1000毫升</td><td>中医用于心烦、睡不安稳者</td><td>便秘、腹胀者</td></tr><tr><td>红豆薏米粥</td><td>红豆40克，薏苡仁30克，大米20克，水1200毫升</td><td>中医用于“湿重”困倦者</td><td>孕妇慎用薏苡仁；易胀气者少吃</td></tr><tr><td>萝卜羊肉汤</td><td>羊肉250克，白萝卜400克，生姜4片，水1500毫升</td><td>冬季怕冷、食量正常者</td><td>痛风者；中医认为“内热”明显者</td></tr></tbody></table>
+<h3 id="示范-煮一锅山药小米粥">示范：煮一锅山药小米粥</h3>
+<ol><li>山药去皮切块。黏液可能使皮肤发痒，宜戴手套。</li><li>水烧开后下小米，小火煮约20分钟，其间搅动防止粘底。</li><li>加入山药，再煮15分钟至软烂，不必加糖。</li></ol>
+<p>再估算碳水化合物：小米约含75%，鲜山药约含12%。</p>
+$$
+60 \times 0.75 + 150 \times 0.12 = 63\ \text{克}
+$$
+<p>两人平分，每人约32克。山药也含淀粉，应计入主食，而不是当作“不算数”的蔬菜。</p>
+<h3 id="应用-因人调整">应用：因人调整</h3>
+<p><strong>情境一：糖尿病人想喝粥。</strong> 粥煮得越烂，淀粉越容易消化，升糖也越快。可用红豆等杂豆替换约三分之一的米，缩短熬煮时间，每次只盛一小碗，并搭配鸡蛋和蔬菜。餐后2小时测血糖，再据此调整分量。</p>
+<p><strong>情境二：痛风者爱喝老火汤。</strong> 久煮会使肉中的嘌呤溶入汤里，汤的含盐量也可能较高。应少喝浓肉汤，急性发作期避免饮用；平时可改喝清淡的蔬菜蛋花汤。</p>
+<p><strong>情境三：服华法林的老人想每天喝枸杞汤。</strong> 已有两者同用后凝血指标升高、出血的病例报告。应先询问医生或药师，不要自行加用。</p>
+<h3 id="使用前的三个问题">使用前的三个问题</h3>
+<ul><li><strong>放了什么？</strong> 山药、莲子、生姜多属厨房食材；人参、黄芪、当归等药性较强，不宜随手入汤，先问中医师。</li><li><strong>谁来喝？</strong> 孕妇、慢性病人和长期服药者，应先咨询医生或药师。</li><li><strong>为什么喝？</strong> 若为缓解持续发热、胸痛、便血或体重骤降等症状，应及时就医，不要靠粥汤拖延。</li></ul>
+<p>选择粥汤时，先看人，再看料，最后定量：同一锅粥，对一个人是舒适的早餐，对另一个人可能需要减量，甚至换方。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch5: Food as Medicine — Nourishing, Building Up, Therapy (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Liver's Metabolic Role | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="the-liver-s-metabolic-role">The Liver's Metabolic Role</h2>
+<p>The <strong>liver</strong> is the body's main metabolic processing organ. Blood leaving the stomach and intestines travels through the <strong>hepatic portal vein</strong> to the liver before reaching the general circulation, so the liver handles most absorbed nutrients, drugs, and toxins first. (Most dietary fats are an exception: they enter the lymph and bypass this first pass.)</p>
+<p>Its main metabolic jobs are:</p>
+<table class="cb-table"><thead><tr><th>Job</th><th>What the liver does</th></tr></thead><tbody><tr><td>Carbohydrate control</td><td>Stores glucose as glycogen; releases it between meals</td></tr><tr><td>Protein processing</td><td>Builds blood proteins; converts toxic ammonia to urea</td></tr><tr><td>Fat handling</td><td>Makes bile, which emulsifies fats; packages fats for transport</td></tr><tr><td>Detoxification</td><td>Chemically alters alcohol, drugs, and wastes for removal</td></tr></tbody></table>
+<pre class="mermaid">flowchart LR
+  A[Gut] -->|Portal vein| B[Liver]
+  B --> C[Glycogen store]
+  C -->|Between meals| D[Blood glucose]
+  B --> E[Bile to intestine]
+  B --> F[Urea and altered drugs]
+  F --> G[Kidneys and urine]</pre>
+<p><em>Nutrients and drugs pass from the gut to the liver, which stores, converts, or prepares them for removal.</em></p>
+<h3 id="worked-example-overnight-fuel">Worked example: overnight fuel</h3>
+<p>Suppose a person's liver holds 90 g of glycogen at bedtime. Carbohydrate supplies about 4 kcal per gram, so the store contains:</p>
+$$90 \text{ g} \times 4 \text{ kcal/g} = 360 \text{ kcal}$$
+<p>If the liver releases glucose from glycogen at an average of 6 g per hour, an 8-hour sleep uses:</p>
+$$6 \text{ g/h} \times 8 \text{ h} = 48 \text{ g}$$
+<p>About 42 g remains by morning. The liver also makes new glucose from lactate, glycerol, and amino acids, a process called <strong>gluconeogenesis</strong>. As glycogen runs down, this source becomes increasingly important. Muscle glycogen cannot fill the gap directly, because muscle lacks the enzyme needed to release free glucose into the blood.</p>
+<h3 id="applying-the-concept-clearing-alcohol">Applying the concept: clearing alcohol</h3>
+<p>Liver enzymes convert alcohol to acetaldehyde, which is toxic, and then to acetate, which is much less harmful. At typical drinking levels these enzymes are nearly saturated, so alcohol is cleared at a roughly constant rate.</p>
+<p><strong>Problem:</strong> A person stops drinking with a blood alcohol concentration of 0.08%. If it falls by 0.015 percentage points per hour, how long until it reaches zero?</p>
+$$t = \frac{0.08}{0.015} \approx 5.3 \text{ hours}$$
+<p>Coffee, cold showers, and exercise do not meaningfully shorten this time. Actual rates vary between people, so the result is an estimate, never a guide to when driving is safe.</p>
+<p>The same reasoning explains why liver disease can make ordinary drug doses risky: slower processing lets a drug build up between doses.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: EN &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

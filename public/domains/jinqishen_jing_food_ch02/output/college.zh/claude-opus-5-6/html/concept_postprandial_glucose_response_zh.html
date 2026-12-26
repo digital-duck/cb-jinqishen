@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>餐后血糖反应 | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="餐后血糖反应">餐后血糖反应</h2>
+<p><strong>餐后血糖反应</strong>是指进食后血糖先升后降的变化过程。碳水化合物被消化成葡萄糖并吸收入血，血糖上升；胰岛素随之分泌，促使肌肉和脂肪组织摄取葡萄糖，并抑制肝脏输出葡萄糖，血糖回落。健康人的血糖通常在餐后30至60分钟达到峰值，2至3小时内接近餐前水平。因此，餐后血糖升高本身是正常现象。</p>
+<p>曲线的高低和快慢主要取决于四类因素：</p>
+<table class="cb-table"><thead><tr><th>因素</th><th>典型影响</th></tr></thead><tbody><tr><td>餐食组成</td><td>精制碳水越多，上升越快越高</td></tr><tr><td>胃排空速度</td><td>蛋白质、脂肪和黏性膳食纤维使其减慢，峰值较低</td></tr><tr><td>肌肉活动</td><td>收缩的肌肉直接摄取葡萄糖</td></tr><tr><td>个体差异</td><td>胰岛素敏感性、睡眠等不同，同一餐反应也不同</td></tr></tbody></table>
+<h3 id="例题-比较两份午餐">例题：比较两份午餐</h3>
+<p>某人在两天分别吃了甲餐（一大碗白米饭）和乙餐（半碗米饭配鸡肉、豆类和蔬菜）。以下为示例数据，单位为 mmol/L：</p>
+<table class="cb-table"><thead><tr><th>时间（分钟）</th><th>甲餐</th><th>乙餐</th></tr></thead><tbody><tr><td>0</td><td>5.0</td><td>5.0</td></tr><tr><td>30</td><td>7.8</td><td>6.6</td></tr><tr><td>60</td><td>8.4</td><td>7.2</td></tr><tr><td>90</td><td>7.2</td><td>6.6</td></tr><tr><td>120</td><td>6.2</td><td>5.8</td></tr></tbody></table>
+<p>只看峰值会忽略持续时间，因此常计算<strong>血糖增量曲线下面积</strong>，即高于餐前水平的部分。先用各时刻数值减去5.0，再用梯形法求和：</p>
+$$
+A_{\text{甲}} = 30 \times \left(\frac{0}{2} + 2.8 + 3.4 + 2.2 + \frac{1.2}{2}\right) = 270
+$$
+$$
+A_{\text{乙}} = 30 \times \left(\frac{0}{2} + 1.6 + 2.2 + 1.6 + \frac{0.8}{2}\right) = 174
+$$
+<p>单位均为 mmol·min/L。乙餐的总增量约低36%，原因是碳水较少，且蛋白质和纤维减缓了胃排空与吸收。</p>
+<h3 id="应用-改善曲线与识别警示">应用：改善曲线与识别警示</h3>
+<p>若想让甲餐的曲线更平缓，可以依次尝试：</p>
+<ol><li>减少米饭量，或把部分米饭换成豆类、全谷物。</li><li>加入蔬菜和蛋白质，并先吃这些食物，后吃主食。</li><li>餐后步行10至15分钟。</li></ol>
+<p>每次只改变一个条件，并在相同时间点测量，才能判断是哪项措施起了作用。使用胰岛素或促胰岛素分泌药物的人，应先咨询医生，以免发生低血糖。</p>
+<p>判断异常时，常用标准是口服75克葡萄糖后2小时的血糖：</p>
+<table class="cb-table"><thead><tr><th>2小时血糖（mmol/L）</th><th>含义</th></tr></thead><tbody><tr><td>低于7.8</td><td>正常</td></tr><tr><td>7.8至11.0</td><td>糖耐量减低</td></tr><tr><td>11.1及以上</td><td>达到糖尿病诊断界值</td></tr></tbody></table>
+<p>这些界值针对标准化检测，不能直接用一次家常餐后的读数下诊断；没有典型症状时，通常还需复查确认。</p>
+<p><strong>练习</strong>：某人多次测得餐后2小时血糖约为9.5 mmol/L，自我感觉良好。应如何处理？偶尔一次偏高可能与当餐食物有关，但反复偏高值得就医，检查空腹血糖、糖化血红蛋白或糖耐量。没有症状并不能排除问题，因为早期血糖异常往往没有明显感觉。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

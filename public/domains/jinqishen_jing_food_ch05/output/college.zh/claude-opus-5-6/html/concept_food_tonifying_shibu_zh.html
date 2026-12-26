@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>食补 | Jinqishen Jing Food Ch05</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="食补">食补</h2>
+<p><strong>食补</strong>，是指在身体有所不足时，选用有滋养作用的日常食物来调养，常见于病后、产后、劳累过度或年老体弱之时。《素问·阴阳应象大论》说：“形不足者，温之以气；精不足者，补之以味。”俗话也说“药补不如食补”。冬令进补、坐月子、病后调养，都是由此而来的习俗。</p>
+<h3 id="辨清缺什么">辨清缺什么</h3>
+<p>中医认为，进补先要分清所虚的是气、血、阴还是阳，再选对应的食物。</p>
+<table class="cb-table"><thead><tr><th>类型</th><th>常见表现</th><th>食物举例</th></tr></thead><tbody><tr><td>气虚</td><td>乏力、气短、易出汗</td><td>山药、小米、鸡肉、大枣</td></tr><tr><td>血虚</td><td>面色淡白、头晕、心悸</td><td>瘦肉、猪肝、桂圆</td></tr><tr><td>阴虚</td><td>口干、手足心热、盗汗</td><td>百合、银耳、鸭肉、梨</td></tr><tr><td>阳虚</td><td>怕冷、手脚凉</td><td>羊肉、韭菜、核桃</td></tr></tbody></table>
+<h3 id="例题-病后怎样补">例题：病后怎样补</h3>
+<p>王阿姨患肺炎，治愈出院后仍感乏力，胃口差，饭后腹胀。家人每天炖浓鸡汤和羊肉，她反而更胀，不想吃饭。</p>
+<p><strong>分析</strong>：乏力、气短属气虚，但腹胀、食少说明脾胃尚弱，承受不了厚味，这就是“虚不受补”。</p>
+<p><strong>调整</strong>：先调脾胃，由清淡到厚味。</p>
+<ol><li>起初吃小米粥、山药粥、烂面条，少量多餐。</li><li>腹胀减轻、胃口恢复后，加鸡蛋羹、鱼肉、豆腐，补足蛋白质。</li><li>消化稳定后，再适量吃鸡肉、瘦肉，汤要撇去浮油，肉也要吃，因为大部分蛋白质留在肉里。</li></ol>
+<h3 id="应用-该不该补">应用：该不该补</h3>
+<p>遇到“要不要进补”的问题，可依次判断：</p>
+<pre class="mermaid">flowchart TD
+    A[想要进补] --> B{有持续疲劳或体重下降吗}
+    B -->|有| C[先就医查明原因]
+    B -->|没有| D{确有不足吗}
+    D -->|没有| E[不必补，均衡饮食]
+    D -->|有| F{有痛风、糖尿病或肾病吗}
+    F -->|有| G[先问医生]
+    F -->|没有| H{脾胃能受纳吗}
+    H -->|不能| I[先清淡调脾胃]
+    H -->|能| J[按气血阴阳选食]
+    I --> J</pre>
+<p><em>进补前的判断步骤：先排除疾病，再看是否真虚，最后看脾胃能否承受。</em></p>
+<p><strong>试一试</strong>：小李体重超标，并无不适，冬至后想天天吃羊肉火锅“补一补”。他并无虚象，不必进补；《素问·五常政大论》告诫“无盛盛，无虚虚”，即不要让有余的更有余、不足的更不足。现代人多营养过剩，额外的油脂和热量只会加重负担。</p>
+<h3 id="注意事项">注意事项</h3>
+<ul><li>痛风患者须防浓肉汤和动物内脏，它们嘌呤含量高。</li><li>糖尿病患者要留意大枣、桂圆和稠粥，它们会使血糖升高。</li><li>肾病患者的蛋白质、钾和磷摄入量，应由医生或营养师确定。</li><li>孕妇不宜多吃猪肝，因其维生素A含量很高，过量可能影响胎儿。</li></ul>
+<p>持续疲劳或不明原因的消瘦，可能是贫血、甲状腺疾病、糖尿病或肿瘤的信号，不能只靠进补，以免延误诊治。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch5: Food as Medicine — Nourishing, Building Up, Therapy (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

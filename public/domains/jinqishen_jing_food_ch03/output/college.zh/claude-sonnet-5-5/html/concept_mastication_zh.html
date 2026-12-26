@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>咀嚼 | Jinqishen Jing Food Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="咀嚼">咀嚼</h2>
+<p><strong>定义。</strong> 咀嚼是牙齿、舌和咀嚼肌（咬肌、颞肌等）协同工作，把食物切碎、磨细并与唾液混合成食团的过程。它同时承担两项任务：一是机械消化，增大食物的表面积，让消化酶更容易作用；二是控制进食节奏，因为咀嚼需要时间，饱腹信号（如血糖上升、胃扩张和相关激素的变化）才来得及传到大脑。唾液中的淀粉酶在口腔中就开始分解淀粉。</p>
+<p><strong>为什么节奏很重要。</strong> 饱腹信号通常要在进食开始后约 15–20 分钟才明显增强。吃得过快，就可能在信号到达之前摄入过多的能量。多项对照研究发现，放慢咀嚼速度的人在同一餐中往往摄入更少的能量，但个体差异较大，效果不应夸大。</p>
+<p><strong>例题。</strong> 小明吃一份 600 kcal 的午餐，平时每口咀嚼约 10 次，用时 8 分钟。他想把用餐时间延长到 20 分钟。若这份午餐共吃 40 口，请计算：</p>
+<ul><li>平均每口花多少时间？</li><li>若每口咀嚼的时间大致相同，每口需要咀嚼多少次才能达到目标？</li></ul>
+<p><strong>解答。</strong></p>
+<ul><li>目前每口用时：$\dfrac{8 \times 60\ \text{s}}{40} = 12\ \text{s}$。</li><li>目标每口用时：$\dfrac{20 \times 60\ \text{s}}{40} = 30\ \text{s}$。</li><li>假设咀嚼频率不变，则目前约 $\dfrac{10}{12} \approx 0.83$ 次/秒（其中含有吞咽、夹菜等时间，这里作粗略估算）。每口 30 s 对应约 $0.83 \times 30 \approx 25$ 次。</li></ul>
+<p>所以他每口大约咀嚼 25 次，或者在口与口之间放下餐具停顿。</p>
+<p><strong>应用：设计一个可执行的进食方案。</strong></p>
+<p>问题：一位学生总是在 10 分钟内吃完午餐，下午常感到饥饿并加餐。可以按下面的步骤改进：</p>
+<table class="cb-table"><thead><tr><th>步骤</th><th>做法</th><th>目的</th></tr></thead><tbody><tr><td>1</td><td>记录平时的用餐时间和口数</td><td>得到基线数据</td></tr><tr><td>2</td><td>设定目标时间（如 20 分钟），算出每口所需时间</td><td>把目标变成可执行的量</td></tr><tr><td>3</td><td>每口多嚼几次，放下餐具再取下一口</td><td>延长每口时间</td></tr><tr><td>4</td><td>连续几天记录饱腹感和下午加餐情况</td><td>检验是否有效</td></tr></tbody></table>
+<p>需要注意，咀嚼不足会让较大的食物颗粒进入胃，增加消化负担；但“每口必须嚼满 30 次”之类的固定数字并没有可靠的统一标准，应以食物被嚼成糊状、容易吞咽为准，质地硬的食物（如坚果、生蔬菜）需要的次数更多。</p>
+<p><strong>小结。</strong> 咀嚼既是消化的第一步，也是调节进食速度的手段。把“放慢”换算成每口的具体时间和咀嚼次数，就能用数据检验自己的饮食习惯是否改善。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch3: The Inner Garden and Appetite (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

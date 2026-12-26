@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>内脏循环 | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="内脏循环">内脏循环</h2>
+<p><strong>定义</strong></p>
+<p>内脏循环是供应胃、肠、胰、脾和肝的血液循环。静息时，它约接受心输出量的四分之一。动脉血主要来自腹主动脉的三条分支：</p>
+<ul><li><strong>腹腔干</strong>：供应胃、脾、肝，以及胰和十二指肠的一部分</li><li><strong>肠系膜上动脉</strong>：供应小肠和结肠前半段</li><li><strong>肠系膜下动脉</strong>：供应结肠后半段和直肠上部</li></ul>
+<p>内脏循环的特点是血液可先后流经两套毛细血管。胃、肠、胰、脾的静脉血汇入<strong>门静脉</strong>，进入肝血窦，再经肝静脉流入下腔静脉。因此，肠道吸收的葡萄糖、氨基酸和许多口服药物会先经肝脏处理，再进入体循环。肝血流约 75% 来自门静脉，约 25% 来自肝动脉；但门静脉血含氧较低，两者的供氧量大致各占一半。</p>
+<p><strong>例题：估算内脏血流量</strong></p>
+<p>某人静息心率为 72 次/分，每搏输出量为 70 mL。先求心输出量：</p>
+$$
+CO = HR \times SV = 72 \times 70 = 5040\ \text{mL/min} \approx 5.0\ \text{L/min}
+$$
+<p>内脏血流量按 25% 计算：</p>
+$$
+5.0 \times 0.25 \approx 1.25\ \text{L/min}
+$$
+<p>这些血液最终几乎都流经肝脏，其中门静脉约 0.94 L/min，肝动脉约 0.31 L/min。</p>
+<p><strong>应用：血流如何重新分配</strong></p>
+<p>内脏血管受交感神经、局部代谢物和胃肠激素调节，血流量随身体状态明显变化。下表为健康成人的大致数值：</p>
+<table class="cb-table"><thead><tr><th>状态</th><th>心输出量</th><th>内脏血流量</th><th>所占比例</th></tr></thead><tbody><tr><td>静息空腹</td><td>5 L/min</td><td>1.25 L/min</td><td>25%</td></tr><tr><td>餐后</td><td>6 L/min</td><td>2 L/min</td><td>约 33%</td></tr><tr><td>剧烈运动</td><td>20 L/min</td><td>0.6 L/min</td><td>3%</td></tr></tbody></table>
+<p><em>问题一：饱餐后立即剧烈运动，为什么容易腹部不适？</em></p>
+<p>消化需要增加肠道血流，运动时交感神经却使内脏血管收缩，把血液让给骨骼肌。由表可知，内脏血流量从 2 L/min 降到 0.6 L/min，减少了 70%。肠道供血不足、胃排空减慢，再加上食物的机械牵拉，都可能引起恶心或腹痛。较稳妥的做法是大餐后等待约 2～3 小时再剧烈运动。</p>
+<p><em>问题二：为什么有些老年人餐后会头晕？</em></p>
+<p>餐后内脏血管扩张，较多血液进入腹部。健康人会通过加快心率、收缩其他血管来维持血压；若这种代偿不足，就可能出现<strong>餐后低血压</strong>。少量多餐、减少单餐精制碳水化合物、餐后避免突然站起，有助于减轻症状；反复头晕或晕厥者应就医。</p>
+<p><strong>小结</strong></p>
+<p>分析内脏循环问题时，可依次问三点：心输出量是多少，内脏占多大比例，血管正在收缩还是扩张。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

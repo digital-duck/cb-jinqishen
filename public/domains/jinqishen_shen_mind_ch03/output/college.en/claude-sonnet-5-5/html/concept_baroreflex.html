@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Blood-Pressure Reflex | Jinqishen Shen Mind Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="the-blood-pressure-reflex">The Blood-Pressure Reflex</h2>
+<p>The <strong>baroreflex</strong> is a negative-feedback loop that keeps arterial blood pressure steady from moment to moment. Stretch-sensitive nerve endings called baroreceptors sit in the walls of the aortic arch and the carotid arteries. When pressure rises, the walls stretch and the receptors fire faster. The brainstem responds by raising vagal (parasympathetic) activity and lowering sympathetic activity, so heart rate falls and vessels relax. When pressure drops, the opposite happens and heart rate rises.</p>
+<p>The loop is not instant. Signals must travel to the brainstem and the vessel response builds slowly, so the correction lags the change by roughly 5 seconds. Because the system keeps overcorrecting and re-correcting with this delay, blood pressure and heart rate naturally oscillate with a period of about 10 seconds, or roughly 0.1 cycles per second. This is the resonance frequency of the cardiovascular system.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Cardiac output is the product of heart rate and stroke volume:</p>
+$$CO = HR \times SV$$
+<p>Suppose a person at rest has $HR = 70$ beats/min and $SV = 70$ mL, so $CO = 4900$ mL/min. They stand up quickly and blood pools in the legs, so $SV$ falls to 55 mL. If heart rate stayed at 70, then $CO = 3850$ mL/min, a drop of about 21%. Pressure at the carotid sensors falls, and the baroreflex raises heart rate. At $HR = 88$ beats/min, $CO = 88 \times 55 = 4840$ mL/min, which is almost back to the starting value. Several seconds pass before this correction is complete, which is why some people feel briefly lightheaded when they stand.</p>
+<h3 id="problem-solving-application-slow-breathing">Problem-solving application: slow breathing</h3>
+<p>Breathing also moves heart rate. Heart rate rises slightly on inhalation and falls on exhalation, a pattern called respiratory sinus arrhythmia. At a normal 15 breaths/min, the breathing cycle lasts 4 seconds, which is much faster than the baroreflex rhythm, so the two do not reinforce each other.</p>
+<p><strong>Problem:</strong> What breathing rate matches a 10-second baroreflex cycle?</p>
+<p>Cycles per minute equal 60 seconds divided by the cycle length:</p>
+$$\frac{60 \text{ s/min}}{10 \text{ s/breath}} = 6 \text{ breaths/min}$$
+<p>At this rate, each inhale-exhale cycle lasts 10 seconds, about 5 seconds in and 5 seconds out. Breathing-driven swings in heart rate and baroreflex-driven swings now peak together and add up. Heart rate variability increases, and so does the sensitivity of the reflex, which is why resonance-frequency breathing is used in biofeedback training. Individual resonance rates vary, usually between 4.5 and 7 breaths/min, so practitioners often test a few rates.</p>
+<table class="cb-table"><thead><tr><th>Breathing rate</th><th>Cycle length</th><th>Relation to baroreflex rhythm</th></tr></thead><tbody><tr><td>15 breaths/min</td><td>4 s</td><td>Too fast, little reinforcement</td></tr><tr><td>10 breaths/min</td><td>6 s</td><td>Partial overlap</td></tr><tr><td>6 breaths/min</td><td>10 s</td><td>Matches, so swings are largest</td></tr></tbody></table>
+<p><strong>Check yourself:</strong> At 5 breaths/min, how long is each cycle? (Answer: 12 seconds, a little slower than the typical rhythm but still close for many people.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch3: Breath and Heart (Level: College &middot; Language: EN &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

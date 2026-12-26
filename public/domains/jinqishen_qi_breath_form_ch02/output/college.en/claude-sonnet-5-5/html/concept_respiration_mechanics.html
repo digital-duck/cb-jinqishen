@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Breathing Mechanics | Jinqishen Qi Breath Form Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="breathing-mechanics">Breathing Mechanics</h2>
+<p><strong>Breathing mechanics</strong> is the process by which changes in chest volume create pressure differences that move air into and out of the lungs. Air always flows from higher pressure to lower pressure. The respiratory muscles do not push air directly. They change the volume of the chest cavity, and the pressure changes that result move the air.</p>
+<p><strong>Inhalation</strong> is active. The diaphragm, a dome-shaped muscle under the lungs, contracts and flattens. The external intercostal muscles, between the ribs, lift the ribs up and out. Both actions enlarge the chest. The lungs expand with it, so the pressure inside them falls below atmospheric pressure (about 760 mmHg at sea level), and air flows in.</p>
+<p><strong>Exhalation</strong> during quiet breathing is passive. The muscles relax, the elastic lungs recoil, and the chest volume shrinks. Pressure inside the lungs rises above atmospheric pressure, and air flows out. In forceful breathing, such as during exercise, the internal intercostals and abdominal muscles also contract to push air out faster.</p>
+<p>The relationship behind this is Boyle's law, which says that at constant temperature the pressure of a gas varies inversely with its volume:</p>
+$$P_1 V_1 = P_2 V_2$$
+<h3 id="worked-example">Worked example</h3>
+<p>Suppose the air in the lungs is at 760 mmHg and a volume of 2.50 L at the end of a quiet exhalation. During inhalation the volume rises to 2.51 L. What is the new pressure?</p>
+$$P_2 = \frac{P_1 V_1}{V_2} = \frac{760 \times 2.50}{2.51} \approx 756.9 \text{ mmHg}$$
+<p>The pressure drops by about 3 mmHg. This is a small difference, but it is enough to draw air in. A volume change of only 0.01 L produces it.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>The pressure difference at the start of a breath depends on how much the chest volume changes. This table compares two situations.</p>
+<table class="cb-table"><thead><tr><th>Situation</th><th>Muscles used</th><th>Volume change</th></tr></thead><tbody><tr><td>Quiet breathing</td><td>Diaphragm, external intercostals</td><td>Small (about 0.5 L per breath)</td></tr><tr><td>Heavy exercise</td><td>Plus neck, internal intercostal and abdominal muscles</td><td>Large (several liters per breath)</td></tr></tbody></table>
+<p><strong>Problem.</strong> A person at rest takes 12 breaths per minute, moving about 0.5 L of air per breath. During exercise they take 30 breaths per minute, moving 2.0 L per breath. How much does the volume of air moved per minute (minute ventilation) increase?</p>
+<ul><li>Rest: $12 \times 0.5 = 6$ L/min</li><li>Exercise: $30 \times 2.0 = 60$ L/min</li></ul>
+<p>Minute ventilation rises tenfold. Both a greater chest expansion (more volume per breath) and a faster rate contribute.</p>
+<p><strong>Check your understanding.</strong> A person with a collapsed lung has air enter the chest cavity around the lung. Why can't the diaphragm's contraction draw air into the collapsed lung? (Hint: the pressure difference depends on the lung changing volume along with the chest.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Breath Ch2: The Breath (Level: College &middot; Language: EN &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

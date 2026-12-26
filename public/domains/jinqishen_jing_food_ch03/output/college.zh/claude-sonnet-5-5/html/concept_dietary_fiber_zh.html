@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>膳食纤维 | Jinqishen Jing Food Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="膳食纤维">膳食纤维</h2>
+<p><strong>定义。</strong> 膳食纤维是植物性碳水化合物中不能被人体消化酶分解的部分。它们不在小肠被吸收,而是大部分完整地进入大肠,在那里被肠道菌群部分发酵,或直接随粪便排出。按溶解性可分为两类:</p>
+<table class="cb-table"><thead><tr><th>类型</th><th>特点</th><th>常见来源</th><th>主要作用</th></tr></thead><tbody><tr><td>可溶性纤维</td><td>溶于水,形成凝胶,易被菌群发酵</td><td>燕麦、豆类、苹果、柑橘</td><td>延缓糖和脂类吸收,降低血胆固醇</td></tr><tr><td>不溶性纤维</td><td>不溶于水,吸水膨胀</td><td>麦麸、全谷物、蔬菜的茎叶</td><td>增加粪便体积,促进肠道蠕动</td></tr></tbody></table>
+<p>菌群发酵纤维会产生短链脂肪酸(如丁酸),它们是结肠上皮细胞的重要能量来源。因为人体几乎不吸收纤维,常用的估算值约为 $2\ \text{kcal/g}$,低于可消化碳水化合物的 $4\ \text{kcal/g}$。</p>
+<p><strong>推荐摄入量。</strong> 成年人每日约需 $25$–$30\ \text{g}$。多数人实际摄入量明显不足。</p>
+<p><strong>例题。</strong> 小明一天的饮食如下,请估算他的纤维摄入量,并判断是否达标(目标取 $25\ \text{g}$)。</p>
+<table class="cb-table"><thead><tr><th>食物</th><th>纤维含量</th></tr></thead><tbody><tr><td>早餐:燕麦片 40 g</td><td>约 4 g</td></tr><tr><td>午餐:白米饭 + 炒青菜</td><td>约 3 g</td></tr><tr><td>加餐:苹果 1 个</td><td>约 4 g</td></tr><tr><td>晚餐:面条 + 少量蔬菜</td><td>约 3 g</td></tr></tbody></table>
+<p>总量:</p>
+$$4 + 3 + 4 + 3 = 14\ \text{g}$$
+<p>缺口为 $25 - 14 = 11\ \text{g}$,仅达到目标的 $\frac{14}{25} = 56\%$。</p>
+<p><strong>问题解决应用。</strong> 如何用常见食物补足 $11\ \text{g}$?</p>
+<ul><li>把午餐白米饭换成糙米饭,约增加 $2\ \text{g}$。</li><li>晚餐加半杯煮熟的黑豆(约 $7\ \text{g}$)。</li><li>面条换成全麦面条,再增加约 $2\ \text{g}$。</li></ul>
+<p>合计增加约 $2 + 7 + 2 = 11\ \text{g}$,恰好补足缺口。</p>
+<p>两点实践提示:</p>
+<ul><li><strong>循序渐进。</strong> 若纤维摄入突然大幅增加,发酵产气会引起腹胀,应在一到两周内逐步增加。</li><li><strong>同时多喝水。</strong> 不溶性纤维需要水分才能发挥增加粪便体积的作用,水不足时反而可能加重便秘。</li></ul>
+<p>另外要区分食物与补充剂:天然食物的纤维常伴随维生素、矿物质和植物化学物,而单一纤维补充剂不具备这些成分,因此一般优先通过饮食获取。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch3: The Inner Garden and Appetite (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四气 | Jinqishen Jing Food Ch05</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="四气">四气</h2>
+<p><strong>四气</strong>是中医对食物和药物性质的一种分类，分为寒、凉、温、热四类，介于其间、偏性不明显的称为<strong>平性</strong>。分类依据是食物进入人体后被认为产生的作用，而不是食物本身的温度：冰镇的羊肉仍属温性，煮热的绿豆汤仍属凉性。这些类别来自传统观察和经验归纳，并非实验室测量的结果。</p>
+<h3 id="常见食材的归类">常见食材的归类</h3>
+<table class="cb-table"><thead><tr><th>类别</th><th>常见食材</th><th>中医认为的作用倾向</th></tr></thead><tbody><tr><td>寒凉</td><td>西瓜、苦瓜、绿豆、梨、螃蟹</td><td>清热、降火</td></tr><tr><td>平性</td><td>大米、山药、鸡蛋、胡萝卜</td><td>作用平和，适合日常食用</td></tr><tr><td>温热</td><td>生姜、羊肉、桂圆、韭菜、辣椒</td><td>温中、散寒</td></tr></tbody></table>
+<p>各家对个别食物的归类会有出入，产地、品种和烹调方法也可能影响判断。查到不同说法时，应把归类看作大致倾向，而非固定数值。</p>
+<h3 id="实例-吃螃蟹为什么配姜醋">实例：吃螃蟹为什么配姜醋</h3>
+<p>中医认为螃蟹性寒，脾胃虚寒的人多吃容易腹部不适。搭配的思路分三步：</p>
+<ol><li>判断主料的偏性：螃蟹属寒。</li><li>选择偏性相反的配料：生姜性温，醋一般也归为温性。</li><li>用配料缓和主料，使整道菜不至于过寒。</li></ol>
+<p>姜醋还能去腥提鲜，这也是这种吃法流行的原因。不过，姜醋不能可靠地杀灭细菌和寄生虫，螃蟹必须彻底蒸熟；对蟹过敏的人，配姜醋也不能避免过敏。</p>
+<h3 id="应用-为不同情况选择食材">应用：为不同情况选择食材</h3>
+<p>《素问·至真要大论》提出“寒者热之，热者寒之”，意思是寒证用温热的方法调理，热证用寒凉的方法调理。应用时先看人的状态，再选食物的性质。</p>
+<pre class="mermaid">flowchart TD
+    A[观察身体状态] --> B{偏寒还是偏热}
+    B -->|怕冷、喜热饮| C[选温热食材]
+    B -->|怕热、口渴| D[选寒凉食材]
+    B -->|无明显偏向| E[以平性食材为主]
+    C --> F[适量食用并观察反应]
+    D --> F
+    E --> F</pre>
+<p><em>按“寒者热之，热者寒之”选择食材的基本思路。</em></p>
+<p><strong>练习</strong>：小林平时怕冷，喝冷饮后常觉得胃不舒服，晚餐想喝汤。绿豆汤和生姜羊肉汤，哪一种更合适？</p>
+<p><strong>分析</strong>：按四气的思路，小林的表现偏寒，宜选温热的生姜羊肉汤，绿豆汤性凉，不宜多喝。如果换成夏天怕热、口渴的人，选择则相反。</p>
+<p>四气只能帮助理解传统的饮食搭配，不能代替诊断和治疗。例如，糖尿病患者选择西瓜或桂圆时，首先要考虑含糖量和食用量，而不是寒热；发热不退或持续腹痛时，应及时就医。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch5: Food as Medicine — Nourishing, Building Up, Therapy (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>五谷为养 | Jinqishen Jing Food Ch05</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="五谷为养">五谷为养</h2>
+<p><strong>定义。</strong> 《素问·藏气法时论》说:“毒药攻邪,五谷为养,五果为助,五畜为益,五菜为充,气味合而服之,以补精益气。”中医(TCM)认为,这段话把“药”和“食”分成两种任务:药物性偏,用来对付特定的病邪,所以称“毒药攻邪”;日常饮食则负责长期供养身体,以谷类为主食(“养”),水果、肉类、蔬菜依次起辅助、补益、充实的作用(“助”“益”“充”)。“谷肉果菜养人”是对同一思路的另一种概括:吃饭是日常的事,药是临时的事。</p>
+<p>用营养学的话说,这是一种以谷类为能量基础、搭配多样食物的膳食模式。这一点可以直接量化:成年人的能量需求中,碳水化合物通常占 $50\%$ 至 $65\%$,而谷类正是主要来源。</p>
+<p><strong>例题。</strong> 一位成年人每天需要约 $2000\ \text{kcal}$。碳水化合物每克约提供 $4\ \text{kcal}$。若碳水化合物占能量的 $55\%$,谷类和其他食物各需提供多少克碳水化合物?</p>
+<p>先算碳水化合物提供的能量:</p>
+$$2000 \times 0.55 = 1100\ \text{kcal}$$
+<p>换算成质量:</p>
+$$\frac{1100\ \text{kcal}}{4\ \text{kcal/g}} = 275\ \text{g}$$
+<p>若其中约三分之二来自谷类和薯类,则谷类约为 $275 \times \frac{2}{3} \approx 183\ \text{g}$ 碳水化合物。生米或面粉中碳水化合物约占 $75\%$,所以折合干重约 $183 \div 0.75 \approx 245\ \text{g}$。这与常见的膳食指南建议(每日谷薯类约 250–400 g)大致相符。其余碳水化合物来自水果、豆类和蔬菜。</p>
+<p><strong>应用:分清“养”与“攻”。</strong> 这段经文的实用价值在于分工:</p>
+<table class="cb-table"><thead><tr><th>情形</th><th>该做什么</th><th>对应的原则</th></tr></thead><tbody><tr><td>长期的能量和营养供给</td><td>主食为谷类,配蔬果、蛋奶肉豆</td><td>谷肉果菜养人</td></tr><tr><td>明确的疾病(如细菌感染、糖尿病)</td><td>就医,用有明确证据的药物治疗</td><td>毒药攻邪</td></tr><tr><td>轻度的食欲或消化不佳</td><td>先调整饮食,持续不缓解则就医</td><td>先“养”,不行再“攻”</td></tr></tbody></table>
+<p><strong>练习。</strong> 一位朋友说:“我每天只喝汤药,不吃主食,这样身体就不需要谷物了。”请用上面的分工思路和热量计算回答:(1)他每天缺少多少碳水化合物?(2)为什么汤药不能代替日常饮食?</p>
+<p><strong>参考思路。</strong> (1)按上面的例子,他缺少约 $275\ \text{g}$ 碳水化合物,相当于每日 $1100\ \text{kcal}$ 的能量缺口,长期如此会消耗体内的脂肪和蛋白质。(2)汤药的剂量小、目的是针对某种病证,不能提供足够的能量和营养。经文本身也把药与食区分开:“养”靠食物,“攻”才靠药。需要注意,“五谷为养”是一种饮食结构的原则,它并不意味着单吃谷类就够;经文同时要求果、畜、菜搭配,与现代“食物多样”的建议方向一致。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch5: Food as Medicine — Nourishing, Building Up, Therapy (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

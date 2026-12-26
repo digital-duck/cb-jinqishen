@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>呼吸力学 | Jinqishen Qi Breath Form Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="呼吸力学">呼吸力学</h2>
+<p><strong>呼吸力学</strong>研究空气如何被推入和拉出肺部。核心原理很简单:肺本身没有肌肉,不能主动扩张,它靠胸腔容积的变化被动地跟着变化。气体总是从压力高的地方流向压力低的地方,所以只要改变胸腔容积,就能改变肺内压,从而驱动气流。</p>
+<h3 id="定义-容积-压力与气流">定义:容积、压力与气流</h3>
+<p>吸气时,膈肌收缩并下移,肋间外肌收缩并把肋骨向上、向外提起,胸腔容积增大。肺内压降到大气压以下,空气流入。平静呼气时,这些肌肉放松,胸廓和肺依靠自身弹性回缩,容积减小,肺内压高于大气压,空气流出。用力呼气(如吹气球、剧烈运动)时,腹肌和肋间内肌会主动收缩,帮助压缩胸腔。</p>
+<p>容积与压力之间的关系可以用玻意耳定律描述:温度不变时,一定量气体的压力与容积成反比,</p>
+$$P_1 V_1 = P_2 V_2$$
+<p>下表总结了两个时相的变化:</p>
+<table class="cb-table"><thead><tr><th>时相</th><th>主要肌肉</th><th>胸腔容积</th><th>肺内压</th><th>气流方向</th></tr></thead><tbody><tr><td>吸气</td><td>膈肌、肋间外肌收缩</td><td>增大</td><td>低于大气压</td><td>进入肺</td></tr><tr><td>平静呼气</td><td>肌肉放松</td><td>减小</td><td>高于大气压</td><td>流出肺</td></tr></tbody></table>
+<h3 id="worked-example-吸气时的压力变化">worked example:吸气时的压力变化</h3>
+<p>设吸气前肺内气体容积为 $V_1 = 2.5\ \text{L}$,压力等于大气压 $P_1 = 760\ \text{mmHg}$。膈肌收缩后,肺容积在气流尚未进入的瞬间增大到 $V_2 = 2.6\ \text{L}$。求此时的肺内压 $P_2$:</p>
+$$P_2 = \frac{P_1 V_1}{V_2} = \frac{760 \times 2.5}{2.6} \approx 730.8\ \text{mmHg}$$
+<p>肺内压比大气压低约 $29\ \text{mmHg}$,空气因此流入,直到肺内压重新回到 760 mmHg。这个数值是为说明原理而做的简化。真实的平静吸气中,肺内压只比大气压低约 1 到 3 mmHg,因为气流几乎同步补充进来。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>问题一:</strong> 一名患者因外伤导致一侧肋骨骨折,吸气时疼痛,呼吸变浅。为什么这会降低通气量?</p>
+<p>分析:吸气深度取决于胸腔容积增加的幅度。疼痛限制了肋骨提起和膈肌下移,$V_2$ 与 $V_1$ 之差变小,肺内压下降幅度变小,流入的空气量也随之减少。</p>
+<p><strong>问题二:</strong> 气胸(胸膜腔进入空气)时,肺为什么会塌陷?</p>
+<p>分析:正常情况下,胸膜腔内压低于大气压,使肺紧贴胸壁,随胸廓一起扩张。空气进入胸膜腔后,这个负压消失,肺依靠自身弹性回缩而塌陷,胸廓扩张就带不动肺了。</p>
+<p><strong>问题三:</strong> 为什么说"深呼吸时多用膈肌"比"只抬胸"更有效?</p>
+<p>分析:膈肌下移能明显增加胸腔的上下径,通常承担平静吸气时大部分的容积变化。只靠抬胸,容积增加有限,还会动用颈部辅助肌,更容易疲劳。</p>
+<p><strong>小结:</strong> 分析任何呼吸问题时,都可以按同一条顺序提问:哪块肌肉改变了胸腔容积?容积变化让肺内压如何变化?气流因此朝哪个方向流动?</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Breath Ch2: The Breath (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

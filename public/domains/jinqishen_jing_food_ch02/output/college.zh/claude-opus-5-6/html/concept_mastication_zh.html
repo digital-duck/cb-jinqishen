@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>咀嚼 | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="咀嚼">咀嚼</h2>
+<p>唐代孙思邈《千金要方·养性》录有歌诀：“美食须熟嚼，生食不粗吞。”意思是，吃东西要充分嚼细，不要囫囵吞下。这句话谈的正是消化的第一步。</p>
+<p><strong>咀嚼</strong>是用牙齿、舌头和咀嚼肌把食物切碎、磨细，并与唾液混合成柔软食团的过程。平时它靠脑干控制的节律自动进行，但你随时可以改变快慢和次数。在消化的各个步骤中，只有它能全程由意识掌控。</p>
+<p>咀嚼有三个作用：</p>
+<ul><li><strong>磨碎</strong>：增大食物的表面积，让消化酶更容易接触食物。</li><li><strong>混合</strong>：唾液润滑食团，便于吞咽；其中的唾液淀粉酶开始分解淀粉。</li><li><strong>减速</strong>：拉长进餐时间，让饱腹信号来得及发挥作用。</li></ul>
+<h3 id="例题-嚼碎能增加多少表面积">例题：嚼碎能增加多少表面积？</h3>
+<p>把一块边长 2 厘米的熟土豆近似看作立方体，假设它被嚼成边长 0.2 厘米的小方块。</p>
+<ol><li>原来的表面积：$6 \times 2^2 = 24$ 平方厘米。</li><li>小方块的数量：$(2 / 0.2)^3 = 1000$ 块。</li><li>嚼碎后的总表面积：$1000 \times 6 \times 0.2^2 = 240$ 平方厘米。</li></ol>
+<p>土豆的总量没变，表面积却增加到原来的 10 倍。真实的食物碎粒大小不一，但道理相同：颗粒越小，酶的作用面越大。胃也会继续研磨食物，所以嚼得不够细并不等于无法消化，只是把更多工作留给了胃。</p>
+<h3 id="应用-放慢一顿午餐">应用：放慢一顿午餐</h3>
+<p>小林吃午饭只用几分钟，常常吃完才觉得过饱。假设这顿饭共 30 口，每分钟咀嚼 75 次，比较两种吃法：</p>
+<table class="cb-table"><thead><tr><th>吃法</th><th>每口次数</th><th>总次数</th><th>咀嚼用时</th></tr></thead><tbody><tr><td>原来</td><td>10</td><td>300</td><td>4 分钟</td></tr><tr><td>调整后</td><td>25</td><td>750</td><td>10 分钟</td></tr></tbody></table>
+<p>仅咀嚼一项就多出 6 分钟。饱腹感通常在开始进食后约 20 分钟才变得明显，因此小林还可以在两口之间放下筷子，进一步延长用餐时间。一些短期实验发现，增加咀嚼次数会减少当餐的进食量，但这不能保证长期减重。</p>
+<p>实际操作时，不必死守某个数字：</p>
+<ol><li>每口少取一些，咽下后再夹下一口。</li><li>按质地调整：坚果、肉类和生蔬菜多嚼，豆腐和粥可以少嚼。</li><li>以食物变得细软、没有明显硬块为吞咽标准。</li></ol>
+<p>如果因牙痛、缺牙或假牙不合适而嚼不动，应先看牙医，并暂时选择软烂或切碎的食物。若进食时经常呛咳，则应就医检查吞咽功能，不能只靠多嚼来解决。</p>
+<p><strong>想一想</strong>：慢慢咀嚼一口白米饭，为什么会渐渐尝到甜味？因为唾液淀粉酶把部分淀粉分解成了麦芽糖等带甜味的糖。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

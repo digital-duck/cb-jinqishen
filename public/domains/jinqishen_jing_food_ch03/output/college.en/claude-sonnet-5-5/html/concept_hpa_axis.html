@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The HPA Axis | Jinqishen Jing Food Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="the-hpa-axis">The HPA Axis</h2>
+<p>The <strong>HPA axis</strong> (hypothalamic–pituitary–adrenal axis) is the body's main hormonal stress system. It is a chain of three glands, each signaling the next, and it ends with the release of the hormone <strong>cortisol</strong> into the blood. Unlike the fast, nerve-driven "fight-or-flight" surge of adrenaline, the HPA axis works over minutes to hours and sustains the body's response to a continuing demand.</p>
+<p><strong>The chain, step by step</strong></p>
+<ul><li><strong>Hypothalamus</strong> (brain): when the brain detects a stressor, such as an exam, an injury, or fasting, the hypothalamus releases corticotropin-releasing hormone (CRH).</li><li><strong>Anterior pituitary</strong> (base of the brain): CRH prompts it to release adrenocorticotropic hormone (ACTH) into the bloodstream.</li><li><strong>Adrenal cortex</strong> (outer layer of the adrenal glands, atop the kidneys): ACTH prompts it to release cortisol.</li></ul>
+<p>Cortisol raises blood glucose by stimulating the liver to make new glucose, mobilizes fuel from fat and protein, and suppresses inflammation. It also acts as the off-switch. Cortisol travels back to the hypothalamus and pituitary and reduces CRH and ACTH release, a <strong>negative feedback loop</strong>.</p>
+<pre class="mermaid">flowchart TD
+    A[Stressor detected by brain] --> B[Hypothalamus releases CRH]
+    B --> C[Pituitary releases ACTH]
+    C --> D[Adrenal cortex releases cortisol]
+    D --> E[Raised blood glucose and reduced inflammation]
+    D -. negative feedback .-> B
+    D -. negative feedback .-> C</pre>
+<p><em>The HPA axis: CRH, then ACTH, then cortisol, with cortisol feeding back to shut down the upper two steps.</em></p>
+<p><strong>Worked example: a daily rhythm</strong></p>
+<p>Cortisol follows a daily (circadian) pattern. Blood levels typically peak about 30 to 45 minutes after waking, at roughly 10 to 20 µg/dL in a morning sample, and fall to under 5 µg/dL around midnight. A person who wakes at 7:00 a.m. would expect the highest level near 7:30 to 7:45 a.m. The morning peak helps mobilize energy for the day. A stressor adds a temporary spike on top of this baseline, and negative feedback then pulls levels back down.</p>
+<p><strong>Problem-solving application</strong></p>
+<p>A patient has a morning cortisol of 2 µg/dL and fatigue, low blood pressure, and weight loss. Using the axis, you can work out where the fault lies by measuring ACTH:</p>
+<ul><li><strong>Low cortisol, high ACTH</strong>: the pituitary is calling for more cortisol, but the adrenal glands cannot respond. This points to a problem in the adrenals (primary adrenal insufficiency). Feedback is weak because cortisol is low, so ACTH rises.</li><li><strong>Low cortisol, low ACTH</strong>: the signal itself is missing, which points to the pituitary or hypothalamus.</li></ul>
+<p>The same reasoning applies to excess cortisol. A patient taking a synthetic glucocorticoid such as prednisone will have low CRH and ACTH, because the drug acts like cortisol on the feedback loop. Their adrenal glands can shrink from lack of stimulation, and this is why such drugs must be tapered rather than stopped suddenly.</p>
+<p><strong>Key idea:</strong> Read the HPA axis as a feedback circuit. Whenever one hormone is abnormal, check the hormones upstream and downstream to locate the break.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch3: The Inner Garden and Appetite (Level: College &middot; Language: EN &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

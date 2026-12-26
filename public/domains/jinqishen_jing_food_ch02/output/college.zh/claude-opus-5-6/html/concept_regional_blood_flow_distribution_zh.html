@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>血流的区域分配 | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="血流的区域分配">血流的区域分配</h2>
+<p><strong>定义</strong>　血流的区域分配，是指身体通过收缩或舒张各器官的小动脉，把心输出量按当下需要分给肌肉、胃肠、皮肤、脑等部位。各器官的血管大体并联，因此每个器官的血流量取决于血压差和自身的血管阻力：</p>
+$$Q=\frac{\Delta P}{R}$$
+<p>其中 $Q$ 为血流量，$\Delta P$ 为动静脉压差，$R$ 为血管阻力。在理想的层流条件下，阻力与血管半径的四次方成反比，所以半径只增加 20%，血流量就约为原来的 $1.2^4\approx 2.1$ 倍。口径的微小变化，足以大幅改变血流去向。</p>
+<p>调节主要来自两方面：</p>
+<ul><li><strong>全身性调节</strong>：运动时交感神经兴奋，使胃肠、肾脏等处的血管收缩。</li><li><strong>局部调节</strong>：工作中的肌肉产生二氧化碳、腺苷等代谢产物，局部氧气减少，使当地血管舒张，抵消交感神经的收缩作用。</li></ul>
+<p><strong>例题</strong>　某人安静时心输出量为 5 L/min，剧烈运动时为 25 L/min。各器官所占比例的典型近似值如下：</p>
+<table class="cb-table"><thead><tr><th>器官</th><th>安静占比</th><th>安静血流量（L/min）</th><th>运动占比</th><th>运动血流量（L/min）</th></tr></thead><tbody><tr><td>骨骼肌</td><td>20%</td><td>1.00</td><td>84%</td><td>21.00</td></tr><tr><td>胃肠与肝</td><td>27%</td><td>1.35</td><td>3%</td><td>0.75</td></tr><tr><td>肾</td><td>22%</td><td>1.10</td><td>2%</td><td>0.50</td></tr><tr><td>脑</td><td>15%</td><td>0.75</td><td>3%</td><td>0.75</td></tr><tr><td>皮肤</td><td>5%</td><td>0.25</td><td>3%</td><td>0.75</td></tr><tr><td>心肌及其他</td><td>11%</td><td>0.55</td><td>5%</td><td>1.25</td></tr></tbody></table>
+<p>问：肌肉和脑的血流量各如何变化？</p>
+<ol><li>肌肉：安静时 $5\times 20\%=1$ L/min，运动时 $25\times 84\%=21$ L/min，增至 21 倍。心输出量只增至 5 倍，其余增幅来自重新分配。</li><li>脑：安静时 $5\times 15\%=0.75$ L/min，运动时 $25\times 3\%=0.75$ L/min，基本不变。</li></ol>
+<p>可见，<strong>占比下降不等于血流量减少</strong>，必须乘以心输出量再比较。</p>
+<p><strong>应用</strong>　小林在炎热的中午饱餐后立即快跑，很快感到腹部不适、体力下降。怎样分析？</p>
+<ol><li><strong>找出需求</strong>：肌肉需要供氧，皮肤需要血液来散热，胃肠需要血液来消化和吸收。</li><li><strong>判断限制</strong>：心输出量有上限，出汗脱水还会减少回心血量，三方需求难以同时满足。</li><li><strong>推断结果</strong>：胃肠血流减少，可能引起不适；皮肤与肌肉争夺血流，使心率升高、耐力下降，体温也更易上升。</li><li><strong>提出对策</strong>：大餐后等待约 2～3 小时再剧烈运动，避开高温时段，适量补水，并降低强度。</li></ol>
+<p>运动后也要留意：若突然停下站立不动，腿部血管仍然舒张，又失去了肌肉收缩对静脉血的推动，血液便会积在下肢，可能导致头晕。因此应慢走几分钟，让血流分配逐步恢复。</p>
+<p>遇到类似问题，可依次追问：哪些器官的需求增加了？心输出量能增加多少？哪些器官的血流会被削减？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

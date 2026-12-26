@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gas Exchange | Jinqishen Qi Breath Form Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gas-exchange">Gas Exchange</h2>
+<p><strong>Gas exchange</strong> is the movement of oxygen ($\text{O}_2$) from inhaled air into the blood, and of carbon dioxide ($\text{CO}_2$) from the blood into air to be exhaled. It happens in the <strong>alveoli</strong>, the tiny air sacs at the ends of the airways. Each alveolus is wrapped in capillaries, and only a thin barrier (alveolar wall plus capillary wall, less than 1 µm thick) separates air from blood.</p>
+<p>Gases move by <strong>diffusion</strong>: each gas flows from where its partial pressure is higher to where it is lower. Partial pressure is the share of total pressure contributed by one gas. At sea level, air pressure is about 760 mmHg and air is about 21% oxygen, so:</p>
+$$P_{\text{O}_2} \approx 0.21 \times 760 \approx 160 \text{ mmHg}$$
+<p>In the alveolus, inhaled air mixes with air already in the lungs and picks up water vapor and $\text{CO}_2$, so alveolar $P_{\text{O}_2}$ is lower, about 100 mmHg.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Blood arriving at the lungs has returned from the body's tissues, so it is low in oxygen and high in carbon dioxide.</p>
+<table class="cb-table"><thead><tr><th>Gas</th><th>Arriving blood (mmHg)</th><th>Alveolar air (mmHg)</th><th>Net direction</th></tr></thead><tbody><tr><td>Oxygen</td><td>about 40</td><td>about 100</td><td>air to blood</td></tr><tr><td>Carbon dioxide</td><td>about 46</td><td>about 40</td><td>blood to air</td></tr></tbody></table>
+<p>Oxygen has a 60 mmHg gradient, so it moves into the blood. Carbon dioxide has only a 6 mmHg gradient, but it dissolves far more easily than oxygen, so it still clears efficiently.</p>
+<p>A red blood cell spends about 0.75 s in a capillary at rest. Oxygen equilibrates in roughly the first 0.25 s, so blood leaving the lungs is already almost fully loaded, with a $P_{\text{O}_2}$ near 100 mmHg and hemoglobin about 97–99% saturated. At rest there is a reserve of about two-thirds of the contact time.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> During hard exercise, blood flows faster and contact time in the capillary drops to about 0.3 s. Will a healthy person's blood still be fully oxygenated?</p>
+<p><strong>Reasoning:</strong> Equilibration takes about 0.25 s, so 0.3 s is still enough. Healthy people keep their arterial oxygen saturation during exercise, and the reserve explains why. The same reasoning shows where trouble starts:</p>
+<ul><li><strong>Thickened barrier</strong> (for example, fibrosis): diffusion slows, so equilibration may take longer than the available time. Low oxygen may then appear first during exertion, when contact time is short.</li><li><strong>Reduced surface area</strong> (for example, emphysema destroys alveolar walls): fewer alveoli means less exchange.</li><li><strong>Low inspired oxygen</strong> (high altitude): the starting gradient shrinks. At 3,000 m, air pressure is about 70% of sea level, so inspired $P_{\text{O}_2}$ falls to about 110 mmHg and the gradient is much smaller.</li></ul>
+<p><strong>Takeaway:</strong> In a healthy person at rest, the lungs are not the limit on oxygen delivery, because blood is almost fully loaded before it leaves. When oxygen delivery falls short, check three things: the pressure gradient, the barrier thickness and surface area, and the contact time.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Breath Ch2: The Breath (Level: College &middot; Language: EN &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

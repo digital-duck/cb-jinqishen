@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>调息节律与心率变异性 | Jinqishen Shen Mind Ch06</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="调息节律与心率变异性">调息节律与心率变异性</h2>
+<p><strong>定义</strong></p>
+<p>调息节律，是指用稳定、舒适的节奏放慢呼吸，通常接近每分钟6次。<strong>心率变异性</strong>（HRV）是相邻两次心跳之间时间间隔的波动程度。健康的心脏并不像节拍器那样均匀跳动：吸气时心率略快，呼气时略慢，这种现象称为呼吸性窦性心律不齐，主要由迷走神经调节。</p>
+<p>呼吸放慢到每分钟6次左右时，呼吸引起的心率波动与血压反射的节律趋于同步，波动幅度通常达到较大值。最合适的频率因人而异，多在每分钟4.5至7次之间。在中医里，“调息”指调整呼吸，是气功练习的基本环节，同样强调柔和自然、不可强求。</p>
+<p><strong>例题演示</strong></p>
+<p>小林吸气4秒、呼气6秒，中间不憋气。他的呼吸频率是：</p>
+$$
+f = \frac{60}{4+6} = 6 \text{ 次/分}
+$$
+<p>练习中，他测得四个连续的心跳间期：800、850、820、870毫秒。常用的HRV指标RMSSD，是相邻间期之差的均方根。三个差值依次为50、−30、50毫秒，因此：</p>
+$$
+\text{RMSSD} = \sqrt{\frac{50^2+(-30)^2+50^2}{3}} \approx 44 \text{ 毫秒}
+$$
+<p>这里只用四个间期演示算法，实际测量一般需要1至5分钟的记录。</p>
+<p><strong>解决问题</strong></p>
+<p>小周平时每分钟呼吸15次。她第一次练习就直接降到6次，并且每口气都用力吸满，两分钟后感到头晕、指尖发麻。问题出在哪里？</p>
+<p>最可能的原因是换气过度：呼吸虽然慢了，但每次吸入过深，二氧化碳排出过多。她应当先停下来，恢复自然呼吸，等症状消失后再按下表逐步调整。</p>
+<table class="cb-table"><thead><tr><th>阶段</th><th>吸气</th><th>呼气</th><th>频率</th></tr></thead><tbody><tr><td>起步</td><td>2秒</td><td>3秒</td><td>12次/分</td></tr><tr><td>过渡</td><td>3秒</td><td>4.5秒</td><td>8次/分</td></tr><tr><td>目标</td><td>4秒</td><td>6秒</td><td>6次/分</td></tr></tbody></table>
+<p>练习时把握以下几点：</p>
+<ul><li>每个阶段先练3至5分钟，感觉轻松再进入下一阶段。</li><li>吸气只到舒适的程度，不必吸满，也不憋气。</li><li>若出现气急、头晕或紧张，就退回上一阶段或停止练习。</li><li>有心肺疾病者，应先咨询医生。</li></ul>
+<p><strong>怎样解读数据</strong></p>
+<p>比较HRV时，应在相同时间、相同姿势和相同呼吸方式下测量，并观察数周的趋势。练习时数值升高，部分是慢呼吸本身的即时效应，不能直接说明长期健康已经改善。睡眠、饮酒、疾病和训练负荷也会影响结果，所以不宜与他人比较高低。如果为了追求“正好6次”而感到吃力，就应放宽节奏：舒适比精确更重要。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch6: Heaven and Human as One (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

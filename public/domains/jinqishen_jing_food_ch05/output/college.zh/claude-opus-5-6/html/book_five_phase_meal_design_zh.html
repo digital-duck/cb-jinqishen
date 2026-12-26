@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>概念书: 五行膳食设计 — Jinqishen Jing Food Ch05</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+nav.toc{position:sticky;top:0;height:100vh;overflow-y:auto;
+        background:#1e3a5f;color:#e8f0fe;padding:24px 16px}
+nav.toc h2{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;
+           color:#90b4e8;margin-bottom:14px;font-family:system-ui,sans-serif}
+nav.toc ol{list-style:decimal inside;padding:0}
+nav.toc li{margin-bottom:7px;font-size:.85rem;line-height:1.4;font-family:system-ui,sans-serif}
+nav.toc a{color:#a8c8f0;text-decoration:none}
+nav.toc a:hover{color:#fff}
+nav.toc li.toc-target{font-weight:700}
+nav.toc li.toc-target a{color:#fff}
+main{padding:48px 64px;max-width:860px}
+h1.book-title{font-size:2rem;color:#1e3a5f;margin-bottom:4px}
+.subtitle{color:#666;margin-bottom:48px;font-size:1rem;font-style:italic;font-family:system-ui,sans-serif}
+section{margin-bottom:56px;border-top:1px solid #e0e0d8;padding-top:40px}
+section:first-of-type{border-top:none;padding-top:0}
+@media(max-width:768px){.page{grid-template-columns:1fr}
+nav.toc{position:relative;height:auto}}
+</style>
+</head>
+<body>
+<div class="page">
+  <nav class="toc">
+    <h2>目录</h2>
+    <ol>
+<li><a href="concept_five_phase_correspondences_zh.html">五行归类</a></li>
+<li><a href="concept_yin_yang_zh.html">阴阳</a></li>
+<li><a href="concept_four_natures_siqi_zh.html">四气</a></li>
+<li><a href="concept_balanced_plate_zh.html">均衡餐盘</a></li>
+<li><a href="concept_dampness_and_phlegm_zh.html">湿与痰浊</a></li>
+<li><a href="concept_five_colors_foods_zh.html">食物五色</a></li>
+<li><a href="concept_five_flavors_wuwei_zh.html">五味</a></li>
+<li><a href="concept_five_grains_wugu_weiyang_zh.html">五谷为养</a></li>
+<li><a href="concept_whole_vs_ultra_processed_food_zh.html">天然食物与超加工食品</a></li>
+<li><a href="concept_constitution_based_eating_zh.html">按体质饮食</a></li>
+<li><a href="concept_daily_nourishing_shiyang_zh.html">食养</a></li>
+<li><a href="concept_food_medicine_continuum_yaoshi_tongyuan_zh.html">药食同源</a></li>
+<li><a href="concept_prenatal_postnatal_qi_zh.html">先天之本与后天之本</a></li>
+<li><a href="concept_food_and_drug_two_views_zh.html">食与药：两种看法</a></li>
+<li><a href="concept_food_tonifying_shibu_zh.html">食补</a></li>
+<li><a href="concept_spleen_transformation_transport_zh.html">脾主运化</a></li>
+<li><a href="concept_food_therapy_shiliao_zh.html">食疗</a></li>
+<li><a href="concept_warm_cooked_food_principle_zh.html">温热熟食原则</a></li>
+<li><a href="concept_medicinal_congee_and_soups_zh.html">药粥与汤羹</a></li>
+<li><a href="concept_seasonal_eating_zh.html">四时饮食</a></li>
+<li class="toc-target"><a href="concept_five_phase_meal_design_zh.html">五行膳食设计</a></li>
+</ol>
+  </nav>
+  <main>
+    <h1 class="book-title">概念书: 五行膳食设计</h1>
+    <p class="subtitle">Jinqishen Jing Food Ch05 &middot; Generated by SPL</p>
+    <section>
+      <section>
+      <h2 id="学以致用-五行膳食设计">学以致用：五行膳食设计</h2>
+<p>五行膳食设计要做的，是排出一周既合乎现代营养，又合乎中医思路的三餐：以天然食物为主、搭配均衡，五味五色适度，兼顾时令与体质，需要时配一碗粥或汤。前面各章回答的是"为什么"和"是什么"，这里回答"今天吃什么"，所以它是全书自然的终点。</p>
+<h3 id="各个概念如何汇合">各个概念如何汇合</h3>
+<ul><li><strong>食养</strong>定底子：每天有全谷、蔬菜、蛋白质，《中国居民膳食指南》建议每日蔬菜不少于300克。</li><li><strong>五味</strong>管调和：酸苦甘辛咸都不过量，"咸"不等于多盐，每日食盐应少于5克。</li><li><strong>四时饮食</strong>选食材：冬季多用应季的萝卜、白菜，多用炖煮。</li><li><strong>按体质饮食</strong>做微调：同一张食谱，怕冷者与易上火者各换一两样。</li><li><strong>药粥与汤羹</strong>作补充：清淡温热，适合早晚。</li></ul>
+<h3 id="冬季一周示例">冬季一周示例</h3>
+<table class="cb-table"><thead><tr><th>日</th><th>早餐</th><th>午餐</th><th>晚餐</th><th>全谷</th><th>颜色</th><th>寒热</th><th>体质调整</th></tr></thead><tbody><tr><td>一</td><td>燕麦粥、鸡蛋、橘子</td><td>糙米饭、清蒸鱼、菠菜</td><td>番茄豆腐汤、杂粮馒头</td><td>有</td><td>4种</td><td>平衡</td><td>一般不需要</td></tr><tr><td>二</td><td>小米南瓜粥、鸡蛋</td><td>二米饭、木耳鸡片、西兰花</td><td>萝卜豆腐汤、全麦饼</td><td>有</td><td>4种</td><td>平衡</td><td>怕冷者汤中加姜</td></tr><tr><td>三</td><td>全麦面包、牛奶、苹果</td><td>红豆糙米饭、白菜炖肉</td><td>紫菜蛋花汤、荞麦面、青菜</td><td>有</td><td>5种</td><td>略凉</td><td>怕冷者荞麦面换小米饭</td></tr><tr><td>四</td><td>黑芝麻燕麦糊、鸡蛋</td><td>米饭、萝卜炖羊肉、菠菜</td><td>山药小米粥、豆腐干、芥蓝</td><td>有</td><td>4种</td><td>略温</td><td>易上火者羊肉换鸭肉</td></tr><tr><td>五</td><td>玉米、豆浆、鸡蛋</td><td>黑米饭、番茄虾仁、油菜</td><td>白菜豆腐汤、全麦馒头</td><td>有</td><td>5种</td><td>平衡</td><td>一般不需要</td></tr><tr><td>六</td><td>红枣小米粥、鸡蛋</td><td>荞麦面、香菇牛肉、菠菜</td><td>鲫鱼豆腐汤、杂粮饭、藕片</td><td>有</td><td>5种</td><td>平衡</td><td>易腹胀者少放红枣</td></tr><tr><td>日</td><td>红薯、牛奶、核桃</td><td>糙米饭、蒸鸡、西兰花</td><td>山药莲子粥、木耳肉片</td><td>有</td><td>4种</td><td>平衡</td><td>便秘者莲子换燕麦</td></tr></tbody></table>
+<p>颜色按青、赤、黄、白、黑计数。它是提醒食物多样的简便办法，不必每天凑齐五种；寒热与体质属于中医的经验分类，不能代替营养评估。对食物过敏，或患有糖尿病、肾病等疾病的人，应先按医生或营养师的要求调整。</p>
+<h3 id="使用的次序">使用的次序</h3>
+<ol><li><strong>食养为本</strong>：平日吃好三餐，这是主体。</li><li><strong>虚则食补</strong>：确有不足时再有针对性地加强；怀疑贫血等问题，应先检查。</li><li><strong>小恙食疗</strong>：轻微不适，如受凉后胃口不佳，可用姜粥等缓解。</li><li><strong>不愈就医</strong>：症状持续、加重或来势急，应及时就诊，不要等食疗"见效"。</li></ol>
+<p>这正呼应孙思邈的话："食疗不愈，然后命药。"食物在先，但不排斥医药。</p>
+<h3 id="从下一餐开始">从下一餐开始</h3>
+<p>请拿出一张纸，写下你家明天的三餐，并回答四个问题：主食有没有全谷？有几种颜色？寒热是否偏向一边？家人中谁需要调整？先改动一处，例如把一半白米换成糙米，坚持一周，记录饱腹感、口味和花费，再改第二处。换季时，用当季食材重排这张表，你就有了自己的四季食谱。</p>
+    </section>
+    </section>
+    <footer class="spl-credit"><span class="spl-credit__meta">Food Ch5: Food as Medicine — Nourishing, Building Up, Therapy (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+  </main>
+</div>
+</body>
+</html>

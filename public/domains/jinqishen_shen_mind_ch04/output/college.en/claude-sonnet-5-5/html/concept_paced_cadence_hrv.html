@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paced Cadence and HRV | Jinqishen Shen Mind Ch04</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="paced-cadence-and-hrv">Paced Cadence and HRV</h2>
+<p><strong>Paced breathing</strong> means deliberately setting your breathing rhythm instead of letting it drift. The usual target is about <strong>6 breaths per minute</strong>: roughly 5 seconds in and 5 seconds out, easy and slow, with no strain and no long holds. <strong>Heart rate variability (HRV)</strong> is the natural beat-to-beat variation in the time between heartbeats, measured in milliseconds. Heart rate speeds up slightly on each inhale and slows slightly on each exhale. This is called <em>respiratory sinus arrhythmia</em>.</p>
+<p>At about 6 breaths per minute, the breathing rhythm lines up with a slow oscillation in blood pressure that the body already produces. When the two rhythms line up, they reinforce each other, and the swings in heart rate become larger. This is called <em>resonance</em>. Higher HRV at rest generally goes with better cardiovascular fitness and recovery. Paced breathing is a simple way to raise it briefly, and with regular practice it is widely used as a relaxation skill.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>The interval between two heartbeats is the reciprocal of heart rate. At 60 beats per minute, the interval is 1000 ms.</p>
+<p>Suppose a resting person breathes at the usual 15 breaths per minute. Their heart rate swings between 66 and 74 beats per minute. Convert both rates to intervals:</p>
+$$\text{interval} = \frac{60000\ \text{ms}}{\text{heart rate}}$$
+<ul><li>At 66 bpm: $\frac{60000}{66} \approx 909$ ms</li><li>At 74 bpm: $\frac{60000}{74} \approx 811$ ms</li></ul>
+<p>The swing is about 98 ms from the longest interval to the shortest.</p>
+<p>Now the same person paces at 6 breaths per minute. Their heart rate swings between 62 and 78 beats per minute:</p>
+<ul><li>At 62 bpm: $\frac{60000}{62} \approx 968$ ms</li><li>At 78 bpm: $\frac{60000}{78} \approx 769$ ms</li></ul>
+<p>The swing is now about 199 ms, roughly double. Average heart rate barely changed, but the variability grew sharply.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem.</strong> You want to practice 6 breaths per minute for 10 minutes. How long is each full breath, and how many breaths will you take?</p>
+<ol><li>One breath cycle lasts $\frac{60\ \text{s}}{6} = 10$ s.</li><li>A cycle with equal parts is 5 s in and 5 s out.</li><li>Ten minutes is 600 s, so you take $\frac{600}{10} = 60$ breaths.</li></ol>
+<p>A common adjustment is to make the exhale slightly longer, such as 4 s in and 6 s out. This still totals 10 s, so the rate stays at 6 per minute.</p>
+<p><strong>Practical tips</strong></p>
+<ul><li>Breathe through the nose if you can, and let the belly rise gently.</li><li>Use a timer or a pacing app, because counting seconds in your head is hard to keep up.</li><li>If you feel lightheaded, shorten the breaths slightly and keep the effort low.</li><li>Practice seated, since posture and movement change heart rate on their own.</li></ul>
+<p><strong>Evidence note.</strong> Slow paced breathing reliably raises HRV during the practice itself, and small trials suggest modest benefits for stress and blood pressure over weeks. It is not a replacement for medical treatment of heart or blood pressure conditions.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch4: Stillness (Level: College &middot; Language: EN &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

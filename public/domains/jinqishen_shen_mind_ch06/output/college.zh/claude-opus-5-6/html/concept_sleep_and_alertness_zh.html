@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>睡眠与清醒 | Jinqishen Shen Mind Ch06</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="睡眠与清醒">睡眠与清醒</h2>
+<p><strong>睡眠</strong>是一种可逆的、受大脑主动调节的休息状态；<strong>清醒度</strong>指人保持注意、及时反应的能力。稳定的注意力和情绪，都以足量而规律的睡眠为基础。</p>
+<p>清醒度主要受两个过程影响：</p>
+<ul><li><strong>睡眠压力</strong>：醒着的时间越长，腺苷等物质在脑内积累越多，困意越强；睡眠使其回落。</li><li><strong>昼夜节律</strong>：体内约24小时的生物钟，受光照校准，决定一天中何时容易清醒、何时容易入睡。</li></ul>
+<p>咖啡因能暂时阻断腺苷的作用，却不能代替睡眠。多数成年人每晚需要至少7小时睡眠，13至18岁青少年需要8至10小时。</p>
+<pre class="mermaid">flowchart LR
+    A[清醒时间延长] --> B[睡眠压力上升]
+    C[光照] --> D[昼夜节律]
+    B --> E[清醒度]
+    D --> E
+    E --> F[注意力与情绪]</pre>
+<p><em>睡眠压力与昼夜节律共同影响清醒度，进而影响注意力和情绪。</em></p>
+<h3 id="例题-计算一周的睡眠缺口">例题：计算一周的睡眠缺口</h3>
+<p>17岁的小林周一至周五每晚睡6小时，周末两晚各睡10小时。以每晚8小时为目标，他的睡眠是否充足？</p>
+<ol><li>五个上学日的缺口：$5 \times (8-6) = 10$ 小时。</li><li>周末多睡的时间：$2 \times (10-8) = 4$ 小时。</li><li>一周净缺口：$10 - 4 = 6$ 小时。</li></ol>
+<p>可见，周末补觉没有填平缺口。这种算法只是粗略估计，因为注意力的恢复并不严格按小时抵算。此外，周末起床过晚会推迟生物钟，使周日晚上更难入睡。</p>
+<h3 id="应用-制定可行的作息">应用：制定可行的作息</h3>
+<p>小林每天6:30必须起床，通常需要约20分钟入睡，下午4点还常喝咖啡。可以这样调整：</p>
+<ol><li><strong>倒推时间</strong>：要睡满8小时，应在22:30睡着，因此22:10左右熄灯。</li><li><strong>逐步提前</strong>：每隔几天把就寝时间提前15至30分钟，不必一次到位。</li><li><strong>调整咖啡因</strong>：咖啡因的半衰期约为5小时，个体差异较大。若下午4点摄入100毫克，晚上9点体内仍约有50毫克，所以应把咖啡提前到上午，或者不喝。</li><li><strong>固定起床时间</strong>：周末与平日相差尽量不超过1小时，早晨多接触自然光。</li></ol>
+<p>执行两周，每天记录入睡时间、起床时间和上午的困倦程度（0至10分），再根据记录调整。</p>
+<p><strong>练习</strong>：若小林改为7:00起床，目标是睡满8.5小时，入睡仍需20分钟，他应几点熄灯？（答案：22:10。）</p>
+<p>若睡眠时间充足，却仍长期白天困倦，或伴有响亮打鼾、呼吸暂停，应及时就医。严重困倦时不要驾车，因为困倦会延长反应时间，增加事故风险。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch6: Heaven and Human as One (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

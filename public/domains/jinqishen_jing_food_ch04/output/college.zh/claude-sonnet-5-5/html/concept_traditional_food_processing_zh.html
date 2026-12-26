@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>传统加工 | Jinqishen Jing Food Ch04</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="传统加工">传统加工</h2>
+<p><strong>传统加工</strong>指人类在没有现代工业设备的条件下,用磨、晒、泡、煮、发酵、腌制、熏制等方法处理食材。目的主要有三个:<strong>保存</strong>(延长保质期)、<strong>好消化</strong>(去除难消化成分、让营养更易吸收)、<strong>出风味</strong>(发酵产生鲜味与香气)。它们通常从看得出原料的食物出发,但"传统"只说明来源,不说明安全。</p>
+<h3 id="常见例子">常见例子</h3>
+<table class="cb-table"><thead><tr><th>食品</th><th>加工方式</th><th>主要作用</th></tr></thead><tbody><tr><td>豆腐</td><td>豆浆煮熟,加盐卤或石膏使蛋白凝固</td><td>去除部分抗营养因子,蛋白质易消化</td></tr><tr><td>豆豉、酱油</td><td>大豆经微生物发酵</td><td>蛋白质分解为氨基酸,产生鲜味</td></tr><tr><td>醋</td><td>酒精经醋酸菌发酵</td><td>保存、调味</td></tr><tr><td>腐乳</td><td>豆腐发霉后腌制</td><td>风味浓郁,但含盐高</td></tr><tr><td>馒头</td><td>面团经酵母发酵</td><td>松软易消化,风味好</td></tr><tr><td>腊味</td><td>盐腌后风干或熏制</td><td>长期保存,但盐和加工肉问题突出</td></tr><tr><td>泡菜</td><td>蔬菜在盐水中乳酸发酵</td><td>保存,酸味,盐含量因做法而异</td></tr></tbody></table>
+<h3 id="例题-一份腊肉的盐有多少">例题:一份腊肉的盐有多少?</h3>
+<p>某腊肉含盐约 6 g/100 g。你炒菜用了 50 g,这一份含盐多少?占世界卫生组织建议每日上限(盐 5 g)的多少?</p>
+$$50\text{ g}\times\frac{6\text{ g}}{100\text{ g}}=3\text{ g}$$
+$$\frac{3\text{ g}}{5\text{ g}}\times 100\%=60\%$$
+<p>仅这一份腊肉就用掉了一天盐量的六成,还没算酱油、咸菜和其他菜里的盐。</p>
+<h3 id="解决问题-怎样把传统食品吃得更稳妥">解决问题:怎样把传统食品吃得更稳妥</h3>
+<ul><li><strong>算盐。</strong> 酱油、腐乳、豆豉、咸菜、腊味都含盐高。吃了它们,就相应减少炒菜时另加的盐。长期高盐饮食与高血压、胃癌风险升高有关。</li><li><strong>区分不同类型。</strong> 豆腐、馒头、醋、发酵乳制品本身含盐不高,可以作为日常食物;腌制、熏制、腊制的食品应当作调味品或偶尔吃的食物。</li><li><strong>少吃重点风险食品。</strong> 国际癌症研究机构(IARC)把<strong>中式咸鱼</strong>和<strong>加工肉制品</strong>(腊肉、腊肠、火腿、培根等)列为<strong>一类致癌物</strong>,即证据确凿能致癌。"一类"表示证据的可靠程度,不表示风险大小,但这类食品宜少吃,不宜经常吃。</li><li><strong>家庭自制要小心。</strong> 自腌泡菜时,盐太少或卫生不好可能导致腐败;腌得过咸又会增加盐摄入。</li></ul>
+<h3 id="小结">小结</h3>
+<p>传统加工解决了没有冰箱时的保存问题,也创造了酱油、醋、豆腐这样的好食物。但同样的方法也产生了高盐、致癌风险较高的食品。判断标准应当是食品的盐含量、加工方式和食用量,而不是它是否"传统"。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch4: Whole Food and Processed Food (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>
