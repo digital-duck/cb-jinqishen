@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>气体交换 | Jinqishen Qi Breath Form Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="气体交换">气体交换</h2>
+<p><strong>气体交换</strong>是指氧气和二氧化碳在两处跨膜扩散的过程。第一处在肺泡，氧气从肺泡气进入血液，二氧化碳从血液进入肺泡气。第二处在全身组织，氧气从血液进入细胞，二氧化碳反向进入血液。</p>
+<p>驱动力是<strong>分压差</strong>：气体总是从分压高的一侧扩散到分压低的一侧。肺泡壁与毛细血管壁合起来只有约 0.5 微米厚，总面积约 70 平方米，所以扩散很快。</p>
+<h3 id="例题-血液在肺里装载氧气">例题：血液在肺里装载氧气</h3>
+<p>海平面空气中氧气约占 21%，大气压约 760 mmHg。吸入的空气在气道中被水蒸气饱和，水蒸气分压约 47 mmHg。</p>
+<p>先算吸入气中氧气的分压：</p>
+$$P_{\mathrm{I}}\mathrm{O_2} = 0.21 \times (760 - 47) \approx 150\ \text{mmHg}$$
+<p>肺泡气中的氧分压约为 100 mmHg，比吸入气低，因为氧气不断被血液带走，新吸入的空气又与肺泡里原有的气体混合。进入肺毛细血管的静脉血，氧分压约 40 mmHg。</p>
+<table class="cb-table"><thead><tr><th>位置</th><th>氧分压（mmHg）</th><th>二氧化碳分压（mmHg）</th></tr></thead><tbody><tr><td>肺泡气</td><td>约 100</td><td>约 40</td></tr><tr><td>流入肺的静脉血</td><td>约 40</td><td>约 45</td></tr><tr><td>流出肺的动脉血</td><td>约 100</td><td>约 40</td></tr></tbody></table>
+<p>氧气的分压差约为 $100-40=60$ mmHg，二氧化碳的分压差只有约 5 mmHg。二氧化碳在血液和膜中的溶解度约是氧气的 20 倍，扩散能力很强，所以 5 mmHg 的小压差就足够它排出。</p>
+<p>安静时，红细胞通过肺毛细血管约需 0.75 秒。但血液流过约三分之一的路程（约 0.25 秒）时，血氧分压就已与肺泡气接近。因此健康人安静时，离开肺的血液几乎已完全装满氧气，通常血红蛋白氧饱和度约 97%–99%。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>问题一：</strong> 登上海拔约 5500 米的高山，大气压约 380 mmHg。吸入气的氧分压是多少？</p>
+$$0.21 \times (380 - 47) \approx 70\ \text{mmHg}$$
+<p>氧气仍占 21%，但分压降为海平面的一半左右。肺泡与静脉血的氧分压差随之缩小，扩散变慢，所以高原上人会气促、乏力。</p>
+<p><strong>问题二：</strong> 肺炎使肺泡里充满液体，膜变厚。安静时为什么可能没有明显缺氧，运动时却会？</p>
+<p>安静时血液有富余时间（约 0.75 秒对约 0.25 秒），氧分压仍能达到平衡。运动时血流加快，红细胞在肺毛细血管中停留的时间缩短，而膜变厚使平衡变慢，血液可能来不及装满氧气，血氧下降。</p>
+<p><strong>要点：</strong> 气体交换取决于分压差、膜的面积与厚度、接触时间。分析缺氧问题时，先判断是哪一环出了问题。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Breath Ch2: The Breath (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

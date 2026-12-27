@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regional Blood-Flow Distribution | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="regional-blood-flow-distribution">Regional Blood-Flow Distribution</h2>
+<p><strong>Regional blood-flow distribution</strong> is the way cardiac output is divided among the body's organs at a given moment. Organs are supplied largely in parallel, so each one's share can be adjusted separately. The main control points are the <strong>arterioles</strong>, small arteries with muscular walls. Narrowing them (<em>vasoconstriction</em>) reduces flow to a region, and widening them (<em>vasodilation</em>) increases it.</p>
+<p>Flow through a region depends on the pressure driving it and the resistance opposing it:</p>
+$$Q = \frac{\Delta P}{R}$$
+<p>For smooth, steady flow, resistance varies as $\frac{1}{r^4}$, where $r$ is vessel radius, so small changes in width have large effects.</p>
+<p>Two kinds of control work together:</p>
+<ul><li><strong>Central control:</strong> sympathetic nerves constrict vessels in the gut, kidneys, and inactive muscle.</li><li><strong>Local control:</strong> active tissue releases signals, such as carbon dioxide and potassium, that widen nearby vessels.</li></ul>
+<h3 id="worked-example-rest-versus-hard-exercise">Worked example: rest versus hard exercise</h3>
+<p>These are approximate values for a healthy young adult.</p>
+<table class="cb-table"><thead><tr><th>Region</th><th>Rest (L/min)</th><th>Hard exercise (L/min)</th></tr></thead><tbody><tr><td>Skeletal muscle</td><td>1.0</td><td>16.0</td></tr><tr><td>Gut and liver</td><td>1.4</td><td>0.6</td></tr><tr><td>Kidneys</td><td>1.1</td><td>0.6</td></tr><tr><td>Brain</td><td>0.75</td><td>0.8</td></tr><tr><td>Skin</td><td>0.3</td><td>1.0</td></tr><tr><td>Heart muscle</td><td>0.25</td><td>0.8</td></tr><tr><td>Other</td><td>0.2</td><td>0.2</td></tr><tr><td><strong>Total</strong></td><td><strong>5.0</strong></td><td><strong>20.0</strong></td></tr></tbody></table>
+<p>Muscle's share rises from $\frac{1.0}{5.0} = 20\%$ to $\frac{16.0}{20.0} = 80\%$. Total output increases 4-fold, but muscle flow increases 16-fold, so redistribution matters as well as a stronger pump.</p>
+<p>The brain's share falls from 15% to 4%, yet its actual flow is nearly unchanged. Always check whether a figure is a <em>percentage</em> or an <em>absolute flow</em>.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A runner eats a large meal, then immediately trains hard on a hot day. Predict the difficulties.</p>
+<ol><li><strong>List the demands.</strong> Muscle needs oxygen, the gut needs flow for digestion, and the skin needs flow to release heat.</li><li><strong>Identify the limit.</strong> Cardiac output has a maximum, and sweating lowers blood volume, making that maximum harder to sustain.</li><li><strong>Predict the trade-offs.</strong> Gut flow falls, which can contribute to nausea or cramps. Skin and muscle compete, so pace drops, body temperature climbs, or both.</li><li><strong>Choose a response.</strong> Allow roughly 2–4 hours after a large meal, slow down, drink fluids, and train at a cooler time.</li></ol>
+<p>The same reasoning explains why a cool-down helps. If a runner stops abruptly, leg vessels remain wide while the calf muscles no longer push blood back toward the heart. Blood pools in the legs, blood pressure can fall, and the runner may feel faint. Walking for several minutes keeps blood returning while the vessels regain their resting tone.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: EN &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

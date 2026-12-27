@@ -1,0 +1,213 @@
+domain: jinqishen_jing_food_ch06
+primitives:
+  circadian_clock:
+    defines: >-
+      The circadian clock: the body's roughly 24-hour internal timing, set mainly by light and also
+      influenced by meal times, that schedules hormones, digestion and sleep.
+    labels:
+      en: The Circadian Clock
+      zh: 生物钟
+    tier: 0
+  material_exchange_model:
+    defines: >-
+      Material exchange: food becomes the body's own tissue and fuel, in TCM terms replenishing
+      essence (精) (from Chapter 1).
+    labels:
+      en: "Material Exchange: Food Becomes Body"
+      zh: 物质交换：饮食化精
+    notes:
+      zh: >-
+        简要回顾第一章即可：“饮食化精”是全书主线，本章讲怎样在每天的作息里落实。
+    tier: 0
+  spleen_stomach_system:
+    defines: >-
+      The Spleen–Stomach system (脾胃): TCM's digestive centre, which it says prefers regular, moderate
+      meals (from Chapter 2).
+    labels:
+      en: The Spleen–Stomach System (脾胃)
+      zh: 脾胃
+    notes:
+      zh: >-
+        简要回顾第二章即可：脾胃喜规律、忌饥饱无常，为“七分饱”与按时进餐铺垫。
+    tier: 0
+  gut_microbiome_axis:
+    defines: >-
+      Feeding the gut microbiome: bacteria ferment fiber into short-chain fatty acids (from Chapter
+      3).
+    labels:
+      en: Feeding the Gut Microbiome
+      zh: 膳食纤维与肠道菌群
+    tier: 0
+  satiety_signaling:
+    defines: >-
+      Satiety signaling: fullness signals that lag behind fast eating (from Chapter 3).
+    labels:
+      en: Satiety Signaling
+      zh: 饱腹信号
+    tier: 0
+  cephalic_phase_digestion:
+    defines: >-
+      The cephalic phase: sight, smell, taste and chewing prepare the gut for food (from Chapter 2).
+    labels:
+      en: The Cephalic Phase of Digestion
+      zh: 消化的头期
+    tier: 0
+  mastication:
+    defines: >-
+      Chewing, which breaks food down and slows the meal (from Chapter 2).
+    labels:
+      en: Chewing (Mastication)
+      zh: 咀嚼
+    tier: 0
+  eating_as_internal_exercise:
+    defines: >-
+      Eating as internal exercise (饮食即内脏运动): a meal as work that needs preparation, a suitable load
+      and recovery (from Chapter 2).
+    labels:
+      en: Eating as Internal Exercise
+      zh: 饮食即内脏运动
+    notes:
+      zh: >-
+        简要回顾第二章即可：沿用“热身、负荷、恢复”三步的比喻，并说明这是本书的比喻。
+    tier: 0
+  postprandial_glucose_response:
+    defines: >-
+      The post-meal glucose response: the rise and fall of blood sugar after eating (from Chapter 2).
+    labels:
+      en: The Post-Meal Glucose Response
+      zh: 餐后血糖反应
+    tier: 0
+  balanced_plate:
+    defines: >-
+      The balanced plate: about half vegetables and fruit, a quarter whole grains, a quarter protein
+      foods (from Chapter 1).
+    labels:
+      en: The Balanced Plate
+      zh: 均衡餐盘
+    tier: 0
+  five_phase_meal_design:
+    defines: >-
+      Five-Phase meal design: a week of meals that joins the balanced plate with season, constitution
+      and the uses of food — nourishing, building up, therapy (from Chapter 5).
+    labels:
+      en: Five-Phase Meal Design
+      zh: 五行膳食设计
+    notes:
+      zh: >-
+        简要回顾第五章即可：以“食养为本，虚则食补，小恙食疗”概括，本章只讲怎样排进一天。示例菜单只用厨房常见食材，不列当归、黄芪、人参等药材。食疗一餐须与第五章的辨证一致：受凉怕冷用葱姜水，干咳咽燥才用梨。
+    tier: 0
+concepts:
+  meal_timing_chrononutrition:
+    defines: >-
+      Meal timing and chrononutrition: most people handle glucose better earlier in the day than late
+      at night, so regular meals and a finished dinner a few hours before bed suit the body clock. TCM
+      likewise advises regular meals and a light supper; its organ clock, which gives 7–9 a.m. to the
+      Stomach, is a traditional scheme.
+    labels:
+      en: Meal Timing and Chrononutrition
+      zh: 进餐时间与时间营养学
+    notes:
+      zh: >-
+        《素问·上古天真论》：“食饮有节，起居有常。”解释“有节”既指节制，也指有规律。介绍辰时（7—9点）胃经当令、早餐宜吃好的传统说法，并注明子午流注是传统理论。上夜班者如何调整也要提到。
+    composed_of:
+    - circadian_clock
+    - postprandial_glucose_response
+    tier: 1
+  digestive_warm_up:
+    defines: >-
+      The digestive warm-up: sit down, take a few slow breaths, look at and smell the food, then chew
+      the first bites thoroughly — a calm start that lets the cephalic phase do its work.
+    labels:
+      en: The Digestive Warm-Up
+      zh: 消化的热身
+    composed_of:
+    - cephalic_phase_digestion
+    - mastication
+    tier: 1
+  digestive_load_pacing:
+    defines: >-
+      Pacing the digestive load: eating slowly and stopping at about 70–80% full (七分饱; in Okinawa,
+      hara hachi bu) so fullness can catch up. Slower eating tends to reduce intake; the exact
+      percentage is a rule of thumb, not a measurement. It is not advice for people who are
+      underweight or recovering from an eating disorder.
+    labels:
+      en: Pacing the Digestive Load (七分饱)
+      zh: 控制消化负荷：七分饱
+    notes:
+      zh: >-
+        《素问·痹论》：“饮食自倍，肠胃乃伤。”结合俗语“若要小儿安，三分饥与寒”“饭吃七分饱”。教读者怎样体会七分饱：胃里还不觉得撑，对食物的热情已下降，此时离桌不会很快饿。
+    composed_of:
+    - eating_as_internal_exercise
+    - satiety_signaling
+    - spleen_stomach_system
+    tier: 1
+  post_meal_gentle_movement:
+    defines: >-
+      Gentle movement after meals (饭后百步走): an easy walk soon after eating lowers the rise in blood
+      sugar, because working muscles take up glucose. Keep it light; hard exercise should wait. Anyone
+      who gets dizzy after meals should sit first.
+    labels:
+      en: Gentle Movement After Meals
+      zh: 饭后温和活动
+    notes:
+      zh: >-
+        《千金要方·养性》：“食毕当行步踌躇，计使中数里来。”又说“饱食即卧”有损身体。与俗语“饭后百步走，活到九十九”相参：重在“缓行”，不是快走或跑步；餐后头晕、心绞痛者应先休息并咨询医生。
+    composed_of:
+    - postprandial_glucose_response
+    - eating_as_internal_exercise
+    tier: 1
+  digestive_overtraining:
+    defines: >-
+      Digestive 'overtraining': overeating, bolting food and heavy late meals as too much load with
+      too little recovery — in TCM, food stagnation (食积) and a weakened Spleen; in physiology, reflux,
+      discomfort and larger glucose swings. The training comparison is a metaphor.
+    labels:
+      en: Digestive Overtraining
+      zh: 消化的过度训练
+    notes:
+      zh: >-
+        讲“食积”“积食”的表现：腹胀、嗳气酸腐、不想吃、舌苔厚腻；逢年过节、自助餐、夜宵最常见。家常办法：下一餐清淡减量、散步、山楂或萝卜。反酸、腹痛反复出现应就医。
+    composed_of:
+    - digestive_load_pacing
+    - postprandial_glucose_response
+    tier: 2
+  mindful_meal_protocol:
+    defines: >-
+      The mindful-meal protocol: before eating, pause and put screens away; during, chew well, eat
+      unhurriedly and stop before full; after, walk gently. A simple routine for any meal, wherever it
+      is eaten.
+    labels:
+      en: The Mindful-Meal Protocol
+      zh: 正念用餐方案
+    notes:
+      zh: >-
+        写成饭前、饭中、饭后三步的清单，照顾现实场景：工作午餐只有二十分钟、带孩子吃饭、聚餐劝菜劝酒时怎么办。
+    composed_of:
+    - digestive_warm_up
+    - digestive_load_pacing
+    - digestive_overtraining
+    - post_meal_gentle_movement
+    tier: 3
+applications:
+  daily_mindful_meal_plan:
+    defines: >-
+      The daily mindful eating plan: the whole book in one day — what to eat (a balanced plate of
+      mostly whole foods, varied plants, adjusted to season and constitution), when (regular meals, an
+      early light supper) and how (calm, well chewed, stopping before full, a short walk after). Start
+      with one change and keep it. See a doctor before changing your diet if you have diabetes, kidney
+      disease, an eating disorder, are pregnant or take regular medication, and for unexplained weight
+      loss, trouble swallowing, blood in the stool or lasting pain.
+    labels:
+      en: Daily Mindful Eating Plan
+      zh: 每日正念饮食与培元方案
+    notes:
+      zh: >-
+        以一天的时间线呈现（起床、早餐、午餐、下午、晚餐、睡前），每一步标明来自哪一章，只用以下章号，不另造章名：第一章（均衡餐盘、水分）、第二章（消化、咀嚼）、第三章（饥饱信号、肠道菌群）、第四章（天然食物）、第五章（四时与体质、食养）、第六章（进餐时间、七分饱、正念用餐、饭后活动）。以“培元”收束全书：用日常饮食养护后天、补益“精”，为第二本书《气》的呼吸与动功打底。引《素问·上古天真论》“食饮有节，起居有常，不妄作劳”作结。
+    needs:
+    - material_exchange_model
+    - gut_microbiome_axis
+    - balanced_plate
+    - five_phase_meal_design
+    - meal_timing_chrononutrition
+    - mindful_meal_protocol
+    tier: 4

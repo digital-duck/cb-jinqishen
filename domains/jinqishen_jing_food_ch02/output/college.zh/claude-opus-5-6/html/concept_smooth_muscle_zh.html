@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>平滑肌 | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb-jinqishen/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="平滑肌">平滑肌</h2>
+<p><strong>平滑肌</strong>是分布在胃肠壁、血管壁、气道、膀胱等器官中的不随意肌。它的细胞呈梭形，只有一个细胞核，没有骨骼肌那样的横纹，因此得名“平滑”。它不受意识支配，而由自主神经、激素、局部化学物质和自身的起搏活动共同调节。</p>
+<p>平滑肌收缩的关键信号是钙离子：细胞内钙离子升高，与钙调蛋白结合，激活肌球蛋白轻链激酶，使肌球蛋白与肌动蛋白相互作用而产生张力。这一过程较慢，但耗能少，能长时间维持。</p>
+<table class="cb-table"><thead><tr><th>特征</th><th>平滑肌</th><th>骨骼肌</th></tr></thead><tbody><tr><td>控制方式</td><td>不随意</td><td>随意</td></tr><tr><td>横纹</td><td>无</td><td>有</td></tr><tr><td>收缩速度</td><td>慢而持久</td><td>快，较易疲劳</td></tr><tr><td>主要位置</td><td>内脏与血管壁</td><td>多附着于骨骼</td></tr></tbody></table>
+<p>不同部位的平滑肌工作方式也不同。胃肠平滑肌常作节律性收缩，胃的慢波约为每分钟3次，十二指肠约为每分钟12次；许多血管平滑肌则保持持续的张力，以调节管径。</p>
+<h3 id="例题-血管变窄的影响">例题：血管变窄的影响</h3>
+<p>某段小动脉的平滑肌收缩，使血管半径降为原来的80%。若压力差、血管长度和血液黏度不变，血流量如何变化？</p>
+<p>在层流条件下，根据泊肃叶定律，血流量与半径的四次方成正比：</p>
+$$
+\frac{Q_2}{Q_1}=\left(\frac{r_2}{r_1}\right)^4=0.8^4\approx 0.41
+$$
+<p>血流量约降至原来的41%，即减少约59%。可见，平滑肌只需小幅收缩，就能显著改变器官的供血。</p>
+<h3 id="应用-饭后立即快跑为何容易不适">应用：饭后立即快跑为何容易不适？</h3>
+<p>可以按以下步骤分析：</p>
+<ol><li><strong>确定部位</strong>：进食后，胃肠平滑肌正在搅拌和推进食物，消化器官需要较多血液。</li><li><strong>判断信号</strong>：剧烈运动使交感神经活动增强，胃肠血管的平滑肌收缩，胃肠运动通常也受到抑制。</li><li><strong>推断结果</strong>：骨骼肌血流增加，胃肠血流减少，胃排空可能变慢，于是可能出现腹胀、恶心或腹部不适。</li><li><strong>提出对策</strong>：饱餐后先休息或轻松散步，约2至3小时后再做高强度运动，具体时间因食量和个人情况而异。</li></ol>
+<pre class="mermaid">flowchart LR
+A[剧烈运动] --> B[交感神经活动增强]
+B --> C[胃肠血管平滑肌收缩]
+B --> D[胃肠蠕动减弱]
+C --> E[胃肠血流减少]
+D --> F[胃排空可能变慢]
+E --> G[可能出现腹部不适]
+F --> G</pre>
+<p><em>图：饱餐后剧烈运动时，平滑肌活动的变化如何引起腹部不适。</em></p>
+<p><strong>练习</strong>：哮喘发作时，气道平滑肌收缩。请说明为什么使平滑肌舒张的药物能缓解呼吸困难。（提示：先判断气道半径如何变化，再推断气流阻力的变化。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

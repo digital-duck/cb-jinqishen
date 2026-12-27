@@ -1,0 +1,227 @@
+domain: jinqishen_jing_food_ch04
+primitives:
+  macronutrients:
+    defines: >-
+      Macronutrients: protein, carbohydrate and fat, which processing can separate and recombine (from
+      Chapter 1).
+    labels:
+      en: Macronutrients
+      zh: 宏量营养素
+    tier: 0
+  micronutrients_and_hydration:
+    defines: >-
+      Vitamins, minerals and water, some of which are lost when foods are refined (from Chapter 1).
+    labels:
+      en: Micronutrients and Hydration
+      zh: 微量营养素与水分
+    tier: 0
+  dietary_fiber:
+    defines: >-
+      Dietary fiber, largely removed when grains are refined and fruit is juiced (from Chapter 1).
+    labels:
+      en: Dietary Fiber
+      zh: 膳食纤维
+    tier: 0
+  carbohydrate_quality:
+    defines: >-
+      Carbohydrate quality: whole, fiber-rich sources versus refined starches and added sugars (from
+      Chapter 1).
+    labels:
+      en: Carbohydrate Quality
+      zh: 碳水化合物的质量
+    tier: 0
+  dietary_fat_quality:
+    defines: >-
+      Dietary fat quality: unsaturated fats versus excess saturated and industrial trans fats (from
+      Chapter 1).
+    labels:
+      en: Dietary Fat Quality
+      zh: 膳食脂肪的质量
+    tier: 0
+  satiety_signaling:
+    defines: >-
+      Satiety signaling: fullness signals that build up during and after a meal and lag behind fast
+      eating (from Chapter 3).
+    labels:
+      en: Satiety Signaling
+      zh: 饱腹信号
+    tier: 0
+  spleen_transformation_transport:
+    defines: >-
+      The Spleen transforms and transports (脾主运化): TCM's account of drawing nourishment out of food
+      (from Chapter 2).
+    labels:
+      en: The Spleen Transforms and Transports (脾主运化)
+      zh: 脾主运化
+    notes:
+      zh: >-
+        简要回顾第二章即可：点明脾的运化能力有限，过食肥甘、精细油腻之物最易困脾，为下文“肥甘厚味”与“湿”铺垫。
+    tier: 0
+concepts:
+  food_processing_spectrum:
+    defines: >-
+      The food-processing spectrum: nearly all food is processed in some way, so the useful question
+      is how, and what for. The NOVA system sorts foods into four groups: (1) unprocessed or minimally
+      processed, (2) culinary ingredients such as oil, salt and sugar, (3) processed foods such as
+      cheese, tofu or salted vegetables, and (4) ultra-processed formulations. NOVA is widely used and
+      also criticised for unclear borderlines.
+    labels:
+      en: The Food-Processing Spectrum
+      zh: 食物加工的程度
+    notes:
+      zh: >-
+        先破除“加工＝有害”的误解：洗、切、煮、磨、晒、冻都是加工。用中国家常食物给四类举例：①糙米、鲜菜、鲜肉、鸡蛋、冷冻毛豆；②豆油、盐、糖；③豆腐、咸菜、手工馒头；④火腿肠、方便面、含糖饮料、包装夹心糕点。提醒边界食物有争议。
+    composed_of:
+    - macronutrients
+    - micronutrients_and_hydration
+    tier: 1
+  five_grains_wugu_weiyang:
+    defines: >-
+      The five grains as nourishment (五谷为养): the classical Chinese dietary pattern from the Suwen —
+      grains nourish, fruits assist, meats benefit, vegetables fill out. It describes a varied diet of
+      whole foods built on grains and beans, with meat as a supplement. Today's guidelines share the
+      variety and the whole grains but give vegetables a larger share.
+    labels:
+      en: The Five Grains as Nourishment (五谷为养)
+      zh: 五谷为养
+    notes:
+      zh: >-
+        原文出自《素问·藏气法时论》：“毒药攻邪，五谷为养，五果为助，五畜为益，五菜为充，气味合而服之，以补精益气。”逐句解释：“毒药”泛指治病的药物，与养人的谷果畜菜相对；“养、助、益、充”分出主次；“以补精益气”点明与本书主题“精”的关系。五谷所指历代不一，豆类也在其中，且古人所食多为粗粮，与今天的精白米面不同。可对照《中国居民膳食指南》“食物多样，谷类为主”，并提倡全谷杂豆。
+    composed_of:
+    - carbohydrate_quality
+    - spleen_transformation_transport
+    tier: 1
+  rich_greasy_foods_feigan_houwei:
+    defines: >-
+      Rich, sweet and greasy foods (肥甘厚味): a long-standing TCM caution that habitual fatty, sweet and
+      heavily flavored food burdens the Spleen and creates internal heat. The Suwen links such eating
+      to a sweet taste in the mouth and later 'wasting-thirst' (消渴), a condition often compared with
+      diabetes.
+    labels:
+      en: Rich, Sweet and Greasy Foods (肥甘厚味)
+      zh: 肥甘厚味
+    notes:
+      zh: >-
+        《素问·奇病论》论脾瘅：“此人必数食甘美而多肥也，肥者令人内热，甘者令人中满，故其气上溢，转为消渴。”《素问·生气通天论》亦有“高梁之变，足生大丁”（高梁即膏粱，指精细油腻的饮食）。说明消渴与现代糖尿病相近而不完全等同。联系今天的奶茶、油炸、甜点、重口味外卖。
+    composed_of:
+    - spleen_transformation_transport
+    - dietary_fat_quality
+    tier: 1
+  traditional_food_processing:
+    defines: >-
+      Traditional processing: milling, drying, soaking, making tofu, and fermenting into soy sauce,
+      vinegar, yogurt or pickles — methods that preserve food, make it easier to digest or create
+      flavor, starting from recognizable ingredients. Traditional does not mean harmless: salted,
+      smoked and cured foods can be high in salt, and Chinese-style salted fish and processed meat are
+      classed as causes of cancer.
+    labels:
+      en: Traditional Processing
+      zh: 传统加工
+    notes:
+      zh: >-
+        以豆腐、豆豉、酱油、醋、腐乳、馒头发酵、腊味、泡菜为例，讲清它们为了保存、好消化、出风味而生。必须同样讲清另一面：高盐，以及中式咸鱼、加工肉制品已被国际癌症研究机构列为一类致癌物，宜少吃。不要因为“传统”就美化。
+    composed_of:
+    - food_processing_spectrum
+    tier: 2
+  food_matrix:
+    defines: >-
+      The food matrix: the physical structure of a food — cell walls, fibers, how nutrients are packed
+      — affects how fast it is eaten and absorbed. A whole apple, applesauce and apple juice from the
+      same apple are not equal in fullness or blood-sugar effect, even with similar nutrients on
+      paper.
+    labels:
+      en: The Food Matrix
+      zh: 食物基质
+    notes:
+      zh: >-
+        用身边的例子：整粒糙米饭、白米饭、米糊、米粉；整个橙子与橙汁。说明“成分表相似，身体反应不同”。可提醒：粥煮得越烂，升糖通常越快，糖尿病人喝粥要留意，这与“粥养脾胃”的传统看法需要兼顾。
+    composed_of:
+    - food_processing_spectrum
+    - dietary_fiber
+    - carbohydrate_quality
+    tier: 2
+  dampness_and_phlegm:
+    defines: >-
+      Dampness and phlegm (湿, 痰浊): in TCM, what accumulates when the Spleen cannot transform an excess
+      of greasy, sweet or cold food, described as heaviness, bloating, sluggishness and a thick tongue
+      coating. Some authors compare it with metabolic overload; the comparison is suggestive, not
+      established.
+    labels:
+      en: Dampness and Phlegm (湿与痰)
+      zh: 湿与痰浊
+    notes:
+      zh: >-
+        解释常听到的“湿气重”：身重、困倦、腹胀、大便黏、舌苔厚腻。指出“湿气”一词在网络营销中被滥用，“祛湿”产品不可轻信；日常可做的是少甜腻、少酒、规律作息和活动，薏苡仁、赤小豆、冬瓜等是传统常用的食材。长期疲乏或体重异常应去检查。
+    composed_of:
+    - rich_greasy_foods_feigan_houwei
+    - spleen_transformation_transport
+    tier: 2
+  whole_vs_ultra_processed_food:
+    defines: >-
+      Whole versus ultra-processed food: whole foods keep their original structure; ultra-processed
+      foods are industrial formulations of refined starches, sugars, oils and additives, designed to
+      be convenient and very easy to eat. In a small, tightly controlled trial (Hall, 2019; 20
+      adults), people ate about 500 kcal a day more on an ultra-processed diet matched for offered
+      nutrients. Large population studies link high intake to poorer health, though they cannot by
+      themselves prove cause.
+    labels:
+      en: Whole Food vs. Ultra-Processed Food
+      zh: 天然食物与超加工食品
+    notes:
+      zh: >-
+        这是本章的核心对比，请用一张表并列：原料是否认得出、结构是否完整、添加剂、吃的速度、饱腹感、保质期、价格与方便。再从中医角度补充：天然食物重“气味”与时令，超加工食品多偏甜、偏油、偏咸，近于古人所戒的“肥甘厚味”；这一对应是今人的类比，古籍并未论及工业食品。也要体谅现实：忙、预算有限时怎样选“较好的方便食品”（如冷冻蔬菜、无糖酸奶、罐头豆）。
+    composed_of:
+    - food_processing_spectrum
+    - food_matrix
+    - dietary_fat_quality
+    - satiety_signaling
+    tier: 3
+  food_label_reading:
+    defines: >-
+      Reading a food label: start with the ingredient list, which runs from most to least by weight;
+      look for sugar and its other names near the top, and for ingredients you would not find in a
+      kitchen; then check sodium, sugar and fiber per 100 g rather than per 'serving'. Front-of-pack
+      words such as 'natural' or 'multigrain' prove little.
+    labels:
+      en: Reading a Food Label
+      zh: 读懂食品标签
+    notes:
+      zh: >-
+        以中国的预包装食品为例：配料表按加入量递减排列；营养成分表看每100克（毫升）的能量、脂肪、碳水化合物、钠及占NRV的百分比。识别常见宣传：“0蔗糖”不等于无糖、“全麦”面包的首位配料可能是小麦粉、“非油炸”不等于低热量。给一个读标签的练习。
+    composed_of:
+    - whole_vs_ultra_processed_food
+    tier: 4
+  junk_load:
+    defines: >-
+      'Junk load' (劣质食物的负担): this book's metaphor for food that brings a lot of energy but little
+      fiber and few micronutrients — like training with a heavy, useless load. The concern is the
+      habitual pattern, not a single treat.
+    labels:
+      en: Junk Load
+      zh: 劣质食物的负担
+    notes:
+      zh: >-
+        “劣质负荷”是本书的比喻。把现代的“高能量、低营养”与中医的“肥甘伤脾、生湿生痰”并排讲，说明重点在长期习惯，偶尔吃一次不必自责。
+    composed_of:
+    - whole_vs_ultra_processed_food
+    - dampness_and_phlegm
+    tier: 4
+applications:
+  whole_food_kitchen:
+    defines: >-
+      The whole-food kitchen: moving everyday eating toward whole and simply processed foods, one swap
+      at a time — mix whole grains into white rice, keep beans, eggs and frozen vegetables at hand,
+      cook once and eat twice, read labels on what is packaged. The aim is a better usual pattern that
+      fits budget and time, not purity.
+    labels:
+      en: The Whole-Food Kitchen
+      zh: 天然食物厨房
+    notes:
+      zh: >-
+        给出适合中国家庭的一周替换方案：白米掺三分之一糙米或杂豆；早餐用鸡蛋、豆浆、燕麦代替夹心面包；含糖饮料换成茶或白水；火腿肠换成鲜肉、豆腐；外卖加一份青菜、少油少酱。用“五谷为养、五菜为充”作为检查餐桌是否齐全的口诀。
+    needs:
+    - traditional_food_processing
+    - five_grains_wugu_weiyang
+    - junk_load
+    - food_label_reading
+    tier: 5

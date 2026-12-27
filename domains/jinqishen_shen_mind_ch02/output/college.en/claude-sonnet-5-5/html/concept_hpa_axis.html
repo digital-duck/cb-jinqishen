@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The HPA Axis | Jinqishen Shen Mind Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="the-hpa-axis">The HPA Axis</h2>
+<p>The <strong>HPA axis</strong> (hypothalamic–pituitary–adrenal axis) is the slower hormonal arm of the stress response. The fast arm, the sympathetic nervous system, raises heart rate within seconds. The HPA axis works over minutes to hours. It is a chain of three glands, each signaling the next:</p>
+<ol><li>The <strong>hypothalamus</strong> releases corticotropin-releasing hormone (CRH).</li><li>CRH prompts the <strong>anterior pituitary</strong> to release adrenocorticotropic hormone (ACTH) into the blood.</li><li>ACTH reaches the <strong>adrenal cortex</strong>, which sits on top of each kidney. The cortex releases <strong>cortisol</strong>.</li></ol>
+<p>Cortisol raises blood glucose by stimulating the liver to make new glucose. It also mobilizes fat and protein for fuel and dampens inflammation. Rising cortisol then signals the hypothalamus and pituitary to reduce CRH and ACTH. This is <strong>negative feedback</strong>, and it switches the axis off once the threat has passed.</p>
+<p>Cortisol also follows a daily rhythm. It peaks about 30–45 minutes after waking, which is called the cortisol awakening response. It then falls through the day to its lowest level around midnight.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A student has an exam at 9:00 a.m. and wakes at 6:30 a.m. A saliva test shows these cortisol values:</p>
+<table class="cb-table"><thead><tr><th>Time</th><th>Cortisol (nmol/L)</th></tr></thead><tbody><tr><td>6:30 (waking)</td><td>12</td></tr><tr><td>7:00</td><td>20</td></tr><tr><td>9:00 (exam starts)</td><td>15</td></tr><tr><td>9:30 (exam ends)</td><td>24</td></tr><tr><td>10:30</td><td>14</td></tr></tbody></table>
+<p>The 7:00 value is the normal awakening peak. The exam adds a stress response on top of the daily rhythm. Cortisol at 9:30 is 24 nmol/L, well above the 15 nmol/L at the start of the exam. It peaks after the exam rather than during it because the HPA axis has a lag of roughly 20–30 minutes. By 10:30 cortisol has fallen back to 14, which shows that negative feedback is working.</p>
+<p>The exam response is the change from the pre-exam value:</p>
+$$24 - 15 = 9 \text{ nmol/L}$$
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A patient has a morning cortisol of 3 nmol/L, far below normal. Which part of the axis might be at fault, and how could a clinician tell?</p>
+<p><strong>Reasoning:</strong> The fault could lie at the hypothalamus, the pituitary, or the adrenal gland. A clinician measures ACTH alongside cortisol.</p>
+<ul><li><strong>Low cortisol with high ACTH:</strong> the pituitary is signaling loudly but the adrenal cortex is not responding. This points to a problem in the adrenal gland itself, as in Addison's disease.</li><li><strong>Low cortisol with low ACTH:</strong> the signal is missing upstream. This points to the pituitary or hypothalamus.</li></ul>
+<p>Reading the hormones in order along the chain lets you locate the break. The same logic applies to excess cortisol. Prolonged stress or a tumor can keep the axis switched on, and the result is Cushing's syndrome. Its features include weight gain around the trunk, high blood glucose, and elevated blood pressure.</p>
+<p><strong>Takeaway:</strong> The HPA axis is a feedback loop, so a disorder can be located by asking which hormone in the chain is out of step with the one before it.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch2: Emotion and the Restless Mind (Level: College &middot; Language: EN &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>胃肠蠕动 | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb-jinqishen/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="胃肠蠕动">胃肠蠕动</h2>
+<p><strong>胃肠动力</strong>是消化道平滑肌收缩与舒张所产生的全部运动，其作用是混合食物并将其向前推送。其中两种基本形式是：</p>
+<ul><li><strong>蠕动</strong>：食团上方的环行肌收缩，下方的肌肉舒张，形成向肛门方向推进的收缩波。</li><li><strong>分节运动</strong>：相隔一定距离的环行肌交替收缩与舒张，主要使食糜与消化液混合，净推进作用较小。</li></ul>
+<p>蠕动由肠壁内的肠神经系统直接协调，因此切断外来神经后仍可发生。自主神经负责调节其强弱：副交感神经活动一般促进蠕动，交感神经活动一般抑制蠕动，并使多数括约肌收缩。</p>
+<h3 id="实例-一餐饭的行程">实例：一餐饭的行程</h3>
+<p>下表为健康成人的大致数值，个体差异很大。</p>
+<table class="cb-table"><thead><tr><th>部位</th><th>主要运动</th><th>大致通过时间</th></tr></thead><tbody><tr><td>食管</td><td>蠕动</td><td>约10秒</td></tr><tr><td>胃</td><td>研磨、混合、排空</td><td>2–5小时</td></tr><tr><td>小肠</td><td>分节运动、蠕动</td><td>2–6小时</td></tr><tr><td>结肠</td><td>缓慢混合、集团运动</td><td>10–59小时</td></tr></tbody></table>
+<p>假设食糜在4小时内通过长约6米的小肠，则平均推进速度为：</p>
+$$
+v=\frac{d}{t}=\frac{600\ \text{cm}}{240\ \text{min}}=2.5\ \text{cm/min}
+$$
+<p>这是平均值。食糜实际上走走停停，还会来回移动，从而延长与肠黏膜接触的时间，有利于吸收。</p>
+<h3 id="应用-分析动力变化">应用：分析动力变化</h3>
+<p>判断动力问题时，可依次思考三步：</p>
+<ol><li>推进是加快还是减慢？</li><li>内容物与黏膜的接触时间如何变化？</li><li>水分吸收和粪便性状会随之怎样改变？</li></ol>
+<p><strong>情境一：</strong> 某学生饱餐后立即冲刺跑，感到腹胀恶心。剧烈运动时交感神经活动增强，胃肠血流减少，胃排空可能减慢，食物在胃内停留更久。较合理的做法是把高强度训练安排在正餐后约2–4小时，或只在餐后轻松散步。</p>
+<p><strong>情境二：</strong> 某患者服用阿片类止痛药后便秘。药物作用于肠神经系统的阿片受体，减弱推进性蠕动，使粪便在结肠停留过久、水分被过多吸收，因而变得干硬。相反，若通过过快，水分来不及吸收，就容易出现腹泻。</p>
+<p><strong>情境三：</strong> 某人早餐后常有便意。食物使胃扩张，引发胃结肠反射，增强结肠运动。因此，有便秘倾向者可在早餐后固定时间如厕，并配合适量膳食纤维、饮水和规律活动。</p>
+<p>需要警惕的是，若出现剧烈腹痛、持续呕吐、明显腹胀，且停止排气排便，可能是肠梗阻，应立即就医，不可自行服用泻药强行促进蠕动。</p>
+<pre class="mermaid">flowchart TD
+    A[食团扩张肠壁] --> B[肠神经系统感受牵张]
+    B --> C[上方环行肌收缩]
+    B --> D[下方肌肉舒张]
+    C --> E[食团向前推进]
+    D --> E
+    F[副交感神经] -->|一般促进| B
+    G[交感神经] -->|一般抑制| B</pre>
+<p><em>图：肠壁牵张引发蠕动反射，自主神经调节其强弱。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

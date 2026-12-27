@@ -1,0 +1,218 @@
+domain: jinqishen_shen_mind_ch05
+primitives:
+  attention_basics:
+    defines: >-
+      How attention works: attention can be placed, slips away by itself and can be brought back;
+      noticing the slip and returning is a skill that improves with practice.
+    labels:
+      en: How Attention Works
+      zh: 注意力如何工作
+    tier: 0
+  inner_speech:
+    defines: >-
+      Inner speech: the silent voice most people hear when they think. It is hard to run two streams
+      of words at once, so a repeated phrase leaves less room for worry.
+    labels:
+      en: Inner Speech
+      zh: 内心独白
+    tier: 0
+  xi_character_lens:
+    defines: >-
+      Xi (息): breath and rest, written with heart; read here as attention resting with the breath
+      (from Chapter 3).
+    labels:
+      en: 'Xi: Reading the Character 息'
+      zh: 息：从字形读起
+    notes:
+      zh: >-
+        简要回顾第三章即可，不再重复字源。
+    tier: 0
+  paced_cadence_hrv:
+    defines: >-
+      Paced cadence and HRV: easy slow breathing near six breaths a minute (from Chapter 3).
+    labels:
+      en: Paced Cadence and HRV
+      zh: 调息节律与心率变异性
+    tier: 0
+  dullness_and_scattering:
+    defines: >-
+      Drowsiness and scattering (昏沉, 散乱): the two usual troubles of sitting (from Chapter 4).
+    labels:
+      en: Drowsiness and Scattering (昏沉与散乱)
+      zh: 昏沉与散乱
+    tier: 0
+  stillness_session:
+    defines: >-
+      A quiet session: loosen, settle, stay, and leave slowly, for five to ten minutes (from Chapter
+      4).
+    labels:
+      en: Your First Quiet Session
+      zh: 第一次静坐或站桩
+    tier: 0
+concepts:
+  mind_wandering_and_return:
+    defines: >-
+      Wandering and returning: the heart of the practice. The mind leaves, one notices, one comes
+      back without scolding. Each return is the exercise, so a session full of wandering is not a
+      wasted one.
+    labels:
+      en: Wandering and Returning
+      zh: 走神与回来
+    notes:
+      zh: >-
+        “不怕念起，只怕觉迟”是禅门常用语，可引为俗语，不标具体出处。强调回来时不自责。
+    composed_of:
+    - attention_basics
+    tier: 1
+  one_thought_for_many:
+    defines: >-
+      One thought in place of many (一念代万念): giving the mind one simple thing — a number, a phrase, a
+      sensation — so that others fade for lack of attention. The anchor is a support, and it can be
+      set down once the mind is quiet.
+    labels:
+      en: One Thought in Place of Many (一念代万念)
+      zh: 一念代万念
+    notes:
+      zh: >-
+        比作给猴子一根竹竿，或给船一只锚。锚只用来停船，不必抱着锚不放。
+    composed_of:
+    - inner_speech
+    - attention_basics
+    tier: 1
+  breath_counting_shuxi:
+    defines: >-
+      Counting breaths (数息): count each out-breath from one to ten and begin again; on losing count,
+      return to one. It asks for no belief and shows wandering clearly. In Buddhist teaching
+      counting is only the first step and later gives way to simply following the breath.
+    labels:
+      en: Counting Breaths (数息)
+      zh: 数息
+    notes:
+      zh: >-
+        智顗《六妙法门》：“一数、二随、三止、四观、五还、六净。”本节只教“数”与“随”：数到不必再数时，便随息。数出息或数入息择一，不要两头都数；数乱了从一开始，不懊恼。
+    composed_of:
+    - xi_character_lens
+    - mind_wandering_and_return
+    tier: 2
+  nianfo_chant:
+    defines: >-
+      Reciting the Buddha's name (念佛): in Pure Land Buddhism the six syllables 南无阿弥陀佛 (Nāmó
+      Ēmítuófó, 'homage to Amitābha Buddha') are recited aloud or silently. For believers it is
+      devotion and a vow, and not chiefly a relaxation technique. Others may learn from its
+      steadiness while respecting what it means.
+    labels:
+      en: Reciting the Buddha's Name (念佛)
+      zh: 念佛：南无阿弥陀佛
+    notes:
+      zh: >-
+        《佛说阿弥陀经》：“执持名号，若一日……若七日，一心不乱。”读音提示：“南无”读nā mó，“阿”读ē。说明净土宗以信、愿、行为本，念佛不只是计数工具。六字可三字吸、三字呼，也可每句一呼，以自然为准。
+    composed_of:
+    - one_thought_for_many
+    tier: 2
+  jesus_prayer_hesychasm:
+    defines: >-
+      The Jesus Prayer: a short prayer repeated quietly, central to the Eastern Orthodox tradition
+      of stillness (hesychasm). A common form is 'Lord Jesus Christ, have mercy on me'; this book's
+      six-word version, 'Lord Jesus Christ, mercy on me', divides evenly over a breath. For
+      Christians it is prayer addressed to a person, and Orthodox teachers advise guidance before
+      joining it to breathing methods.
+    labels:
+      en: The Jesus Prayer
+      zh: 耶稣祷文
+    notes:
+      zh: >-
+        中文可作“主耶稣基督，怜悯我”。说明“静修主义”（hesychasm）源自希腊文“静”。对信徒而言这是祈祷，不是口诀；东正教传统主张在神师指导下修习。
+    composed_of:
+    - one_thought_for_many
+    tier: 2
+  secular_and_present_moment_anchors:
+    defines: >-
+      Plain anchors: the feeling of the breath at the nose, the soles on the floor, the sounds in
+      the room, or a neutral word such as 'here'. They need no tradition. For people who find the
+      breath uncomfortable to watch, feet or sound is often the better choice.
+    labels:
+      en: 'Plain Anchors: Breath, Feet, Sound'
+      zh: 平常锚点：呼吸、脚底与声音
+    composed_of:
+    - mind_wandering_and_return
+    tier: 2
+  mindfulness_evidence:
+    defines: >-
+      What research says: mindfulness programmes give small to moderate help with stress, anxiety
+      and low mood, about as much as other active approaches such as exercise. Little research
+      compares one anchor with another, so the choice can rest on liking and meaning.
+    labels:
+      en: What Research Says
+      zh: 静心练习的研究证据
+    composed_of:
+    - mind_wandering_and_return
+    tier: 2
+  chant_and_breath_rhythm:
+    defines: >-
+      Why chant slows the breath: a phrase spoken on one out-breath sets a pace. In a 2001 study of
+      23 healthy adults, reciting the Ave Maria in Latin or a yoga mantra slowed breathing to about
+      six a minute and strengthened heart rhythms. The finding is about rhythm; it says nothing for
+      or against the beliefs, and other phrases may work differently.
+    labels:
+      en: Why Chant Slows the Breath
+      zh: 诵念与呼吸节律
+    notes:
+      zh: >-
+        介绍2001年《英国医学杂志》的研究：23名健康成人诵念《圣母经》（拉丁文）或瑜伽真言时，呼吸降到每分钟约6次。说明样本小，研究的不是“南无阿弥陀佛”，不要直接套用。
+    composed_of:
+    - nianfo_chant
+    - jesus_prayer_hesychasm
+    - paced_cadence_hrv
+    tier: 3
+  anchor_variants:
+    defines: >-
+      Contemplative and secular anchors side by side: counting breaths, 南无阿弥陀佛, the Jesus Prayer, or
+      breath, feet and sound. They share a form — one simple thing, repeated, returned to — while
+      their meanings differ. None is ranked above another, and a reader without religious belief
+      loses nothing by choosing a plain one.
+    labels:
+      en: Contemplative and Secular Anchors
+      zh: 数息、持咒与心念锚点
+    notes:
+      zh: >-
+        列对照表：锚点、来源、怎么做、适合谁、注意什么。写明形式相似不等于教义相同。
+    composed_of:
+    - breath_counting_shuxi
+    - nianfo_chant
+    - jesus_prayer_hesychasm
+    - secular_and_present_moment_anchors
+    tier: 3
+  respecting_the_traditions:
+    defines: >-
+      Respecting the traditions: use a sacred phrase only if you can say it sincerely or at least
+      respectfully, do not mix phrases for effect, and go to that tradition's own teachers for its
+      depth. Beware any teacher or group that asks for secrecy, large payments or giving up medical
+      care.
+    labels:
+      en: Respecting the Traditions
+      zh: 尊重各家传统
+    notes:
+      zh: >-
+        提醒警惕要求保密、高额收费、停药停医或个人崇拜的团体。各宗各教都有自己的师承，本书只作入门介绍。
+    composed_of:
+    - anchor_variants
+    tier: 4
+applications:
+  personal_anchor_choice:
+    defines: >-
+      Choosing your anchor: try two or three for three days each, five minutes at a time, and ask
+      which is easy to return to, which feels honest, and which leaves you clear. Then keep one for
+      a month before changing. If every inward anchor brings unease, use sound or walking instead.
+    labels:
+      en: Choosing Your Anchor
+      zh: 选定你的锚点
+    notes:
+      zh: >-
+        附九日试用表：每种三天，记“易回、心安、清明”三项。选定后至少用一个月，“一门深入”，不要频繁更换。
+    needs:
+    - stillness_session
+    - dullness_and_scattering
+    - chant_and_breath_rhythm
+    - respecting_the_traditions
+    - mindfulness_evidence
+    tier: 5

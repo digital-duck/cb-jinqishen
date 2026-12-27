@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HPA 轴（下丘脑-垂体-肾上腺轴） | Jinqishen Jing Food Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb-jinqishen/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hpa-轴-下丘脑-垂体-肾上腺轴">HPA 轴（下丘脑-垂体-肾上腺轴）</h2>
+<p><strong>HPA 轴</strong>是人体应对压力的主要激素系统，由三个器官依次传递信号：下丘脑、垂体和肾上腺。它的终点是肾上腺皮质释放<strong>皮质醇</strong>。</p>
+<h3 id="三级信号链">三级信号链</h3>
+<table class="cb-table"><thead><tr><th>步骤</th><th>器官</th><th>释放的激素</th><th>作用</th></tr></thead><tbody><tr><td>1</td><td>下丘脑</td><td>促肾上腺皮质激素释放激素（CRH）</td><td>通知垂体</td></tr><tr><td>2</td><td>垂体前叶</td><td>促肾上腺皮质激素（ACTH）</td><td>经血液到达肾上腺</td></tr><tr><td>3</td><td>肾上腺皮质</td><td>皮质醇</td><td>作用于全身组织</td></tr></tbody></table>
+<p>皮质醇的作用是动员能量：促进肝脏合成葡萄糖，使血糖升高，同时抑制炎症和免疫反应。它还有<strong>负反馈</strong>：血中皮质醇升高后，会反过来抑制下丘脑和垂体，使 CRH 和 ACTH 减少，系统因此不会失控。</p>
+<pre class="mermaid">flowchart TD
+A[压力刺激] --> B[下丘脑]
+B -->|CRH| C[垂体前叶]
+C -->|ACTH| D[肾上腺皮质]
+D -->|皮质醇| E[全身组织]
+D -.->|负反馈| B
+D -.->|负反馈| C</pre>
+<p><em>图示 HPA 轴的三级信号链，以及皮质醇对下丘脑和垂体的负反馈。</em></p>
+<h3 id="皮质醇的昼夜节律">皮质醇的昼夜节律</h3>
+<p>皮质醇不只在压力下释放。健康成年人的皮质醇在起床后约 30–45 分钟达到高峰，之后逐渐下降，午夜最低。这一节律使人在早晨有足够的能量和警觉性。常见的参考范围是：早晨 8 点血清皮质醇约 6–23 μg/dL，午夜通常低于 5 μg/dL。具体数值因检测方法和实验室而异，应以报告所附的参考范围为准。</p>
+<h3 id="例题">例题</h3>
+<p>小李连续三周熬夜备考。某天早晨他的唾液皮质醇检测结果在正常范围内，但夜间 11 点的唾液皮质醇明显高于同龄人的参考值。这说明什么？</p>
+<p><strong>分析：</strong></p>
+<ol><li>早晨的值正常，说明 HPA 轴仍能产生起床后的高峰。</li><li>夜间本应降到最低，却仍然偏高，说明昼夜节律的"回落"被破坏了，这是长期压力下常见的表现。</li><li>夜间皮质醇偏高会抑制褪黑素的作用，使人更难入睡，睡眠不足又会进一步激活 HPA 轴，形成恶性循环。</li></ol>
+<h3 id="问题求解应用">问题求解应用</h3>
+<p>判断某种情况是否与 HPA 轴有关，可以按三步思考：</p>
+<ol><li><strong>找触发因素</strong>：是急性压力（考试、受伤）还是慢性压力（长期失眠、持续焦虑）？</li><li><strong>看信号链的哪一环</strong>：是 CRH、ACTH 还是皮质醇异常？临床上通常同时测 ACTH 和皮质醇来定位。例如皮质醇低而 ACTH 高，提示问题出在肾上腺本身；二者都低，则提示问题在垂体或下丘脑。</li><li><strong>选择干预</strong>：规律作息、有氧运动和减少咖啡因，可以帮助节律恢复。若怀疑库欣综合征（皮质醇过高）或艾迪生病（皮质醇过低），则需要医生做进一步检查，不能自行判断。</li></ol>
+<p>需要强调的是，"压力大导致内分泌失调"这类说法太笼统。HPA 轴有明确的器官、激素和可测量的指标，分析时应落到具体环节上。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch3: The Inner Garden and Appetite (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>善用穿戴设备 | Jinqishen Shen Mind Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="善用穿戴设备">善用穿戴设备</h2>
+<p><strong>定义。</strong> 心率变异性(HRV)是相邻两次心跳间隔的微小波动,常用毫秒(ms)表示;静息心率是安静状态下每分钟的心跳次数(次/分)。手环、手表能自动记录这两项数据,但它们只是<strong>趋势参考工具</strong>,不是诊断设备。用好的核心原则有三条:只和<strong>自己</strong>的长期趋势比较;每次在<strong>相同时段、相同状态</strong>下测量;不盯着当下的数字。</p>
+<p><strong>为什么不能和别人比。</strong> HRV 个体差异很大。同龄的两个健康人,一个平时是 70 ms,另一个是 35 ms,都可能完全正常。年龄、遗传、体能、设备算法都会影响读数,不同品牌的设备之间也不能直接对比。所以"别人比我高"几乎没有信息量,"我这三周比自己的基线低"才有意义。</p>
+<p><strong>例题。</strong> 小林每天早晨起床后、未下床前,静坐 2 分钟测量。前三周的数据如下:</p>
+<table class="cb-table"><thead><tr><th>周次</th><th>平均 HRV(ms)</th><th>平均静息心率(次/分)</th></tr></thead><tbody><tr><td>第 1 周</td><td>58</td><td>61</td></tr><tr><td>第 2 周</td><td>60</td><td>60</td></tr><tr><td>第 3 周</td><td>57</td><td>62</td></tr><tr><td>第 4 周</td><td>46</td><td>69</td></tr></tbody></table>
+<p>前三周的平均 HRV 约为 $\frac{58+60+57}{3}\approx 58$ ms,这就是小林的<strong>个人基线</strong>。第 4 周降到 46 ms,下降幅度为 $\frac{58-46}{58}\approx 21\%$;静息心率则升高了约 8 次/分。</p>
+<p><strong>问题解决应用。</strong> 面对这样的变化,按下列步骤判断,而不是立刻恐慌或盲目调整:</p>
+<ol><li><strong>先排除常见干扰。</strong> 近几天是否熬夜、饮酒、训练量突增、咖啡因过多、感冒初起、压力很大?这些都会让 HRV 暂时下降、静息心率上升。</li><li><strong>核对测量条件。</strong> 是否换了时间、姿势,或手环佩戴松紧不同?条件不一致时,数据不可比。</li><li><strong>给出对策并继续观察。</strong> 若确有熬夜或训练过量,就减少训练强度、保证睡眠,一两周后看数值是否回到基线。</li><li><strong>不要在静坐时"追数字"。</strong> 反复查看、刻意深呼吸去"拉高"读数,只会得到一个不代表日常状态的数值,还会增加焦虑。</li></ol>
+<p><strong>什么时候必须就医。</strong> 设备不能诊断疾病。出现心悸(心跳突然很快、很乱或漏跳)、晕厥或接近晕厥、胸痛、呼吸困难时,应当就医检查,而不是等手环给出"结论"。同样,手环显示"一切正常",也不能排除这些症状背后的问题。</p>
+<p><strong>小结。</strong> 穿戴设备的价值在于:用同一条件、长期记录,看出<strong>自己</strong>的变化,再结合睡眠、训练和身体感受做出生活调整。数字是线索,不是判决。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch3: Breath and Heart (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

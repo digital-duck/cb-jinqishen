@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>呼吸力学 | Jinqishen Shen Mind Ch03</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="呼吸力学">呼吸力学</h2>
+<p><strong>呼吸力学</strong>研究的是:胸廓体积如何变化,从而使空气进出肺。肺本身没有肌肉,不能主动扩张或收缩。它跟着胸廓的体积变化而被动胀缩。</p>
+<h3 id="基本原理">基本原理</h3>
+<p>吸气时,膈肌收缩并下移,肋间外肌收缩并把肋骨向上、向外提起。胸腔体积增大,肺内压降到低于大气压,空气因此流入。安静呼气基本是被动的:吸气肌放松,肺和胸廓弹性回缩,肺内压升高到高于大气压,空气流出。用力呼气(运动、咳嗽)时,腹肌和肋间内肌才会主动收缩。</p>
+<p>气体流动遵循<strong>玻意耳定律</strong>:一定量气体在温度不变时,压强与体积成反比。</p>
+$$P_1 V_1 = P_2 V_2$$
+<p>体积增大,压强下降,空气就流进肺。</p>
+<h3 id="基本数值">基本数值</h3>
+<table class="cb-table"><thead><tr><th>指标</th><th>典型成人静息值</th></tr></thead><tbody><tr><td>潮气量(每次呼吸的气量)</td><td>约 500 mL</td></tr><tr><td>呼吸频率</td><td>约 12 次/分</td></tr><tr><td>解剖死腔</td><td>约 150 mL</td></tr></tbody></table>
+<p><strong>每分通气量</strong>等于潮气量乘以呼吸频率:</p>
+$$\dot V_E = V_T \times f$$
+<p><strong>肺泡通气量</strong>要扣除不参与气体交换的死腔:</p>
+$$\dot V_A = (V_T - V_D) \times f$$
+<h3 id="例题">例题</h3>
+<p>某人静息时 $V_T = 500$ mL,$f = 12$ 次/分,$V_D = 150$ mL。</p>
+<p>每分通气量:$500 \times 12 = 6000$ mL/分,即 6 L/分。</p>
+<p>肺泡通气量:$(500 - 150) \times 12 = 4200$ mL/分,即 4.2 L/分。</p>
+<h3 id="应用-深慢呼吸与浅快呼吸">应用:深慢呼吸与浅快呼吸</h3>
+<p>两个人每分通气量相同,都是 6 L/分,但呼吸方式不同:</p>
+<table class="cb-table"><thead><tr><th></th><th>呼吸频率</th><th>潮气量</th><th>肺泡通气量</th></tr></thead><tbody><tr><td>A(深慢)</td><td>10 次/分</td><td>600 mL</td><td>$(600-150)\times10 = 4500$ mL/分</td></tr><tr><td>B(浅快)</td><td>20 次/分</td><td>300 mL</td><td>$(300-150)\times20 = 3000$ mL/分</td></tr></tbody></table>
+<p>B 每次吸入的空气里有一半留在死腔中,真正到达肺泡的比 A 少三分之一。这说明,空气能否送到气体交换的部位,比吸入的总量更重要。恐慌发作时的浅快呼吸、膈肌无力的患者呼吸都属于这种情形。</p>
+<h3 id="练习">练习</h3>
+<ol><li>运动时 $V_T = 2000$ mL,$f = 25$ 次/分,$V_D = 150$ mL。求每分通气量和肺泡通气量。(答案:50 L/分;46.25 L/分)</li><li>为什么吸气时胸腔体积增大,肺内压会低于大气压?请用玻意耳定律解释。</li></ol>
+<p><strong>小结</strong>:呼吸是由肌肉改变胸腔体积、再由压强差驱动空气流动的物理过程。评价通气效果要看肺泡通气量,不能只看呼吸的次数或总量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch3: Breath and Heart (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

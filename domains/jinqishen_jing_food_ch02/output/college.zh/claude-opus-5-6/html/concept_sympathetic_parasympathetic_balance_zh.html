@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>交感与副交感神经平衡 | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb-jinqishen/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="交感与副交感神经平衡">交感与副交感神经平衡</h2>
+<p><strong>定义。</strong> 自主神经系统不受意识直接控制，负责调节心跳、呼吸、消化等活动，主要有两个分支。交感神经主导“战斗或逃跑”反应，动员能量应对挑战；副交感神经主导“休息与消化”状态，促进恢复与储能。两者通常同时活动，只是比例不断变化。因此，“平衡”并非各占一半，而是身体能按情境灵活切换。</p>
+<table class="cb-table"><thead><tr><th>器官或功能</th><th>交感神经增强</th><th>副交感神经增强</th></tr></thead><tbody><tr><td>心率</td><td>加快</td><td>减慢</td></tr><tr><td>瞳孔</td><td>扩大</td><td>缩小</td></tr><tr><td>支气管</td><td>舒张</td><td>收缩</td></tr><tr><td>胃肠蠕动</td><td>减弱</td><td>增强</td></tr><tr><td>肝脏</td><td>释放葡萄糖</td><td>促进糖原合成</td></tr></tbody></table>
+<p><strong>例题：一次冲刺跑。</strong> 某学生静息心率为 70 次/分，每搏输出量为 70 mL；冲刺时心率升至 180 次/分，每搏输出量升至 100 mL。心输出量等于心率乘以每搏输出量：</p>
+$$
+CO = HR \times SV
+$$
+<ul><li>静息时：$70 \times 70 = 4900$ mL/分，约 4.9 L/分</li><li>冲刺时：$180 \times 100 = 18000$ mL/分，即 18 L/分</li></ul>
+<p>心输出量增至约 3.7 倍。运动开始时，副交感神经先减弱，心率迅速上升；随后交感神经增强，进一步加快心率并增强心肌收缩力。停止运动后，副交感神经重新活跃，心率回落。若 1 分钟后心率降至 150 次/分，则心率恢复值为 $180 - 150 = 30$ 次/分。在相同测试条件下，恢复较快通常提示副交感神经再激活良好、心肺适能较好。</p>
+<pre class="mermaid">flowchart LR
+A[遇到挑战] --> B[交感神经增强]
+B --> C[心率加快、血糖上升]
+C --> D[应对挑战]
+D --> E[挑战解除]
+E --> F[副交感神经增强]
+F --> G[心率减慢、消化恢复]</pre>
+<p><em>图：身体从应激动员转向休息恢复的过程。</em></p>
+<p><strong>应用：分析考试周的失衡。</strong> 小林连续两周熬夜复习，每天喝四杯咖啡，出现心悸、食欲差、入睡困难。可按以下步骤分析：</p>
+<ol><li><strong>识别线索：</strong> 这些表现与交感神经持续偏强相符，但咖啡因、焦虑或疾病也可能是原因，不能仅凭症状下结论。</li><li><strong>减少刺激：</strong> 下午起不喝咖啡，并固定睡眠时间。</li><li><strong>促进切换：</strong> 睡前做 5 分钟缓慢呼吸，每分钟约 6 次，并适当延长呼气。呼气时迷走神经对心脏的抑制作用增强，心率随之减慢。</li><li><strong>检验效果：</strong> 每天早晨起床前测量静息心率，连续记录一周，观察趋势而非单次数值。</li></ol>
+<p>若心悸反复发作，或伴有胸痛、晕厥、呼吸困难，应及时就医，不应只靠放松练习处理。</p>
+<p><strong>练习。</strong> 饱餐后立即剧烈运动，为什么容易腹部不适？提示：比较两个分支对胃肠蠕动的作用，再考虑血液如何在骨骼肌与消化道之间重新分配。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: ZH &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

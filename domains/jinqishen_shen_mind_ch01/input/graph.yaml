@@ -1,0 +1,188 @@
+domain: jinqishen_shen_mind_ch01
+primitives:
+  spirit_shen:
+    defines: >-
+      Spirit (神): in TCM, consciousness and mental vitality as they show in the eyes, speech and
+      presence. In contemplative writing the same word can also point beyond the person, to the Dao
+      or the divine. This book keeps the two senses apart and asks for no belief in the second.
+    labels:
+      en: Spirit (Shen, 神)
+      zh: 神
+    notes:
+      zh: >-
+        先分清“神”的三层意思：神明（宗教）、神奇莫测、精神神采。本书主要讲第三层；涉及第一层时，尊重各种信仰，也尊重不信。用“神采奕奕”“六神无主”“聚精会神”等成语引入。
+    tier: 0
+  essence_jing:
+    defines: >-
+      Essence (精): in TCM, the body's material foundation, inherited and replenished by food and
+      rest.
+    labels:
+      en: Essence (Jing, 精)
+      zh: 精
+    tier: 0
+  qi:
+    defines: >-
+      Qi (气): in TCM, what moves and warms the living body; the word also means breath. This book
+      uses it for functions and felt experience, not for a measured energy.
+    labels:
+      en: Qi (气)
+      zh: 气
+    tier: 0
+  brain_and_consciousness:
+    defines: >-
+      The brain and consciousness: thinking, feeling and awareness depend on activity in networks of
+      nerve cells. How that activity gives rise to experience is still an open question in science.
+    labels:
+      en: The Brain and Consciousness
+      zh: 脑与意识
+    tier: 0
+  sleep_and_alertness:
+    defines: >-
+      Sleep and alertness: attention, mood and memory depend on enough regular sleep, about seven
+      hours or more for most adults.
+    labels:
+      en: Sleep and Alertness
+      zh: 睡眠与清醒
+    tier: 0
+concepts:
+  three_treasures_sanbao:
+    defines: >-
+      The three treasures (三宝): essence, qi and spirit, the tradition's three-part view of a person
+      — body, breath and activity, awareness. They support one another in both directions: a
+      nourished, rested body steadies the mind, and a settled mind spares the body.
+    labels:
+      en: 'The Three Treasures: Jing, Qi, Shen (精气神)'
+      zh: 三宝：精、气、神
+    notes:
+      zh: >-
+        《灵枢·本神》：“故生之来谓之精，两精相搏谓之神。”说明神以精气为基础，不是凭空而有。三者互相滋养，不分高下。
+    composed_of:
+    - essence_jing
+    - qi
+    - spirit_shen
+    tier: 1
+  heart_governs_spirit:
+    defines: >-
+      The Heart governs the spirit (心主神明): in TCM the Heart is the functional system that houses
+      awareness, thinking and sleep, as well as moving the blood. The Suwen calls it the sovereign
+      from whom clear-mindedness comes.
+    labels:
+      en: The Heart Governs the Spirit (心主神明)
+      zh: 心主神明
+    notes:
+      zh: >-
+        《素问·灵兰秘典论》：“心者，君主之官也，神明出焉。”《灵枢·本神》：“所以任物者谓之心。”用“任物”解释心的作用：接触事物、作出反应。说明此“心”是功能系统，不等于解剖的心脏。
+    composed_of:
+    - spirit_shen
+    tier: 1
+  spirit_across_cultures:
+    defines: >-
+      Breath and spirit across cultures: Latin spiritus, Greek pneuma and Hebrew ruach all join
+      breath or wind with spirit, and Chinese links breath (气) with mental vitality (神). The shared
+      image is easy to understand, since breath marks life. It shows a common human observation, not
+      that the traditions teach the same thing.
+    labels:
+      en: Breath and Spirit Across Cultures
+      zh: 气息与精神：不同文化的词
+    notes:
+      zh: >-
+        列小表：拉丁 spiritus、希腊 pneuma、希伯来 ruach，本义都与气息或风有关。中文“气”与“神”是两个字，不要硬凑成同源。
+    composed_of:
+    - spirit_shen
+    - qi
+    tier: 1
+  heart_and_brain_two_models:
+    defines: >-
+      Heart and brain, two models: TCM places mental life in the Heart system and neuroscience
+      places it in the brain. As anatomy the brain is right; as a map of experience the Heart model
+      notices how feeling, sleep and heartbeat move together. Later Chinese physicians also gave the
+      brain this role.
+    labels:
+      en: 'Heart and Brain: Two Models of Mind'
+      zh: 心与脑：两种心智模型
+    notes:
+      zh: >-
+        可提李时珍称“脑为元神之府”，清代王清任主张“灵机记性在脑”，说明中医内部也有发展（转述即可）。结论：解剖上以脑为准，体验上“心”的说法仍有用。
+    composed_of:
+    - heart_governs_spirit
+    - brain_and_consciousness
+    tier: 2
+  five_spirits_and_organs:
+    defines: >-
+      The five spirits (五神): TCM divides mental life among five organ systems — awareness (神) with
+      the Heart, vision and dreaming (魂) with the Liver, bodily instinct (魄) with the Lung, thought
+      (意) with the Spleen, will (志) with the Kidney. It is a way of naming different faces of mind,
+      not a finding about those organs.
+    labels:
+      en: The Five Spirits (五神)
+      zh: 五神：神、魂、魄、意、志
+    notes:
+      zh: >-
+        《素问·宣明五气》：“心藏神，肺藏魄，肝藏魂，脾藏意，肾藏志，是谓五脏所藏。”每一“神”配一句日常说法：失魂落魄、意志、心神不宁。说明魂魄在此指精神活动，不讲鬼神。
+    composed_of:
+    - heart_governs_spirit
+    tier: 2
+  form_spirit_unity:
+    defines: >-
+      Form and spirit are one (形神合一): body and mind are two sides of one life, so each can be
+      approached through the other. That is why a book about the mind begins with posture and
+      breath.
+    labels:
+      en: Form and Spirit Are One (形神合一)
+      zh: 形神合一
+    notes:
+      zh: >-
+        《素问·上古天真论》：“故能形与神俱，而尽终其天年。”“俱”字是关键：身体和精神都在一起。反例：人在饭桌，心在手机。
+    composed_of:
+    - three_treasures_sanbao
+    tier: 2
+  spirit_kept_within:
+    defines: >-
+      Keeping the spirit within (精神内守): the Suwen's advice to be calm, wanting little, so that
+      awareness is not always pulled outward. In modern terms it means having some say over where
+      one's attention goes. It is no promise against illness.
+    labels:
+      en: Keeping the Spirit Within (精神内守)
+      zh: 精神内守
+    notes:
+      zh: >-
+        《素问·上古天真论》：“恬淡虚无，真气从之，精神内守，病安从来。”解释“恬淡虚无”是少欲心安，不是什么都不想。“病安从来”是劝人养生的话，不能理解为心静就不会得病，更不要责怪病人。
+    composed_of:
+    - heart_governs_spirit
+    tier: 2
+  presence_of_spirit_deshen:
+    defines: >-
+      Signs of spirit (得神, 失神): TCM physicians look at the eyes, expression, speech and
+      responsiveness first; bright and present is a good sign, dull and scattered a poor one. For
+      daily life it is a reminder to notice how present one is. Sudden confusion or drowsiness is an
+      emergency.
+    labels:
+      en: Signs of Spirit (得神与失神)
+      zh: 得神与失神
+    notes:
+      zh: >-
+        《素问·移精变气论》：“得神者昌，失神者亡。”日常观察：目光、言语、反应、面色。突然意识模糊、口角歪斜、言语不清应立即呼叫急救。
+    composed_of:
+    - form_spirit_unity
+    - sleep_and_alertness
+    tier: 3
+applications:
+  shen_self_check:
+    defines: >-
+      A gentle check on your spirit: once a day, a minute with four questions — how did I sleep, how
+      clear is my attention, what is my mood, was I present with someone today? — and one small
+      adjustment. It is not a test for illness; low mood or anxiety lasting more than two weeks, or
+      any thought of self-harm, is a reason to seek help now.
+    labels:
+      en: A Gentle Check on Your Spirit
+      zh: 每日观神
+    notes:
+      zh: >-
+        四问写成：眠、明、情、在。只记一两个字，不打分。情绪低落或焦虑持续两周以上应就医；有自伤念头时立即联系家人、急救或当地心理援助热线。
+    needs:
+    - heart_and_brain_two_models
+    - five_spirits_and_organs
+    - presence_of_spirit_deshen
+    - spirit_kept_within
+    - spirit_across_cultures
+    tier: 4

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smooth Muscle | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="smooth-muscle">Smooth Muscle</h2>
+<p><strong>Smooth muscle</strong> is involuntary muscle found in the walls of hollow organs, including the gut, blood vessels, airways, and bladder. Its cells are spindle-shaped, with a single nucleus. They lack the striped appearance of skeletal and cardiac muscle because their actin and myosin filaments are not arranged in neat rows.</p>
+<p>Contraction begins when calcium enters the cell and binds the protein calmodulin. This activates an enzyme that switches on myosin, which then pulls on actin. The process is slower than in skeletal muscle, but it can hold tension for long periods using little energy. Control comes from the autonomic nervous system, hormones, stretch, and local chemical signals, not from conscious decisions.</p>
+<p>Smooth muscle works in two broad patterns:</p>
+<table class="cb-table"><thead><tr><th>Pattern</th><th>Example</th><th>Function</th></tr></thead><tbody><tr><td>Rhythmic</td><td>Intestinal wall</td><td>Mixes and moves food</td></tr><tr><td>Sustained</td><td>Small arteries</td><td>Maintains blood pressure</td></tr></tbody></table>
+<h3 id="worked-example-moving-food-through-the-gut">Worked Example: Moving Food Through the Gut</h3>
+<p>After a meal, a portion of food stretches the intestinal wall.</p>
+<ol><li>Stretch activates nerve cells within the wall.</li><li>Circular muscle behind the food contracts, narrowing the tube.</li><li>Muscle ahead of the food relaxes, making room.</li><li>The food moves forward, and the cycle repeats.</li></ol>
+<p>This coordinated wave is called <strong>peristalsis</strong>. Pacemaker cells set the underlying rhythm, about 12 cycles per minute in the upper small intestine.</p>
+<h3 id="problem-solving-application-blood-vessel-radius">Problem-Solving Application: Blood Vessel Radius</h3>
+<p>When smooth muscle in an artery wall contracts, the vessel narrows. For smooth, steady flow through a tube, resistance is given by Poiseuille's law:</p>
+$$
+R = \frac{8 \eta L}{\pi r^4}
+$$
+<p>Here $\eta$ is blood viscosity, $L$ is vessel length, and $r$ is radius.</p>
+<p><strong>Problem:</strong> Smooth muscle contraction reduces a small artery's radius by 20%. How does its resistance change?</p>
+<p><strong>Solution:</strong> The new radius is $0.80r$, while viscosity and length stay the same. The ratio of new to old resistance is therefore:</p>
+$$
+\frac{R_{\text{new}}}{R_{\text{old}}} = \frac{1}{(0.80)^4} \approx 2.44
+$$
+<p>Resistance rises about 2.4 times. If the pressure difference is unchanged, flow falls to about 41% of its original value. Real vessels only approximate this law, but it shows why small changes in muscle tone can powerfully redirect blood.</p>
+<p>The same reasoning explains some medicines. Calcium channel blockers such as amlodipine reduce calcium entry into arterial smooth muscle. The muscle relaxes, the vessels widen, resistance falls, and blood pressure drops.</p>
+<p><strong>Try it:</strong> An inhaled drug relaxes airway smooth muscle during an asthma attack. Predict what happens to airway radius, resistance, and ease of breathing, and justify each step.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: EN &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

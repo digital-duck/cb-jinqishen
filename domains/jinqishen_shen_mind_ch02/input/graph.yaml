@@ -1,0 +1,207 @@
+domain: jinqishen_shen_mind_ch02
+primitives:
+  autonomic_nervous_system:
+    defines: >-
+      The autonomic nervous system: involuntary control of heart rate, vessels, digestion and
+      sweating, with an activating (sympathetic) and a calming (parasympathetic) branch.
+    labels:
+      en: The Autonomic Nervous System
+      zh: 自主神经系统
+    tier: 0
+  hpa_axis:
+    defines: >-
+      The HPA axis (hypothalamus–pituitary–adrenal): the slower hormonal arm of the stress response,
+      which releases cortisol.
+    labels:
+      en: The HPA Axis
+      zh: HPA轴（下丘脑-垂体-肾上腺轴）
+    tier: 0
+  interoception:
+    defines: >-
+      Interoception: the sensing of signals from inside the body — heartbeat, breath, hunger,
+      tension.
+    labels:
+      en: Interoception
+      zh: 内感受
+    tier: 0
+  qi:
+    defines: >-
+      Qi (气): in TCM, what moves and warms the living body, used here for felt experience (from
+      Chapter 1).
+    labels:
+      en: Qi (气)
+      zh: 气
+    tier: 0
+  heart_governs_spirit:
+    defines: >-
+      The Heart governs the spirit (心主神明): in TCM, awareness and feeling belong to the Heart system
+      (from Chapter 1).
+    labels:
+      en: The Heart Governs the Spirit (心主神明)
+      zh: 心主神明
+    notes:
+      zh: >-
+        简要回顾第一章即可：七情虽分属五脏，都要经过“心”。
+    tier: 0
+concepts:
+  acute_vs_chronic_stress:
+    defines: >-
+      Short stress and long stress: a brief stress response sharpens and then passes. One that never
+      switches off wears on sleep, mood, digestion and blood pressure. The aim of practice is to
+      recover better, not to feel no stress.
+    labels:
+      en: Short Stress and Long Stress
+      zh: 急性压力与慢性压力
+    composed_of:
+    - autonomic_nervous_system
+    - hpa_axis
+    tier: 1
+  seven_emotions_qiqing:
+    defines: >-
+      The seven emotions (七情): joy, anger, worry, pensiveness, grief, fear and fright. TCM sees them
+      as natural and holds that they cause trouble only when too strong or too long. None of them is
+      a fault.
+    labels:
+      en: The Seven Emotions (七情)
+      zh: 七情
+    notes:
+      zh: >-
+        七情：喜、怒、忧、思、悲、恐、惊。《素问·举痛论》：“怒则气上，喜则气缓，悲则气消，恐则气下……惊则气乱……思则气结。”强调有情绪是正常的，“过”与“久”才成问题，压抑也是一种“久”。
+    composed_of:
+    - qi
+    - heart_governs_spirit
+    tier: 1
+  body_to_mind_pathways:
+    defines: >-
+      From body to mind: posture, breath, muscle tension and heartbeat send signals to the brain
+      that colour how we feel, so easing the body is a real way to ease the mind. The effect is
+      modest and varies between people.
+    labels:
+      en: From Body to Mind
+      zh: 由身及心的通路
+    composed_of:
+    - interoception
+    - autonomic_nervous_system
+    tier: 1
+  five_emotions_five_organs:
+    defines: >-
+      Five emotions and five organs: TCM pairs anger with the Liver, joy with the Heart, pensiveness
+      with the Spleen, grief with the Lung and fear with the Kidney. As body language it can be apt
+      — worry does dull the appetite. As a cause of disease in that organ it is unproven.
+    labels:
+      en: Five Emotions, Five Organs
+      zh: 五志与五脏
+    notes:
+      zh: >-
+        《素问·阴阳应象大论》有“怒伤肝”“喜伤心”“思伤脾”“忧伤肺”“恐伤肾”之说，并以情胜情。列表对照身体感受，注明“肝”“脾”是中医功能系统，不能推出“爱生气就会得肝病”。
+    composed_of:
+    - seven_emotions_qiqing
+    tier: 2
+  liver_qi_stagnation:
+    defines: >-
+      Knotted feelings (肝气郁结): in TCM, frustration held in blocks the free flow of qi — sighing,
+      tight flanks, a lump in the throat, irritability. Movement, talking and longer exhalations
+      often help. A persistent lump, trouble swallowing or chest pain needs a medical check.
+    labels:
+      en: Knotted Feelings (肝气郁结)
+      zh: 肝气郁结
+    notes:
+      zh: >-
+        描述“梅核气”与爱叹气的日常体验。疏解方法：走路、伸展两胁、唱歌、找人说话。吞咽困难、持续胸痛先就医。
+    composed_of:
+    - seven_emotions_qiqing
+    tier: 2
+  rumination_and_the_monkey_mind:
+    defines: >-
+      Rumination and the monkey mind (心猿意马): the mind wanders by nature, and wandering can turn into
+      going over the same worry again and again, which is linked with low mood and anxiety. Chinese
+      and Buddhist writers pictured a monkey and a galloping horse. The remedy is to notice and
+      return, not to stop thinking.
+    labels:
+      en: Rumination and the Monkey Mind (心猿意马)
+      zh: 反刍思维与心猿意马
+    notes:
+      zh: >-
+        “心猿意马”四字各解一句。区分“想问题”与“反刍”：前者会有下一步，后者原地打转。中医称“思则气结”，可与前文呼应。
+    composed_of:
+    - heart_governs_spirit
+    - acute_vs_chronic_stress
+    tier: 2
+  naming_what_you_feel:
+    defines: >-
+      Naming what you feel: putting a feeling into plain words, with where it sits in the body,
+      tends to take some of its heat away and gives room to choose a response.
+    labels:
+      en: Naming What You Feel
+      zh: 说出感受
+    notes:
+      zh: >-
+        用句式练习：“我现在觉得____，身体的____有点____。”中文读者常说“没事”，鼓励找一个更准的词。
+    composed_of:
+    - interoception
+    - seven_emotions_qiqing
+    tier: 2
+  attention_drain_haoshen:
+    defines: >-
+      What drains the spirit (耗神): TCM warns against overthinking, overlooking and overexcitement.
+      Today that means late nights, constant notifications and switching between tasks. Fewer
+      interruptions and some empty time are part of the practice.
+    labels:
+      en: What Drains the Spirit (耗神)
+      zh: 耗神
+    notes:
+      zh: >-
+        《素问·宣明五气》“久视伤血”可联系看屏幕。列三条可行的做法：睡前一小时放下手机、关掉非必要通知、每天留十分钟什么都不做。
+    composed_of:
+    - rumination_and_the_monkey_mind
+    tier: 3
+  low_mood_two_languages:
+    defines: >-
+      Low mood in two languages: TCM speaks of constraint (郁) and medicine of depression and anxiety
+      disorders. The first can describe how it feels and guide daily care; the second has tested
+      treatments. Depression is an illness, not weak will or a lack of practice.
+    labels:
+      en: Low Mood in Two Languages (郁)
+      zh: 郁：两种语言看情绪低落
+    notes:
+      zh: >-
+        说明中医“郁证”与抑郁症不能画等号。破除“想开点就好”的误解。中医调理可以配合，已在服用的抗抑郁药不可自行停用。
+    composed_of:
+    - liver_qi_stagnation
+    tier: 3
+  when_to_seek_help:
+    defines: >-
+      When to seek help: low mood, loss of interest, anxiety or sleeplessness lasting more than two
+      weeks, panic, or trouble coping at work or home. Thoughts of suicide, or hearing and believing
+      things others do not, need help the same day from emergency services, a crisis line or a
+      trusted person. Practice supports care and does not replace it.
+    labels:
+      en: When to Seek Help
+      zh: 何时寻求帮助
+    notes:
+      zh: >-
+        分两档：两周以上的情绪或睡眠问题——预约医生；自伤念头或现实感异常——当天求助。提示各地热线不同，请查当地号码，勿在正文中编造电话。
+    composed_of:
+    - low_mood_two_languages
+    - acute_vs_chronic_stress
+    tier: 4
+applications:
+  emotion_settling_practice:
+    defines: >-
+      A practice for settling strong feelings, about three minutes: stop, feel the feet, let a few
+      exhalations lengthen, name the feeling and where it sits, then choose one next step — move,
+      speak, rest or wait. It does not push the feeling away. If it makes things worse, open the
+      eyes, look around the room and stop.
+    labels:
+      en: A Practice for Settling Strong Feelings
+      zh: 安定情绪的练习
+    notes:
+      zh: >-
+        写成五步：停、踏、呼、名、择。举两个场景：工作中被激怒、夜里反复担忧。注明练习不是压抑，情绪太强时先离开现场、找人陪伴。
+    needs:
+    - five_emotions_five_organs
+    - attention_drain_haoshen
+    - body_to_mind_pathways
+    - naming_what_you_feel
+    - when_to_seek_help
+    tier: 5

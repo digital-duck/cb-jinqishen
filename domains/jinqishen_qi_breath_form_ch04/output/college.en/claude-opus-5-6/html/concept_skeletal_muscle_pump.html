@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Muscle Pump | Jinqishen Qi Breath Form Ch04</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb-jinqishen/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="the-muscle-pump">The Muscle Pump</h2>
+<p>The <strong>skeletal muscle pump</strong> is the mechanism by which contracting muscles, chiefly in the calves and thighs, squeeze the deep veins and push blood back toward the heart. It depends on two features:</p>
+<ul><li><strong>Compressible veins.</strong> Veins have thin walls and low internal pressure, so a contracting muscle easily flattens them.</li><li><strong>One-way valves.</strong> Flaps inside the veins open toward the heart and close when blood starts to fall back.</li></ul>
+<p>Each cycle has two phases. During contraction, blood is forced upward through the open valves above. During relaxation, those valves close, pressure in the emptied deep vein drops, and blood refills it from below and from the surface veins.</p>
+<pre class="mermaid">flowchart LR
+    A[Calf muscle contracts] --> B[Deep vein is squeezed]
+    B --> C[Upper valve opens, lower valve closes]
+    C --> D[Blood moves toward the heart]
+    D --> E[Muscle relaxes]
+    E --> F[Upper valve closes, vein refills from below]
+    F --> A</pre>
+<p><em>One cycle of the muscle pump: contraction drives blood upward, and relaxation refills the vein.</em></p>
+<h3 id="worked-example-standing-versus-walking">Worked example: standing versus walking</h3>
+<p>How much pressure does gravity add in an ankle vein? For a column of blood of height $h$:</p>
+$$P = \rho g h$$
+<p>Take blood density $\rho = 1060\ \text{kg/m}^3$, $g = 9.8\ \text{m/s}^2$, and a heart-to-ankle height of $1.2\ \text{m}$:</p>
+$$P = 1060 \times 9.8 \times 1.2 \approx 12{,}500\ \text{Pa} \approx 94\ \text{mmHg}$$
+<p>A person standing motionless therefore has an ankle venous pressure near 90 mmHg. Walking typically lowers it to about 20–30 mmHg, because each step empties the veins and the closed valves break the tall column into shorter segments.</p>
+<h3 id="applying-the-concept">Applying the concept</h3>
+<p><strong>Problem.</strong> A guard stands at attention for 40 minutes, feels lightheaded, and faints. Why, and what would have helped?</p>
+<ol><li><strong>Identify the change.</strong> With the calves still, the pump is nearly inactive.</li><li><strong>Trace the effect.</strong> Blood pools in the leg veins, so less returns to the heart. Stroke volume falls, and cardiac output can fall with it.</li><li><strong>Link to the symptom.</strong> If blood pressure drops too far, the brain receives too little blood, causing fainting.</li><li><strong>Choose a remedy.</strong> Heel raises, shifting weight, or tensing the thighs restarts the pump.</li></ol>
+<p>The same reasoning applies to other situations:</p>
+<table class="cb-table"><thead><tr><th>Situation</th><th>Problem</th><th>Practical response</th></tr></thead><tbody><tr><td>Long flight</td><td>Slow venous flow raises clot risk</td><td>Walk, flex the ankles</td></tr><tr><td>Sudden stop after a sprint</td><td>Blood pools in dilated leg vessels</td><td>Cool down with easy walking</td></tr><tr><td>Damaged vein valves</td><td>Blood leaks backward, causing swelling</td><td>Compression stockings, calf exercise</td></tr></tbody></table>
+<p><strong>Check yourself.</strong> Why does rhythmic calf movement work better than one long, held contraction? The pump needs relaxation to refill: a sustained squeeze empties the vein once, while repeated cycles keep blood moving.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Breath Ch4: Daoyin and Baduanjin (Level: College &middot; Language: EN &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,232 @@
+domain: jinqishen_qi_breath_form_ch03
+primitives:
+  fascia:
+    defines: >-
+      Fascia: the continuous connective tissue that wraps and links muscles, organs and bones,
+      passes on tension and lets layers slide over one another.
+    labels:
+      en: Fascia
+      zh: 筋膜
+    tier: 0
+  skeletal_muscle_contraction:
+    defines: >-
+      Skeletal muscle contraction: muscles shorten or hold tension when their nerves fire, then
+      relax.
+    labels:
+      en: Skeletal Muscle Contraction
+      zh: 骨骼肌收缩
+    tier: 0
+  joint_range_of_motion:
+    defines: >-
+      Joint range of motion: how far a joint can move in each direction, limited by bone, ligament,
+      muscle and the nervous system's tolerance of stretch.
+    labels:
+      en: Joint Range of Motion
+      zh: 关节活动度
+    tier: 0
+  meridian_jingluo:
+    defines: >-
+      Meridians (经络): TCM's traditional map of pathways linking organs, limbs and surface (from
+      Chapter 1).
+    labels:
+      en: Meridians (Jingluo, 经络)
+      zh: 经络
+    notes:
+      zh: >-
+        简要回顾第一章即可：经络是传统的身体地图，本章用它看动作拉伸了哪条线，并与筋膜链对照。
+    tier: 0
+  diaphragmatic_breathing:
+    defines: >-
+      Diaphragmatic breathing: breathing led by the diaphragm, with the belly and lower ribs
+      widening (from Chapter 2).
+    labels:
+      en: Diaphragmatic Breathing
+      zh: 腹式呼吸
+    tier: 0
+  respiratory_pump:
+    defines: >-
+      The respiratory pump: pressure changes of breathing that help blood and lymph return to the
+      chest (from Chapter 2).
+    labels:
+      en: The Respiratory Pump
+      zh: 呼吸泵
+    tier: 0
+concepts:
+  aligned_stance:
+    defines: >-
+      An aligned, easy stance: feet hip-width, knees soft, weight spread over the whole foot, crown
+      lifted and shoulders dropped, so that little muscle effort is wasted on holding oneself up. It
+      is the start and end of every form.
+    labels:
+      en: An Aligned, Easy Stance
+      zh: 中正松沉的站姿
+    notes:
+      zh: >-
+        用传统口诀配解释：虚领顶劲、含胸拔背、沉肩坠肘、松腰敛臀、脚踏实地。“含胸”是胸口放松，不是驼背。
+    composed_of:
+    - skeletal_muscle_contraction
+    - joint_range_of_motion
+    tier: 1
+  thoracic_mobility:
+    defines: >-
+      Rib-cage and upper-back mobility: how freely the upper spine and ribs extend, turn and bend
+      sideways. Long sitting stiffens it, and freeing it gives both the arms and the breath more
+      room.
+    labels:
+      en: Rib-Cage and Upper-Back Mobility
+      zh: 胸椎与胸廓灵活性
+    composed_of:
+    - joint_range_of_motion
+    tier: 1
+  spinal_rotation_and_side_bending:
+    defines: >-
+      Turning and side-bending: gentle twisting and leaning of the trunk, mostly from the upper back
+      and hips and not forced from the lower back. People with disc problems or osteoporosis should
+      keep the range small and avoid loaded or end-range twisting and bending.
+    labels:
+      en: Turning and Side-Bending
+      zh: 脊柱旋转与侧屈
+    composed_of:
+    - joint_range_of_motion
+    - fascia
+    tier: 1
+  myofascial_lines:
+    defines: >-
+      Myofascial lines: a model of chains of muscle and fascia running through the body, such as the
+      one from sole to scalp along the back. Dissection supports some chains better than others. It
+      explains why a forward fold is felt from the calves to the back.
+    labels:
+      en: Myofascial Lines
+      zh: 肌筋膜链
+    composed_of:
+    - fascia
+    tier: 1
+  ren_du_vessels:
+    defines: >-
+      The Ren and Du vessels (任脉, 督脉): in TCM, the midlines of the front and back of the body,
+      gathering the yin and yang channels. In practice they draw attention to an upright, balanced
+      trunk. Circulating qi through them (小周天) is an advanced meditative method best learned with a
+      teacher; 'opening' them is not a goal of this book.
+    labels:
+      en: The Ren and Du Vessels (任督二脉)
+      zh: 任督二脉
+    notes:
+      zh: >-
+        任脉行于身前正中，为“阴脉之海”；督脉行于身后正中，为“阳脉之海”。武侠小说里“打通任督二脉”的说法要轻松澄清。小周天只作介绍，不教意念导引，劝读者勿自行强练。
+    composed_of:
+    - meridian_jingluo
+    tier: 1
+  stretch_reflex_and_release:
+    defines: >-
+      The stretch reflex and letting go: a quickly stretched muscle tightens to protect itself.
+      Moving slowly, and breathing out as one settles into a stretch, lets the muscle ease and
+      tolerance grow. This is why the forms are slow and never bounced into.
+    labels:
+      en: The Stretch Reflex and Letting Go
+      zh: 牵张反射与放松
+    composed_of:
+    - skeletal_muscle_contraction
+    tier: 1
+  skeletal_muscle_pump:
+    defines: >-
+      The muscle pump: contracting leg muscles, the calves above all, squeeze the veins, whose
+      valves send the blood upward. Rising onto the toes is the simplest way to work it.
+    labels:
+      en: The Muscle Pump
+      zh: 骨骼肌泵
+    composed_of:
+    - skeletal_muscle_contraction
+    tier: 1
+  core_and_breath:
+    defines: >-
+      Core and breath together: diaphragm, abdominal wall and pelvic floor act as one container that
+      steadies the spine. Breathing out on effort keeps the pressure moderate; holding the breath
+      and straining raises blood pressure sharply.
+    labels:
+      en: Core and Breath Together
+      zh: 核心与呼吸的配合
+    composed_of:
+    - diaphragmatic_breathing
+    - skeletal_muscle_contraction
+    tier: 1
+  fascia_and_meridians_two_maps:
+    defines: >-
+      Two maps of one body: some fascia lines run close to traditional meridians — the back line
+      near the Bladder channel, for example. The overlap is interesting and helps in teaching where
+      a stretch should be felt, but it does not show that meridians are fascia.
+    labels:
+      en: 'Fascia Lines and Meridians: Two Maps'
+      zh: 筋膜链与经络：两张地图
+    notes:
+      zh: >-
+        以膀胱经与后表线为例画出对照，再说明二者来源不同：一个来自解剖，一个来自临床与体察的传统。结论写“可以互相参照”，不要写“已被证实”。
+    composed_of:
+    - myofascial_lines
+    - meridian_jingluo
+    tier: 2
+  tension_relaxation_cycling:
+    defines: >-
+      Tension and release (松紧): a short firm moment at the end of a movement followed by full
+      softening. The contrast teaches the body what relaxed feels like and works the muscles without
+      tiring them.
+    labels:
+      en: Tension and Release (松紧)
+      zh: 松紧交替
+    notes:
+      zh: >-
+        “松紧结合”是健身气功常讲的要领：紧在动作终点的一瞬，松在其余全程。让读者握拳再松开，当场体会。
+    composed_of:
+    - stretch_reflex_and_release
+    tier: 2
+  venous_and_lymph_return:
+    defines: >-
+      Blood and lymph flowing back: veins and lymph vessels work at low pressure and depend on
+      movement and breathing. Alternating muscle work with easy breaths uses both pumps, one reason
+      light movement relieves heavy legs after sitting.
+    labels:
+      en: Blood and Lymph Flowing Back
+      zh: 静脉与淋巴回流
+    notes:
+      zh: >-
+        可与“动则血脉流通”的古训对照：《后汉书·华佗传》记华佗语：“人体欲得劳动，但不当使极耳。动摇则谷气得销，血脉流通，病不得生，譬犹户枢，终不朽也。”重点在“但不当使极”。
+    composed_of:
+    - skeletal_muscle_pump
+    - respiratory_pump
+    tier: 2
+  squat_and_horse_stance:
+    defines: >-
+      Squat and horse stance (马步): sinking with hips, knees and ankles together, knees in line with
+      the toes, only as low as is comfortable. It trains the large leg muscles that carry the later
+      forms; a high stance or a chair serves equally well for sore knees.
+    labels:
+      en: Squat and Horse Stance (马步)
+      zh: 深蹲与马步
+    notes:
+      zh: >-
+        说明马步高低因人而异，高马步也有效。膝痛者可扶椅或坐着做上肢动作。中医讲“下盘稳”，可顺带说明重心下沉的意思。
+    composed_of:
+    - aligned_stance
+    - core_and_breath
+    tier: 2
+applications:
+  joint_and_fascia_warm_up:
+    defines: >-
+      A five-minute opening warm-up: stand tall and settle, circle the joints from neck to ankles,
+      open the chest, turn and side-bend gently, do a few easy half-squats and heel raises, then
+      stand still for three breaths. Movement stays slow, pain-free and joined to the breath. It
+      works on its own as a break from sitting, or before the eight forms of the next chapter.
+    labels:
+      en: A Five-Minute Opening Warm-Up
+      zh: 五分钟舒筋热身
+    notes:
+      zh: >-
+        按“自上而下”写成八步，每步给次数与一句要领。久坐者可每隔一小时做两三步。
+    needs:
+    - thoracic_mobility
+    - spinal_rotation_and_side_bending
+    - fascia_and_meridians_two_maps
+    - ren_du_vessels
+    - tension_relaxation_cycling
+    - venous_and_lymph_return
+    - squat_and_horse_stance
+    tier: 3

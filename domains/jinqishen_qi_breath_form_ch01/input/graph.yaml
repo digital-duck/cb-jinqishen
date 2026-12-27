@@ -1,0 +1,213 @@
+domain: jinqishen_qi_breath_form_ch01
+primitives:
+  qi:
+    defines: >-
+      Qi (气): in TCM, what moves, warms, protects and transforms in the living body. The word also
+      means air and breath. This book reads qi as a name for functions we can feel or observe —
+      breathing, circulation, warmth, alertness — and not as a substance or energy that instruments
+      have detected.
+    labels:
+      en: Qi (气)
+      zh: 气
+    notes:
+      zh: >-
+        从日常语言入手：天气、力气、生气、气色、气氛，说明“气”本来就兼指呼吸、活力与状态。点明本书的读法：把气理解为功能与感受的总称，不说成仪器已测到的某种能量。
+    tier: 0
+  essence_jing:
+    defines: >-
+      Essence (精): in TCM, the material foundation of the body, partly inherited and partly
+      replenished by food. It is the subject of this series' Food book; here it is the ground that
+      qi draws on.
+    labels:
+      en: Essence (Jing, 精)
+      zh: 精
+    tier: 0
+  prenatal_postnatal_foundations:
+    defines: >-
+      Prenatal and postnatal foundations (先天与后天): in TCM, what we inherit is stored in the Kidney,
+      and what we gain every day from food and air is made by the Spleen and Lung.
+    labels:
+      en: Prenatal and Postnatal Foundations (先天与后天)
+      zh: 先天之本与后天之本
+    tier: 0
+  yin_yang:
+    defines: >-
+      Yin–yang (阴阳): the paired, interdependent opposites — rest and activity, cool and warm, inward
+      and outward, sinking and rising — that TCM uses to describe change in the body.
+    labels:
+      en: Yin and Yang (阴阳)
+      zh: 阴阳
+    tier: 0
+  meridian_jingluo:
+    defines: >-
+      Meridians (经络): in TCM, the network of pathways that carries qi and blood and links the organs
+      with the limbs and surface; it includes twelve main channels and the Ren and Du vessels. No
+      matching anatomical structure has been established, so this book uses it as a traditional map
+      of the body.
+    labels:
+      en: Meridians (Jingluo, 经络)
+      zh: 经络
+    notes:
+      zh: >-
+        《灵枢·本藏》：“经脉者，所以行血气而营阴阳，濡筋骨，利关节者也。”说明经络是传统的身体地图，用来组织动作、按揉与体感；现代研究尚未确认与之对应的独立解剖结构，要如实写明。
+    tier: 0
+  respiration_mechanics:
+    defines: >-
+      Breathing mechanics: the diaphragm and the muscles between the ribs change the volume of the
+      chest, and air moves in and out as the pressure changes.
+    labels:
+      en: Breathing Mechanics
+      zh: 呼吸力学
+    tier: 0
+concepts:
+  three_treasures_sanbao:
+    defines: >-
+      The three treasures (三宝): essence (精), qi (气) and spirit (神), the tradition's three-part view
+      of a person — body, breath and activity, awareness. Each supports the others: food and rest
+      supply essence, breath and movement carry qi, and a settled mind protects both. This book
+      covers the middle one.
+    labels:
+      en: 'The Three Treasures: Jing, Qi, Shen (精气神)'
+      zh: 三宝：精、气、神
+    notes:
+      zh: >-
+        说明精、气、神分别对应本系列的三本书：饮食、息与形、心神。强调三者互相滋养，不是由低到高的等级，读者可以从任何一本开始。
+    composed_of:
+    - essence_jing
+    - qi
+    tier: 1
+  sources_and_kinds_of_qi:
+    defines: >-
+      Sources and kinds of qi: TCM names qi by where it comes from and what it does — original qi
+      (元气) from inheritance, gathering qi (宗气) formed in the chest from food and breath, nutritive
+      qi (营气) moving with the blood, and defensive qi (卫气) warming and guarding the surface. The
+      breath therefore counts as a daily source of qi beside food.
+    labels:
+      en: Sources and Kinds of Qi (元气, 宗气, 营气, 卫气)
+      zh: 气的来源与分类
+    notes:
+      zh: >-
+        《灵枢·邪客》：“宗气积于胸中，出于喉咙，以贯心脉，而行呼吸焉。”这一句把饮食、呼吸与心跳连在一起，是本书的关键引文。《灵枢·本藏》：“卫气者，所以温分肉，充皮肤，肥腠理，司关合者也。”可列小表：名称、来源、部位、作用。
+    composed_of:
+    - qi
+    - prenatal_postnatal_foundations
+    tier: 1
+  functions_of_qi:
+    defines: >-
+      What qi does: TCM lists five functions — moving (推动), warming (温煦), defending (防御), holding
+      (固摄) and transforming (气化). Each names something one can look for: is circulation brisk, are
+      the hands warm, does one recover from colds, is sweating under control, is food turned into
+      strength?
+    labels:
+      en: What Qi Does
+      zh: 气的功能
+    notes:
+      zh: >-
+        五种功能各配一个日常观察：推动——面色与脉搏；温煦——手脚冷暖；防御——是否易感冒；固摄——是否动辄出汗；气化——进食后有没有力气。说明这些是观察线索，不能据此自行诊断。
+    composed_of:
+    - qi
+    tier: 1
+  movement_of_qi_qiji:
+    defines: >-
+      The movement of qi (气机): in TCM, qi is always rising, sinking, entering and leaving, and
+      health is a matter of these movements staying in balance. Breathing out and in, and raising
+      and lowering the arms, are the simplest ways to feel the pattern; the forms later in this book
+      are built on it.
+    labels:
+      en: 'The Movement of Qi (气机: 升降出入)'
+      zh: 气机：升降出入
+    notes:
+      zh: >-
+        《素问·六微旨大论》：“出入废则神机化灭，升降息则气立孤危。”用呼吸讲“出入”，用抬手落手讲“升降”，让读者当场试做一次。
+    composed_of:
+    - qi
+    - yin_yang
+    - meridian_jingluo
+    tier: 1
+  alchemical_distillation_metaphor:
+    defines: >-
+      From grain to spirit: this book's own metaphor for the three treasures. Grain (essence)
+      ferments with warmth (qi) and yields a clear distillate (spirit), much as inner-alchemy
+      writers spoke of refining essence into qi and qi into spirit. Two histories meet in the
+      English word: Latin spiritus meant breath, and only much later did 'spirits' come to mean
+      distilled drink. It is an image for gradual practice, not chemistry in the body and not a
+      recommendation to drink.
+    labels:
+      en: From Grain to Spirit (Alchemy Metaphor)
+      zh: 从五谷到“神”：炼丹与酿酒的比喻
+    notes:
+      zh: >-
+        内丹有“炼精化气，炼气化神”的说法，可与酿酒对照：五谷为料、温度为火候、清液为所得，重点在“火候”与“慢”。说明这是本书的比喻，不是体内真有蒸馏；拉丁文 spiritus 本义为气息，“烈酒”是很晚才有的引申义。附一句：以酒为喻，不是劝人饮酒。
+    composed_of:
+    - qi
+    - respiration_mechanics
+    - three_treasures_sanbao
+    tier: 2
+  emotions_move_qi:
+    defines: >-
+      Emotions move qi: the Suwen describes each strong feeling as a change of direction — anger
+      rises, fear sinks, grief drains, worry knots. Read as felt experience, this matches what many
+      people notice: a hot face in anger, a tight chest in worry. The link to particular diseases is
+      traditional and not established.
+    labels:
+      en: Emotions Move Qi
+      zh: 百病生于气：情志与气机
+    notes:
+      zh: >-
+        《素问·举痛论》：“百病生于气也，怒则气上，喜则气缓，悲则气消，恐则气下，寒则气收，炅则气泄，惊则气乱，劳则气耗，思则气结。”每句配一个生活场景，如“怒发冲冠”“茶饭不思”。说明“百病生于气”是古人的概括，不等于所有病都由情绪引起，更不要责怪病人。
+    composed_of:
+    - movement_of_qi_qiji
+    tier: 2
+  qi_stagnation_and_deficiency:
+    defines: >-
+      Stuck qi and weak qi: two everyday TCM patterns. Stagnation (气滞) feels tight, distended or
+      irritable and eases with movement; deficiency (气虚) feels tired and short of breath and eases
+      with rest. The difference guides practice — move more, or do less. Lasting fatigue or
+      breathlessness needs a medical check.
+    labels:
+      en: Stuck Qi and Weak Qi (气滞与气虚)
+      zh: 气滞与气虚
+    notes:
+      zh: >-
+        用对照表：气滞——胀、闷、叹气后舒服、活动后减轻；气虚——乏力、懒言、动则气短、休息后减轻。练法不同：气滞宜舒展，气虚宜少量多次，不可强练。提醒：持续乏力、气短、胸闷要先就医，贫血、甲状腺与心肺疾病都可能有类似表现。
+    composed_of:
+    - functions_of_qi
+    - movement_of_qi_qiji
+    tier: 2
+  qi_two_views:
+    defines: >-
+      Qi, two views: TCM groups many functions under one word, while physiology splits them into
+      ventilation, circulation, heat balance, nerve signals and immunity. The two often describe the
+      same experience, but no single measurable thing corresponds to qi, and lab results should not
+      be claimed as proof of it. The old word is useful for noticing the whole; the modern ones for
+      testing and for treating disease.
+    labels:
+      en: 'Qi: Two Views'
+      zh: 看“气”的两种眼光
+    notes:
+      zh: >-
+        列对照：推动—循环，温煦—体温调节，防御—免疫，出入—通气。注意写成“相近”而非“等于”。说明两套语言各有所长：一个善于整体体察，一个善于检验与治病。
+    composed_of:
+    - functions_of_qi
+    - movement_of_qi_qiji
+    tier: 2
+applications:
+  daily_qi_check:
+    defines: >-
+      A daily qi check: one quiet minute, morning or evening, to notice five things — breath (easy
+      or tight), warmth of hands and feet, energy, mood, and any place that feels stuck — and then
+      choose: stretch and move, do a little gently, or rest. It is self-observation, not diagnosis;
+      chest pain, breathlessness at rest, fainting or symptoms that persist need a doctor.
+    labels:
+      en: A Daily Qi Check
+      zh: 每日察气
+    notes:
+      zh: >-
+        给出一张可照抄的小表：息、温、力、情、滞五项，各记一两个字，再选“动、缓、歇”。强调不打分、不焦虑，贵在天天看。胸痛、静息时气促、晕厥应立即就医。
+    needs:
+    - alchemical_distillation_metaphor
+    - sources_and_kinds_of_qi
+    - emotions_move_qi
+    - qi_stagnation_and_deficiency
+    - qi_two_views
+    tier: 3

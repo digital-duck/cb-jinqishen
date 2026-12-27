@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>调息节律与心率变异性 | Jinqishen Shen Mind Ch06</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="调息节律与心率变异性">调息节律与心率变异性</h2>
+<h3 id="定义">定义</h3>
+<p><strong>心率变异性</strong>(HRV)是指相邻心跳间隔(RR 间期)的逐拍波动。健康人的心跳并不像节拍器那样均匀:吸气时心率略升,呼气时略降,这种随呼吸起伏的现象称为<strong>呼吸性窦性心律不齐</strong>。</p>
+<p><strong>调息节律</strong>指把呼吸放慢到每分钟约 6 次(吸气约 5 秒,呼气约 5 秒),并保持轻松、不勉强。在这个频率附近,呼吸引起的心率起伏与血压调节系统自身的节律(约 0.1 Hz)趋于同步,心率波动的幅度往往达到最大。因此,慢呼吸常被用作提高 HRV 的简单练习。</p>
+<p>必须强调"不勉强":用力憋气或拉长呼气到头晕,会引起过度换气或紧张,反而抵消效果。</p>
+<h3 id="例题">例题</h3>
+<p>某人静坐,先自然呼吸,再按每分钟 6 次呼吸,各记录 1 分钟心率:</p>
+<table class="cb-table"><thead><tr><th>条件</th><th>呼吸频率</th><th>吸气末最高心率</th><th>呼气末最低心率</th></tr></thead><tbody><tr><td>自然呼吸</td><td>约 15 次/分</td><td>74 次/分</td><td>70 次/分</td></tr><tr><td>慢呼吸</td><td>6 次/分</td><td>80 次/分</td><td>64 次/分</td></tr></tbody></table>
+<p>先把心率换成 RR 间期,公式为:</p>
+$$
+\text{RR 间期(秒)} = \frac{60}{\text{心率(次/分)}}
+$$
+<p>自然呼吸时,最短间期为 $\frac{60}{74}\approx 0.81$ 秒,最长为 $\frac{60}{70}\approx 0.86$ 秒,相差约 0.05 秒。慢呼吸时,最短为 $\frac{60}{80}=0.75$ 秒,最长为 $\frac{60}{64}\approx 0.94$ 秒,相差约 0.19 秒。</p>
+<p>同一个人、同样静坐,仅仅改变呼吸节律,逐拍波动幅度就增大了约 4 倍。</p>
+<h3 id="应用-设计一次练习">应用:设计一次练习</h3>
+<p><strong>问题</strong>:你想用慢呼吸练习,而手边只有秒表,应该怎样安排?</p>
+<ol><li><strong>确定节拍</strong>:每分钟 6 次,一个呼吸周期为 $\frac{60}{6}=10$ 秒。可采用吸气 4 秒、呼气 6 秒,呼气略长更易放松;也可各 5 秒。</li><li><strong>选择姿势</strong>:坐姿,背部舒展,肩膀放松,用鼻或口轻柔呼吸,每次呼气不要把气吐尽。</li><li><strong>安排时长</strong>:初学者每次 5 分钟,约 30 个呼吸周期。</li><li><strong>自我检查</strong>:若出现头晕、手指发麻或胸闷,说明用力过度,应立刻恢复自然呼吸,并把节拍放宽,例如降到每分钟 8 次。</li><li><strong>如何记录</strong>:用带心率监测的手表或胸带,比较练习前后静息心率与 HRV 读数。单次读数受睡眠、咖啡因、运动影响很大,应在相近的时间和条件下连续观察一两周。</li></ol>
+<p><strong>证据状况</strong>:短期研究显示,每分钟约 6 次的慢呼吸能提高 HRV 并带来放松感,对血压的降低作用在部分研究中较小,效果因人而异。它是一种低成本的放松手段,不能替代对高血压或心律失常的医学诊治。</p>
+<p><strong>小结</strong>:调息的要点不是"越慢越好",而是找到一个让你毫不费力的节拍。当呼吸平稳、心率随之起伏时,说明练习方式合适。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Mind Ch6: Heaven and Human as One (Level: College &middot; Language: ZH &middot; Model: claude-sonnet-5-5)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

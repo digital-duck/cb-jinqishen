@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Splanchnic Circulation | Jinqishen Jing Food Ch02</title>
+<script>
+MathJax = {
+  loader: { load: ['[tex]/mathtools'] },
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         packages: { '[+]': ['mathtools'] } },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb-jinqishen/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb-jinqishen/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:6px;font-size:1rem}
+li>ul,li>ol{margin:6px 0 0 20px}
+table.cb-table{border-collapse:collapse;margin:16px 0;font-size:.95rem}
+table.cb-table th,table.cb-table td{border:1px solid #d8d8d0;padding:6px 12px;text-align:left}
+table.cb-table th{background:#f0f0ea;color:#1e3a5f}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="the-splanchnic-circulation">The Splanchnic Circulation</h2>
+<p>The <strong>splanchnic circulation</strong> is the network of blood vessels supplying the stomach, intestines, pancreas, spleen, and liver. At rest it receives roughly 25% of cardiac output, about 1.25 L/min in a typical adult.</p>
+<p>Three arteries branching from the abdominal aorta feed it:</p>
+<ul><li><strong>Celiac trunk:</strong> stomach, spleen, liver, and part of the pancreas</li><li><strong>Superior mesenteric artery:</strong> small intestine and the first part of the colon</li><li><strong>Inferior mesenteric artery:</strong> the rest of the colon and upper rectum</li></ul>
+<p>Most of these organs are arranged in parallel, but the liver also lies downstream of the others. Venous blood from the digestive organs and spleen collects in the <strong>portal vein</strong> and passes through the liver before returning to the heart. The portal vein supplies about 75% of the liver's blood flow, and the hepatic artery supplies the rest.</p>
+<pre class="mermaid">flowchart LR
+    A[Aorta] --> B[Celiac trunk]
+    A --> C[Mesenteric arteries]
+    B --> D[Stomach, spleen, pancreas]
+    B --> E[Hepatic artery]
+    C --> F[Intestines, pancreas]
+    D --> G[Portal vein]
+    F --> G
+    E --> H[Liver]
+    G --> H
+    H --> I[Hepatic veins]
+    I --> J[Vena cava to heart]</pre>
+<p><em>Blood reaches the liver by two routes: directly through the hepatic artery and indirectly through the portal vein.</em></p>
+<h3 id="worked-example-rest-versus-exercise">Worked Example: Rest Versus Exercise</h3>
+<p>A student has a resting cardiac output of 5.0 L/min, with 25% going to the splanchnic organs:</p>
+$$
+5.0 \times 0.25 = 1.25 \text{ L/min}
+$$
+<p>During hard exercise, cardiac output rises to 20 L/min, but the splanchnic share falls to about 3%:</p>
+$$
+20 \times 0.03 = 0.6 \text{ L/min}
+$$
+<p>Total output quadrupled, yet splanchnic flow fell by about half. Sympathetic nerves constricted the splanchnic arterioles, making more blood available to working muscle. Constriction of the splanchnic veins also shifts stored blood toward the heart, so this region acts as a blood reservoir.</p>
+<h3 id="applying-the-concept">Applying the Concept</h3>
+<p><strong>Problem:</strong> A runner eats a large meal and starts a hard interval session 20 minutes later. Why might cramps and nausea follow?</p>
+<ol><li><strong>Identify the first demand.</strong> After a meal, intestinal blood flow rises substantially, often staying elevated for two to three hours to support digestion and absorption.</li><li><strong>Identify the competing demand.</strong> Intense exercise triggers sympathetic constriction of the same vessels.</li><li><strong>Predict the result.</strong> Gut blood flow drops while the stomach is still full. Digestion slows, and reduced flow can contribute to discomfort.</li><li><strong>Recommend a change.</strong> Allow about three to four hours after a large meal, or choose a small, easily digested snack closer to the session.</li></ol>
+<p>The same reasoning helps explain why some older adults feel dizzy after eating. If heart rate and vessel tone elsewhere do not compensate for the increased gut flow, blood pressure falls, a condition called <em>postprandial hypotension</em>. Smaller meals can reduce the effect.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Food Ch2: The Digestive Engine (Level: College &middot; Language: EN &middot; Model: claude-opus-5-6)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>
